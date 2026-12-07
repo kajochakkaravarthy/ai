@@ -1,0 +1,122 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2083]:
+    - generic [ref=f5e2084]:
+      - generic [ref=f5e2085]:
+        - generic [ref=f5e2086]: CRITICAL NDMA ALERT
+        - generic [ref=f5e2089]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+      - 'button "Sirens: OFF" [ref=f5e2091] [cursor=pointer]'
+    - banner [ref=f5e2099]:
+      - link "🇮🇳 BHARAT-LENS National Disaster System Geological Survey of India & NDMA Integrated Command" [ref=f5e2100] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f5e2101]: 🇮🇳
+        - generic [ref=f5e2102]:
+          - generic [ref=f5e2103]:
+            - generic [ref=f5e2104]: BHARAT-LENS
+            - generic [ref=f5e2105]: National Disaster System
+          - paragraph [ref=f5e2106]: Geological Survey of India & NDMA Integrated Command
+      - generic [ref=f5e2107]:
+        - generic [ref=f5e2108]: Satellites Online
+        - button "English" [ref=f5e2112] [cursor=pointer]
+        - link "Dashboard" [ref=f5e2117] [cursor=pointer]:
+          - /url: /
+    - main [ref=f5e2121]:
+      - generic [ref=f5e2122]:
+        - generic [ref=f5e2123]:
+          - generic [ref=f5e2124]:
+            - generic [ref=f5e2125]: National Disaster Management Directive • SIH 2026
+            - heading "Disaster Command & Intelligence Operations Portal" [level=1] [ref=f5e2129]
+            - paragraph [ref=f5e2130]: Unified mission-critical gateway providing authenticated early warning controls, ISRO Bhuvan GIS telemetry, and automated AI slope-failure threshold calibrations.
+          - generic [ref=f5e2131]:
+            - generic [ref=f5e2132]:
+              - generic [ref=f5e2133]: Active Mission Telemetry
+              - generic [ref=f5e2140]: NOMINAL
+            - generic [ref=f5e2141]:
+              - generic [ref=f5e2142]:
+                - generic [ref=f5e2143]: Earth Observation
+                - text: INSAT-3DR + Sentinel-1
+                - generic [ref=f5e2144]: ● 4 Feeds Active
+              - generic [ref=f5e2145]:
+                - generic [ref=f5e2146]: Geotechnical Stations
+                - text: 30+ Monitored
+                - generic [ref=f5e2147]: ● Pan-India Corridors
+              - generic [ref=f5e2148]:
+                - generic [ref=f5e2149]: GSI Risk Engine
+                - text: Pore-Water API v2.4
+                - generic [ref=f5e2150]: ● Neural Model Sync
+              - generic [ref=f5e2151]:
+                - generic [ref=f5e2152]: Security Clearance
+                - text: NIC Gov Cloud
+                - generic [ref=f5e2153]: ● 256-Bit TLS Audited
+          - generic [ref=f5e2159]:
+            - heading "Citizen Fast Field Reporting Bypass" [level=4] [ref=f5e2160]
+            - paragraph [ref=f5e2161]: Witnessing active slope deformation, mud cracks, or highway rockfalls? Citizens do not need officer credentials to broadcast urgent warnings.
+            - button "Submit Emergency Incident Report" [ref=f5e2162] [cursor=pointer]
+        - generic [ref=f5e2167]:
+          - generic [ref=f5e2169]:
+            - generic [ref=f5e2176]:
+              - heading "Officer Authentication Terminal" [level=2] [ref=f5e2177]
+              - paragraph [ref=f5e2178]: Enter your government credentials or test with an authorized role
+            - button "Security clearance assistance" [ref=f5e2179] [cursor=pointer]
+          - generic [ref=f5e2183]:
+            - generic [ref=f5e2184]:
+              - generic [ref=f5e2185]: Select Authorized Officer Role Preset
+              - generic [ref=f5e2189]: 1-Click Auto-Fill
+            - generic [ref=f5e2190]:
+              - button "RS Dr. Rajeshwar GSI Geoscientist" [ref=f5e2191] [cursor=pointer]:
+                - generic [ref=f5e2192]: RS
+                - generic [ref=f5e2197]: Dr. Rajeshwar
+                - generic [ref=f5e2198]: GSI Geoscientist
+              - button "SD Dr. Sunita NDMA Officer" [ref=f5e2199] [cursor=pointer]:
+                - generic [ref=f5e2200]: SD
+                - generic [ref=f5e2202]: Dr. Sunita
+                - generic [ref=f5e2203]: NDMA Officer
+              - button "DR Col. Devendra Incident Commander" [ref=f5e2204] [cursor=pointer]:
+                - generic [ref=f5e2205]: DR
+                - generic [ref=f5e2207]: Col. Devendra
+                - generic [ref=f5e2208]: Incident Commander
+              - button "PT Pema Tsering Community Observer" [ref=f5e2209] [cursor=pointer]:
+                - generic [ref=f5e2210]: PT
+                - generic [ref=f5e2212]: Pema Tsering
+                - generic [ref=f5e2213]: Community Observer
+          - generic [ref=f5e2214]:
+            - generic [ref=f5e2215]:
+              - generic [ref=f5e2216]: RS
+              - generic [ref=f5e2217]:
+                - generic [ref=f5e2218]:
+                  - generic [ref=f5e2219]: Dr. Rajeshwar Sharma
+                  - generic [ref=f5e2220]: GSI-GEO-441
+                - generic [ref=f5e2221]: Geological Survey of India (GSI) - Northern Region
+            - button "Quick Login" [ref=f5e2222] [cursor=pointer]
+          - generic [ref=f5e2223]:
+            - generic [ref=f5e2224]:
+              - generic [ref=f5e2225]: Officer Email Address or GOI Badge ID
+              - textbox "e.g. r.sharma@gsi.gov.in or GSI-GEO-441" [ref=f5e2227]: r.sharma@gsi.gov.in
+            - generic [ref=f5e2228]:
+              - generic [ref=f5e2229]:
+                - generic [ref=f5e2230]: Disaster Terminal Passcode / Key
+                - button "Forgot Key?" [ref=f5e2231]
+              - generic [ref=f5e2232]:
+                - textbox "••••••••••••" [ref=f5e2233]
+                - button "Show password" [ref=f5e2234] [cursor=pointer]
+            - generic [ref=f5e2239]:
+              - generic [ref=f5e2240] [cursor=pointer]: Two-Factor Authentication (2FA OTP)
+              - checkbox "Two-Factor Authentication (2FA OTP)" [ref=f5e2245] [cursor=pointer]
+            - generic [ref=f5e2247] [cursor=pointer]:
+              - checkbox "Remember credential token on this terminal" [checked] [ref=f5e2248]
+              - generic [ref=f5e2249]: Remember credential token on this terminal
+            - button "Authenticate & Enter Command Center" [ref=f5e2250] [cursor=pointer]
+            - generic [ref=f5e2257]: National Single Sign-On
+            - button "🇮🇳 Sign in with Jan Parichay / MeriPehchaan (GOI SSO)" [ref=f5e2262] [cursor=pointer]:
+              - generic [ref=f5e2263]: 🇮🇳
+              - generic [ref=f5e2264]: Sign in with Jan Parichay / MeriPehchaan (GOI SSO)
+            - button "Enter as Citizen Observer (Guest Mode) →" [ref=f5e2266] [cursor=pointer]
+    - contentinfo [ref=f5e2268]:
+      - generic [ref=f5e2269]:
+        - paragraph [ref=f5e2270]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+        - generic [ref=f5e2271]:
+          - generic [ref=f5e2272]: 256-BIT AES ENCRYPTED
+          - generic [ref=f5e2273]: •
+          - generic [ref=f5e2274]: CERT-IN AUDITED
+          - generic [ref=f5e2275]: •
+          - generic [ref=f5e2276]: NIC DISASTER CLOUD
+  - generic [aria-hidden] [ref=f5e1757]: "20"

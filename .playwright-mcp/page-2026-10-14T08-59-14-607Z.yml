@@ -1,0 +1,146 @@
+- generic [ref=f20e3]:
+  - complementary [ref=f20e4]:
+    - generic [ref=f20e5]:
+      - generic [ref=f20e6]:
+        - generic [ref=f20e7]: 🇮🇳
+        - generic [ref=f20e8]:
+          - heading "भारत लेंस" [level=1] [ref=f20e9]
+          - generic [ref=f20e10]: राष्ट्रीय आपदा प्रणाली
+      - paragraph [ref=f20e11]: स्मार्ट इंडिया हैकाथॉन 2026 प्रोटोटाइप • जी.एस.आई. और एन.डी.एम.ए. संरेखण
+    - navigation [ref=f20e12]:
+      - link "डैशबोर्ड" [ref=f20e13] [cursor=pointer]:
+        - /url: /
+      - link "अखिल भारतीय जी.आई.एस. मानचित्र" [ref=f20e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "कृत्रिम बुद्धिमत्ता जोखिम पूर्वानुमान" [ref=f20e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "प्रारंभिक चेतावनियाँ और अलर्ट" [ref=f20e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "क्षेत्रीय घटना रिपोर्ट" [ref=f20e43] [cursor=pointer]:
+        - /url: /reports
+      - link "भू-आकृतिकी विश्लेषण" [ref=f20e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "प्रणाली संरचना" [ref=f20e52] [cursor=pointer]:
+        - /url: /about
+      - link "अधिकारी प्रोफ़ाइल" [ref=f20e56] [cursor=pointer]:
+        - /url: /login
+    - generic [ref=f20e62]:
+      - generic [ref=f20e63]: RS
+      - generic [ref=f20e64]:
+        - paragraph [ref=f20e65]: Dr. Rajeshwar Sharma
+        - paragraph [ref=f20e66]: GSI Geoscientist
+      - button "लॉग आउट करें" [ref=f20e68] [cursor=pointer]
+    - generic [ref=f20e73]:
+      - generic [ref=f20e74]:
+        - generic [ref=f20e75]: "Google Maps API:"
+        - generic [ref=f20e76]: एकीकृत
+      - generic [ref=f20e78]:
+        - generic [ref=f20e79]: "OpenWeatherMap:"
+        - generic [ref=f20e80]: प्रत्यक्ष टेलीमीटर
+      - generic [ref=f20e82]:
+        - generic [ref=f20e83]: सर्व-भारत स्थित स्टेशनः
+        - generic [ref=f20e84]: 30 से अधिक निगरानी
+  - generic [ref=f20e85]:
+    - generic [ref=f20e86]:
+      - generic [ref=f20e87]:
+        - generic [ref=f20e88]:
+          - generic [ref=f20e89]: गंभीर एन.डी.एम.ए. चेतावनी
+          - generic [ref=f20e92]: वायनाड, जोशीमठ और रामबन एन.एच.-44 गलियारों में ढलान विफलता का उच्च जोखिम बताया गया है। भारी वर्षा सक्रिय है।
+        - generic [ref=f20e93]:
+          - 'button "ध्वनि चेतावनी: OFF" [ref=f20e94] [cursor=pointer]'
+          - button "×" [ref=f20e100]
+      - banner [ref=f20e101]:
+        - generic [ref=f20e103]:
+          - generic [ref=f20e104]: 🇮🇳
+          - generic [ref=f20e105]:
+            - generic [ref=f20e106]:
+              - heading "भारत लेंस" [level=2] [ref=f20e107]
+              - generic [ref=f20e108]: राष्ट्रीय आपदा प्रणाली
+            - paragraph [ref=f20e109]: राष्ट्रीय भूस्खलन प्रारंभिक चेतावनी और भू-स्थानिक निगरानी प्रणाली • संपूर्ण भारत में कवरेज
+        - generic [ref=f20e110]:
+          - button "उपग्रह" [ref=f20e111] [cursor=pointer]
+          - button "हिन्दी" [ref=f20e118] [cursor=pointer]
+          - link "4 सक्रिय सूचना" [ref=f20e123] [cursor=pointer]:
+            - /url: /alerts
+          - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f20e129] [cursor=pointer]:
+            - generic [ref=f20e130]: RS
+            - generic [ref=f20e131]:
+              - generic [ref=f20e132]: Dr. Rajeshwar Sharma
+              - generic [ref=f20e133]: GSI Geoscientist
+    - main [ref=f20e136]:
+      - generic [ref=f20e138]:
+        - generic [ref=f20e139]:
+          - generic [ref=f20e140]: 🇮🇳 National Disaster Management Initiative • SIH 2026
+          - heading "About BHARAT-LENS" [level=1] [ref=f20e141]
+          - paragraph [ref=f20e142]: Pan-India Landslide Early Warning, Geotechnical Susceptibility Prediction & Geospatial Intelligence Architecture
+        - generic [ref=f20e143]:
+          - generic [ref=f20e144]:
+            - heading "The Pan-India Hazard Landscape" [level=2] [ref=f20e150]
+            - paragraph [ref=f20e151]: भारत के कुल भूमि क्षेत्र का 12.6% से अधिक (लगभग) चार लाख बीस हज़ार वर्ग 19 राज्यों और केंद्र शासित प्रदेशों में फैले इस क़ैलासी क्षेत्र में भूस्खलन की संभावना बनी रहती है। वायनाड और इडुक्की में विनाशकारी मलबे के प्रवाह से लेकर जोशीमठ और रामबन एन.एच.-44 में चरम ढलान के पतन तक, कमजोर पर्वतीय समुदाय गंभीर जान-माल के नुकसान का सामना कर रहे हैं।
+          - generic [ref=f20e152]:
+            - heading "Our Unified National Solution" [level=2] [ref=f20e156]
+            - paragraph [ref=f20e157]: भारत-लेंस सभी भारतीय पर्वतीय राज्यों में आपदा आने से पहले कार्रवाई योग्य प्रारंभिक चेतावनियाँ प्रदान करने के लिए उपग्रह फ़ीड, लाइव मौसम विज्ञान और भू-तकनीकी एआई को एकीकृत करता है।
+        - generic [ref=f20e158]:
+          - heading "Integrated API Ecosystem & Engines" [level=2] [ref=f20e163]
+          - paragraph [ref=f20e164]: "एप्लिकेशन कई लाइव बाहरी क्लाउड सेवाओं और भू-स्थानिक ए.पी.आई. को वातावरण में कॉन्फ़िगर किए गए, सहजता से जोड़ता है:"
+          - generic [ref=f20e165]:
+            - generic [ref=f20e166]:
+              - generic [ref=f20e167]: Google Maps API
+              - paragraph [ref=f20e170]: यह पैन-इंडिया जी.आई.एस. रेंडरिंग, भूभाग और संकर उपग्रह दृश्यों, समन्वय चयन, भू-संदर्भित खतरे के मार्कर और गतिशील मार्ग निगरानी प्रदान करता है।
+            - generic [ref=f20e171]:
+              - generic [ref=f20e172]: OpenWeatherMap API
+              - paragraph [ref=f20e174]: यह वास्तविक समय मौसम संबंधी टेलीमेट्री और लाइव रडार वर्षा टाइल ओवरले प्रदान करता है।
+            - generic [ref=f20e175]:
+              - generic [ref=f20e176]: GSI AI/ML Risk Model
+              - paragraph [ref=f20e180]: पूर्ववर्ती वर्षा सूचकांक, रेगोलिथ छिद्र-जल संतृप्ति और ढलान की सीमाओं का उपयोग करके गतिशील संवेदनशीलता की गणना करता है।
+            - generic [ref=f20e181]:
+              - generic [ref=f20e182]: ISRO Bhuvan & Broadcast
+              - paragraph [ref=f20e187]: यह बहुस्तरीय स्थलाकृतिक आधार टाइलों, वेब ऑडियो आपातकालीन सायरनों और बहुभाषा क्षेत्र सलाहकारों को एकीकृत करता है।
+        - heading "पूर्ण प्रणाली संरचना" [level=2] [ref=f20e188]
+        - generic [ref=f20e190]:
+          - generic [ref=f20e191]:
+            - generic [ref=f20e192]:
+              - generic [ref=f20e195]: OpenWeatherMap API
+              - generic [ref=f20e196]: प्रत्यक्ष वर्षा और रडार
+            - generic [ref=f20e197]:
+              - generic [ref=f20e200]: Google Maps API
+              - generic [ref=f20e201]: संकर जी.आई.एस. और भूभाग डी.ई.एम.
+            - generic [ref=f20e202]:
+              - generic [ref=f20e205]: GSI AI/ML Risk Model
+              - generic [ref=f20e206]: 4.2L वर्ग किलोमीटर स्लिढ़ रजिस्टर
+            - generic [ref=f20e207]:
+              - generic [ref=f20e212]: जनस्रोत रिपोर्ट
+              - generic [ref=f20e213]: क्षेत्र अधिकारी और मोबाइल जीपीएस
+          - generic [ref=f20e216]: भूस्थानिक डेटा पाइपलाइन और पूर्ववर्ती नमी गणक
+          - generic [ref=f20e219]:
+            - generic [ref=f20e220]: बहु-विविध अनुमानित एम.एल. जोखिम इंजन
+            - generic [ref=f20e221]: वर्षा उत्प्रेरक (35%) + मृदा संतृप्ति (25%) + ढलान ढाल (20%) + ऊँचाई (10%) + इतिहास (10%)
+          - generic [ref=f20e224]:
+            - generic [ref=f20e225]: अखंड भारत जी.आई.एस. कमान मानचित्र
+            - generic [ref=f20e228]: एन.डी.आर.एफ. और एस.डी.आर.एफ. प्रसारण चेतावनियाँ
+        - heading "राष्ट्रीय पर्वतीय गलियारे सक्रिय निगरानी में" [level=2] [ref=f20e232]
+        - generic [ref=f20e233]:
+          - generic [ref=f20e234]:
+            - heading "पश्चिमी हिमालय" [level=3] [ref=f20e235]
+            - paragraph [ref=f20e236]: Uttarakhand, Himachal, J&K
+            - generic [ref=f20e237]:
+              - generic [ref=f20e238]: "निगरानी:"
+              - text: Joshimath, Kedarnath, Shimla, Ramban NH-44
+          - generic [ref=f20e239]:
+            - heading "पश्चिमी घाट" [level=3] [ref=f20e240]
+            - paragraph [ref=f20e241]: Kerala, Maharashtra, Karnataka, TN
+            - generic [ref=f20e242]:
+              - generic [ref=f20e243]: "निगरानी:"
+              - text: Wayanad, Idukki, Irshalwadi, Kodagu, Ooty
+          - generic [ref=f20e244]:
+            - heading "उत्तर-पूर्व" [level=3] [ref=f20e245]
+            - paragraph [ref=f20e246]: Sikkim, WB, Assam, Meghalaya, Mizoram
+            - generic [ref=f20e247]:
+              - generic [ref=f20e248]: "निगरानी:"
+              - text: Gangtok, Darjeeling, Aizawl, Shillong, Tupul
+          - generic [ref=f20e249]:
+            - heading "पूर्वी घाट" [level=3] [ref=f20e250]
+            - paragraph [ref=f20e251]: Odisha, Andhra Pradesh
+            - generic [ref=f20e252]:
+              - generic [ref=f20e253]: "निगरानी:"
+              - text: Koraput, Araku Valley, Ananthagiri Ghat

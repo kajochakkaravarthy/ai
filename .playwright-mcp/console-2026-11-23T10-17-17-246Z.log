@@ -1,0 +1,2 @@
+[  320252ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://api.openweathermap.org/data/2.5/weather?lat=11.5543&lon=76.1340&appid=69cf3e42016f7cd4b7946d3e323375ef&units=metric:1
+[  327801ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://api.openweathermap.org/data/2.5/weather?lat=11.5543&lon=76.1340&appid=69cf3e42016f7cd4b7946d3e323375ef&units=metric:1

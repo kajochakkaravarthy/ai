@@ -1,0 +1,120 @@
+- generic [ref=f8e3]:
+  - complementary [ref=f8e4]:
+    - generic [ref=f8e5]:
+      - generic [ref=f8e6]:
+        - generic [ref=f8e7]: 🇮🇳
+        - generic [ref=f8e8]:
+          - heading "BHARAT-LENS" [level=1] [ref=f8e9]
+          - generic [ref=f8e10]: Pan-India Disaster Platform
+      - paragraph [ref=f8e11]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+    - navigation [ref=f8e12]:
+      - link "Dashboard" [ref=f8e13] [cursor=pointer]:
+        - /url: /
+      - link "Pan-India GIS Map" [ref=f8e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Risk Prediction" [ref=f8e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Early Warnings & Alerts" [ref=f8e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Incident Reports" [ref=f8e43] [cursor=pointer]:
+        - /url: /reports
+      - link "Geomorphic Analytics" [ref=f8e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "System Architecture" [ref=f8e52] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f8e57]:
+      - generic [ref=f8e58]:
+        - generic [ref=f8e59]: "Google Maps API:"
+        - generic [ref=f8e60]: Integrated
+      - generic [ref=f8e62]:
+        - generic [ref=f8e63]: "OpenWeatherMap:"
+        - generic [ref=f8e64]: Live Telemetry
+      - generic [ref=f8e66]:
+        - generic [ref=f8e67]: "Pan-India Stations:"
+        - generic [ref=f8e68]: 30+ Monitored
+  - generic [ref=f8e69]:
+    - banner [ref=f8e70]:
+      - generic [ref=f8e72]:
+        - generic [ref=f8e73]: 🇮🇳
+        - generic [ref=f8e74]:
+          - generic [ref=f8e75]:
+            - heading "BHARAT-LENS" [level=2] [ref=f8e76]
+            - generic [ref=f8e77]: National Disaster System
+          - paragraph [ref=f8e78]: National Landslide Early Warning & Geospatial Surveillance System • All-India Coverage
+      - generic [ref=f8e79]:
+        - combobox [ref=f8e84] [cursor=pointer]:
+          - option "🇮🇳 Pan-India" [selected]
+          - option "🏔️ Western Himalayas"
+          - option "🌊 Western Ghats"
+          - option "🌲 North-East"
+          - option "⛰️ Eastern Ghats"
+        - button "Satellites Online" [ref=f8e85] [cursor=pointer]
+        - button "English" [ref=f8e92] [cursor=pointer]
+        - link "4 active alerts" [ref=f8e97] [cursor=pointer]:
+          - /url: /alerts
+    - main [ref=f8e102]:
+      - generic [ref=f8e104]:
+        - generic [ref=f8e105]:
+          - generic [ref=f8e106]: 🇮🇳 National Disaster Management Initiative • SIH 2026
+          - heading "About BHARAT-LENS" [level=1] [ref=f8e107]
+          - paragraph [ref=f8e108]: Pan-India Landslide Early Warning, Geotechnical Susceptibility Prediction & Geospatial Intelligence Architecture
+        - generic [ref=f8e109]:
+          - generic [ref=f8e110]:
+            - heading "The Pan-India Hazard Landscape" [level=2] [ref=f8e116]
+            - paragraph [ref=f8e117]: Over 12.6% of India's landmass (approx. 4.2 lakh sq. km) spanning 19 States and Union Territories is chronically prone to landslides. From catastrophic debris flows in Wayanad & Idukki (Western Ghats) to extreme slope subsidence in Joshimath, Kedarnath & Ramban NH-44 (Western Himalayas) and torrential cloudburst triggered landslides in Sikkim & Manipur (North-East), vulnerable mountain communities face severe loss of life and critical infrastructure collapse.
+          - generic [ref=f8e118]:
+            - heading "Our Unified National Solution" [level=2] [ref=f8e122]
+            - paragraph [ref=f8e123]: BHARAT-LENS solves the limitation of fragmented municipal monitoring by unifying satellite feeds, live meteorology, and geotechnical AI. By leveraging Google Maps GIS API for Pan-India mapping, OpenWeatherMap API for real-time precipitation radar & telemetry, and Geological Survey of India (GSI) heuristics for slope-failure probability modeling, it delivers actionable early warnings before disaster strikes.
+        - generic [ref=f8e124]:
+          - heading "Integrated API Ecosystem & Engines" [level=2] [ref=f8e129]
+          - paragraph [ref=f8e130]: "The application seamlessly connects multiple live external cloud services and geospatial APIs configured in the environment:"
+          - generic [ref=f8e131]:
+            - generic [ref=f8e132]:
+              - generic [ref=f8e133]: Google Maps API
+              - paragraph [ref=f8e136]: Provides interactive Pan-India GIS rendering, terrain & hybrid satellite views, coordinate picking, georeferenced hazard markers, and dynamic route monitoring.
+            - generic [ref=f8e137]:
+              - generic [ref=f8e138]: OpenWeatherMap API
+              - paragraph [ref=f8e141]: Supplies real-time meteorological telemetry (rainfall intensity, atmospheric humidity, temperature, barometric pressure) and live radar precipitation tile overlays.
+            - generic [ref=f8e142]:
+              - generic [ref=f8e143]: GSI AI/ML Risk Model
+              - paragraph [ref=f8e147]: Calculates dynamic susceptibility using Antecedent Precipitation Index (API), regolith pore-water saturation, slope threshold angles, and historical event frequency.
+        - heading "End-to-End System Architecture" [level=2] [ref=f8e148]
+        - generic [ref=f8e150]:
+          - generic [ref=f8e151]:
+            - generic [ref=f8e152]:
+              - generic [ref=f8e155]: OpenWeatherMap API
+              - generic [ref=f8e156]: Live precipitation & radar
+            - generic [ref=f8e157]:
+              - generic [ref=f8e160]: Google Maps API
+              - generic [ref=f8e161]: Hybrid GIS & terrain DEM
+            - generic [ref=f8e162]:
+              - generic [ref=f8e165]: GSI Historical Data
+              - generic [ref=f8e166]: 4.2L sq. km slide registry
+            - generic [ref=f8e167]:
+              - generic [ref=f8e172]: Crowdsourced Reports
+              - generic [ref=f8e173]: Field officers & mobile GPS
+          - generic [ref=f8e176]: Geospatial Data Pipeline & Antecedent Moisture Calculator
+          - generic [ref=f8e179]:
+            - generic [ref=f8e180]: Multi-Variate Heuristic ML Risk Engine
+            - generic [ref=f8e181]: Rainfall Trigger (35%) + Soil Saturation (25%) + Slope Gradient (20%) + Altitude (10%) + History (10%)
+          - generic [ref=f8e184]:
+            - generic [ref=f8e185]: Pan-India GIS Command Map
+            - generic [ref=f8e188]: NDRF & SDRF Broadcast Alerts
+        - heading "National Mountain Corridors Under Active Surveillance" [level=2] [ref=f8e192]
+        - generic [ref=f8e193]:
+          - generic [ref=f8e194]:
+            - heading "Western Himalayas" [level=3] [ref=f8e195]
+            - paragraph [ref=f8e196]: Uttarakhand, Himachal, J&K
+            - generic [ref=f8e197]: "Monitored: Joshimath, Kedarnath, Shimla, Ramban NH-44"
+          - generic [ref=f8e198]:
+            - heading "Western Ghats & Konkan" [level=3] [ref=f8e199]
+            - paragraph [ref=f8e200]: Kerala, Maharashtra, Karnataka, TN
+            - generic [ref=f8e201]: "Monitored: Wayanad, Idukki, Irshalwadi, Kodagu, Ooty"
+          - generic [ref=f8e202]:
+            - heading "North-Eastern Region" [level=3] [ref=f8e203]
+            - paragraph [ref=f8e204]: Sikkim, WB, Assam, Meghalaya, Mizoram
+            - generic [ref=f8e205]: "Monitored: Gangtok, Darjeeling, Aizawl, Shillong, Tupul"
+          - generic [ref=f8e206]:
+            - heading "Eastern Ghats & Central" [level=3] [ref=f8e207]
+            - paragraph [ref=f8e208]: Odisha, Andhra Pradesh
+            - generic [ref=f8e209]: "Monitored: Koraput, Araku Valley, Ananthagiri Ghat"

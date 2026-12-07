@@ -1,0 +1,54 @@
+- generic [ref=f6e3]:
+  - complementary [ref=f6e4]:
+    - heading "NER-LENS Smart India Hackathon 2026 Prototype" [level=1] [ref=f6e6]:
+      - text: NER-LENS
+      - generic [ref=f6e7]: Smart India Hackathon 2026 Prototype
+    - navigation [ref=f6e8]:
+      - link "Dashboard" [ref=f6e9] [cursor=pointer]:
+        - /url: /
+      - link "Risk Map" [ref=f6e15] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Prediction" [ref=f6e18] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Alerts" [ref=f6e21] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Reports" [ref=f6e25] [cursor=pointer]:
+        - /url: /reports
+      - link "Analytics" [ref=f6e29] [cursor=pointer]:
+        - /url: /analytics
+      - link "About" [ref=f6e32] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f6e36]:
+      - generic [ref=f6e37]: System Status
+      - paragraph [ref=f6e40]: All systems operational
+      - paragraph [ref=f6e41]: "Last updated: 2 minutes ago"
+  - generic [ref=f6e42]:
+    - banner [ref=f6e43]:
+      - heading "North Eastern Region Landslide Early Warning & Monitoring System" [level=2] [ref=f6e45]
+      - generic [ref=f6e46]:
+        - button "Network Online" [ref=f6e47]
+        - button "English" [ref=f6e54]
+        - button [ref=f6e59]
+    - main [ref=f6e64]:
+      - generic [ref=f6e66]:
+        - generic [ref=f6e67]:
+          - generic [ref=f6e68]:
+            - heading "GIS Risk Map" [level=1] [ref=f6e69]
+            - paragraph [ref=f6e70]: Detailed geographical view of landslide vulnerable zones
+          - generic [ref=f6e71]:
+            - button "All" [ref=f6e72]
+            - button "Critical" [ref=f6e73]
+            - button "High" [ref=f6e74]
+            - button "Moderate" [ref=f6e75]
+            - button "Low" [ref=f6e76]
+        - generic [ref=f6e79]:
+          - generic [ref=f6e82]:
+            - checkbox "Live Weather" [ref=f6e83] [cursor=pointer]
+            - generic [ref=f6e84] [cursor=pointer]: Live Weather
+          - generic [ref=f6e85]:
+            - heading "Risk Level" [level=4] [ref=f6e86]
+            - generic [ref=f6e87]:
+              - generic [ref=f6e88]: Critical
+              - generic [ref=f6e90]: High
+              - generic [ref=f6e92]: Moderate
+              - generic [ref=f6e94]: Low

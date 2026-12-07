@@ -1,0 +1,134 @@
+- generic [ref=e5] [cursor=pointer]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic [ref=e37]: BHARAT-LENS
+          - generic [ref=e38]: 🇮🇳
+          - generic [ref=e39]: National Disaster System
+          - generic [ref=e40]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+          - generic:
+            - group:
+              - button "Dashboard" [ref=e41]
+              - button "Pan-India GIS Map" [active] [ref=e42]
+              - button "AI Risk Prediction" [ref=e43]
+              - button "Early Warnings & Alerts" [ref=e44]
+              - button "Field Incident Reports" [ref=e45]
+              - button "Geomorphic Analytics" [ref=e46]
+              - button "System Architecture" [ref=e47]
+              - button "Officer Command Portal" [ref=e48]
+          - generic [ref=e49]: Dr. Rajeshwar Sharma
+          - generic [ref=e50]: RS
+          - generic [ref=e51]: GSI Geoscientist
+          - generic [ref=e52]: "Google Maps API:"
+          - generic [ref=e53]: "OpenWeatherMap:"
+          - generic [ref=e54]: "Pan-India Stations:"
+          - button "Sign Out" [ref=e55]
+          - generic [ref=e56]: Integrated
+          - generic [ref=e57]: Live Telemetry
+          - generic [ref=e58]: 30+ Monitored
+          - button "×" [ref=e59]
+          - 'button "Sound Alert: OFF" [ref=e60]'
+          - generic [ref=e61]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+          - generic [ref=e62]: CRITICAL NDMA ALERT
+          - button "🇮🇳 BHARAT-LENS National Disaster System National Landslide Early Warning & Geospatial Surveillance System" [ref=e63]
+          - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=e64]
+          - button "Active Alerts" [ref=e65]
+          - button "उपग्रह" [ref=e66]
+          - button "English" [ref=e67]
+          - button "🇮🇳 All India" [ref=e68]
+          - generic [ref=e69]: "3"
+          - generic:
+            - generic:
+              - group:
+                - generic [ref=e70]: NATIONAL LANDSLIDE EARLY WARNING
+                - generic [ref=e71]: Geological Survey of India & NDMA Integrated Command
+                - generic [ref=e72]: Pan-India Disaster Risk Monitoring Dashboard
+                - button "Report Incident" [ref=e73]
+                - generic [ref=e74]: Live multi-sensor geotechnical and OpenWeatherMap satellite surveillance across high-vulnerability hill corridors.
+                - group:
+                  - button "🇮🇳 All India Overview" [ref=e75]
+                  - button "🏔️ Western Himalayas" [ref=e76]
+                  - button "🌊 Western Ghats & Konkan" [ref=e77]
+                  - button "🌲 North-Eastern Region" [ref=e78]
+                  - button "⛰️ Eastern Ghats" [ref=e79]
+                - generic [ref=e80]: CRITICAL & HIGH RISK
+                - generic [ref=e81]: ACTIVE ALERTS
+                - generic [ref=e82]: FIELD INCIDENTS
+                - generic [ref=e83]: BLOCKED CORRIDORS
+                - generic [ref=e84]: MONITORED STATIONS
+                - generic [ref=e85]: "21"
+                - generic [ref=e86]: "3"
+                - generic [ref=e87]: "5"
+                - generic [ref=e88]: "7"
+                - generic [ref=e89]: "21"
+                - generic [ref=e90]: 8 Critical hotspots
+                - generic [ref=e91]: Real-time threshold breaches
+                - generic [ref=e92]: Citizens & Field Officers
+                - generic [ref=e93]: Immediate clearance req.
+                - generic [ref=e94]: Telemetry sensors active
+                - generic [ref=e95]: Pan-India Geospatial Risk Surveillance
+                - generic [ref=e96]: All India
+                - button "Full Screen GIS →" [ref=e97]
+                - generic [ref=e98]: Live Weather Feed (OpenWeatherMap)
+                - generic [ref=e99]:
+                  - button [ref=e100]
+                  - button [ref=e101]
+                  - button [ref=e102]
+                  - button [ref=e103]
+                  - button [ref=e104]
+                  - button [ref=e105]
+                  - button [ref=e106]
+                  - button [ref=e107]
+                  - button [ref=e108]
+                  - button [ref=e109]
+                  - button [ref=e110]
+                  - button [ref=e111]
+                  - button [ref=e112]
+                  - button [ref=e113]
+                  - button [ref=e114]
+                  - button [ref=e115]
+                  - button [ref=e116]
+                  - button [ref=e117]
+                - button "Show menu 🇮🇳 India" [ref=e118]
+                - button "Satellite" [ref=e119]
+                - generic [ref=e120]: LIVE PRECIPITATION RADAR
+                - button "Street" [ref=e121]
+                - generic [ref=e122]: Direct satellite sensor feed
+                - group:
+                  - button "Wayanad" [ref=e123]
+                  - button "Joshimath" [ref=e124]
+                  - button "Shimla" [ref=e125]
+                  - button "Gangtok" [ref=e126]
+                  - button "Ramban" [ref=e127]
+                - generic [ref=e128]: Kalpatta, IN
+                - generic [ref=e129]: 28.6°C
+                - generic [ref=e130]: Rainfall Telemetry
+                - generic [ref=e131]: clear sky
+                - generic [ref=e132]: Trace rain
+                - generic [ref=e133]: Humidity
+                - generic [ref=e134]: 41%
+                - generic [ref=e135]: Wind
+                - generic [ref=e136]: 1.3 m/s
+                - generic [ref=e137]: Critical Warning Feed
+                - button "View All (6)" [ref=e138]
+                - generic [ref=e139]: WESTERN GHATS • CRITICAL
+                - generic [ref=e140]: 4 minutes ago
+                - generic [ref=e141]: Precipitation threshold >200mm breached + severe saturated regolith slope failure warning.
+                - generic [ref=e142]: WESTERN HIMALAYAS • CRITICAL
+                - generic [ref=e143]: 12 minutes ago
+                - generic [ref=e144]: "RISK:"
+                - generic [ref=e145]: Crit
+                - generic [ref=e146]: High
+                - generic [ref=e147]: Mod
+                - generic [ref=e148]: Low
+                - generic [ref=e149]: "RADAR:"
+                - button "Rain" [ref=e150]
+                - button "Clouds" [ref=e151]
+                - button "Wind" [ref=e152]
+                - button "IMD" [ref=e153]
+                - generic [ref=e154]: Active ground subsidence combined with continuous monsoon downpour accelerating fissures.
+                - generic [ref=e155]: WESTERN HIMALAYAS • CRITICAL
+                - generic [ref=e156]: 20 minutes ago
+                - generic [ref=e157]: Shooting stones and massive mud debris avalanche blocking NH-44 at Panthyal.
+          - button "Report Incident" [ref=e158]

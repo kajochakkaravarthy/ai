@@ -1,0 +1,109 @@
+- generic [ref=f4e3]:
+  - complementary [ref=f4e4]:
+    - heading "NER-LENS Smart India Hackathon 2026 Prototype" [level=1] [ref=f4e6]:
+      - text: NER-LENS
+      - generic [ref=f4e7]: Smart India Hackathon 2026 Prototype
+    - navigation [ref=f4e8]:
+      - link "Dashboard" [ref=f4e9] [cursor=pointer]:
+        - /url: /
+      - link "Risk Map" [ref=f4e15] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Prediction" [ref=f4e18] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Alerts" [ref=f4e21] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Reports" [ref=f4e25] [cursor=pointer]:
+        - /url: /reports
+      - link "Analytics" [ref=f4e29] [cursor=pointer]:
+        - /url: /analytics
+      - link "About" [ref=f4e32] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f4e36]:
+      - generic [ref=f4e37]: System Status
+      - paragraph [ref=f4e40]: All systems operational
+      - paragraph [ref=f4e41]: "Last updated: 2 minutes ago"
+  - generic [ref=f4e42]:
+    - banner [ref=f4e43]:
+      - heading "North Eastern Region Landslide Early Warning & Monitoring System" [level=2] [ref=f4e45]
+      - generic [ref=f4e46]:
+        - button "Network Online" [ref=f4e47]
+        - button "English" [ref=f4e54]
+        - button [ref=f4e59]
+    - main [ref=f4e64]:
+      - generic [ref=f4e66]:
+        - generic [ref=f4e67]:
+          - generic [ref=f4e68]:
+            - heading "Disaster Risk Monitoring Dashboard" [level=1] [ref=f4e69]
+            - paragraph [ref=f4e70]: Real-time landslide risk overview for the North Eastern Region
+          - button "Report Incident" [ref=f4e71]
+        - generic [ref=f4e74]:
+          - generic [ref=f4e75]:
+            - heading "High Risk Zones" [level=3] [ref=f4e77]
+            - generic [ref=f4e81]: "6"
+            - paragraph [ref=f4e82]: +2 since yesterday
+          - generic [ref=f4e83]:
+            - heading "Active Alerts" [level=3] [ref=f4e85]
+            - generic [ref=f4e91]: "2"
+            - paragraph [ref=f4e92]: 2 critical
+          - generic [ref=f4e93]:
+            - heading "Reported Incidents" [level=3] [ref=f4e95]
+            - generic [ref=f4e102]: "3"
+            - paragraph [ref=f4e103]: Last 24 hours
+          - generic [ref=f4e104]:
+            - heading "Blocked Roads" [level=3] [ref=f4e106]
+            - generic [ref=f4e110]: "2"
+            - paragraph [ref=f4e111]: Immediate action req.
+          - generic [ref=f4e112]:
+            - heading "Areas Monitored" [level=3] [ref=f4e114]
+            - generic [ref=f4e118]: "10"
+            - paragraph [ref=f4e119]: All sensors online
+        - generic [ref=f4e120]:
+          - generic [ref=f4e121]:
+            - generic [ref=f4e122]:
+              - heading "Landslide Risk Map" [level=3] [ref=f4e123]
+              - generic [ref=f4e124]: Northeast India
+            - generic [ref=f4e126]:
+              - generic [ref=f4e129]:
+                - checkbox "Live Weather" [ref=f4e130] [cursor=pointer]
+                - generic [ref=f4e131] [cursor=pointer]: Live Weather
+              - generic [ref=f4e132]:
+                - heading "Risk Level" [level=4] [ref=f4e133]
+                - generic [ref=f4e134]:
+                  - generic [ref=f4e135]: Critical
+                  - generic [ref=f4e137]: High
+                  - generic [ref=f4e139]: Moderate
+                  - generic [ref=f4e141]: Low
+          - generic [ref=f4e143]:
+            - generic [ref=f4e144]:
+              - heading "Current Conditions" [level=3] [ref=f4e145]
+              - generic [ref=f4e146]:
+                - generic [ref=f4e147]:
+                  - generic [ref=f4e148]: Rainfall (24h)
+                  - generic [ref=f4e149]: 142 mm
+                - generic [ref=f4e150]:
+                  - generic [ref=f4e151]: Temperature
+                  - generic [ref=f4e152]: 24°C
+                - generic [ref=f4e153]:
+                  - generic [ref=f4e154]: Humidity
+                  - generic [ref=f4e155]: 87%
+                - generic [ref=f4e156]:
+                  - generic [ref=f4e157]: Forecast
+                  - generic [ref=f4e158]: Heavy Rain
+                - generic [ref=f4e159]:
+                  - generic [ref=f4e160]: Risk Impact
+                  - generic [ref=f4e161]: HIGH
+            - generic [ref=f4e162]:
+              - generic [ref=f4e163]:
+                - heading "Recent Alerts" [level=3] [ref=f4e164]
+                - button "View All" [ref=f4e165]
+              - generic [ref=f4e166]:
+                - generic [ref=f4e167]:
+                  - generic [ref=f4e168]:
+                    - generic [ref=f4e169]: Critical
+                    - generic [ref=f4e170]: 10 minutes ago
+                  - paragraph [ref=f4e171]: Extreme rainfall + saturated soil + steep slope
+                - generic [ref=f4e172]:
+                  - generic [ref=f4e173]:
+                    - generic [ref=f4e174]: Critical
+                    - generic [ref=f4e175]: 25 minutes ago
+                  - paragraph [ref=f4e176]: Continuous heavy downpour leading to potential slope failure

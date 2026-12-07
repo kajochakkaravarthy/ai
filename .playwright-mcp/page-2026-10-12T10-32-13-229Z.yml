@@ -1,0 +1,184 @@
+- generic [ref=f9e3]:
+  - complementary [ref=f9e4]:
+    - generic [ref=f9e5]:
+      - generic [ref=f9e6]:
+        - generic [ref=f9e7]: 🇮🇳
+        - generic [ref=f9e8]:
+          - heading "BHARAT-LENS" [level=1] [ref=f9e9]
+          - generic [ref=f9e10]: Pan-India Disaster Platform
+      - paragraph [ref=f9e11]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+    - navigation [ref=f9e12]:
+      - link "Dashboard" [ref=f9e13] [cursor=pointer]:
+        - /url: /
+      - link "Pan-India GIS Map" [ref=f9e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Risk Prediction" [ref=f9e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Early Warnings & Alerts" [ref=f9e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Incident Reports" [ref=f9e43] [cursor=pointer]:
+        - /url: /reports
+      - link "Geomorphic Analytics" [ref=f9e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "System Architecture" [ref=f9e52] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f9e57]:
+      - generic [ref=f9e58]:
+        - generic [ref=f9e59]: "Google Maps API:"
+        - generic [ref=f9e60]: Integrated
+      - generic [ref=f9e62]:
+        - generic [ref=f9e63]: "OpenWeatherMap:"
+        - generic [ref=f9e64]: Live Telemetry
+      - generic [ref=f9e66]:
+        - generic [ref=f9e67]: "Pan-India Stations:"
+        - generic [ref=f9e68]: 30+ Monitored
+  - generic [ref=f9e69]:
+    - banner [ref=f9e70]:
+      - generic [ref=f9e71]:
+        - button [ref=f9e72]
+        - generic [ref=f9e74]:
+          - generic [ref=f9e75]: 🇮🇳
+          - heading "BHARAT-LENS" [level=2] [ref=f9e78]
+      - generic [ref=f9e79]:
+        - button "Toggle Network Cache Mode" [ref=f9e80]
+        - button [ref=f9e86]
+        - link "4 active alerts" [ref=f9e90] [cursor=pointer]:
+          - /url: /alerts
+    - main [ref=f9e95]:
+      - generic [ref=f9e97]:
+        - generic [ref=f9e98]:
+          - generic [ref=f9e99]:
+            - generic [ref=f9e100]:
+              - generic [ref=f9e101]: National Landslide Early Warning
+              - generic [ref=f9e102]: Geological Survey of India & NDMA Integrated Command
+            - heading "Pan-India Disaster Risk Monitoring Dashboard" [level=1] [ref=f9e103]
+            - paragraph [ref=f9e104]: Live multi-sensor geotechnical and OpenWeatherMap satellite surveillance across high-vulnerability hill corridors.
+          - button "Report Incident" [ref=f9e106]
+        - generic [ref=f9e109]:
+          - button "🇮🇳 All India Overview" [ref=f9e110]
+          - button "🏔️ Western Himalayas" [ref=f9e111]
+          - button "🌊 Western Ghats & Konkan" [ref=f9e112]
+          - button "🌲 North-Eastern Region" [ref=f9e113]
+          - button "⛰️ Eastern Ghats" [ref=f9e114]
+        - generic [ref=f9e115]:
+          - generic [ref=f9e116]:
+            - heading "Critical & High Risk" [level=3] [ref=f9e118]
+            - generic [ref=f9e122]: "25"
+            - paragraph [ref=f9e123]: 9 Critical hotspots
+          - generic [ref=f9e124]:
+            - heading "Active Alerts" [level=3] [ref=f9e126]
+            - generic [ref=f9e132]: "4"
+            - paragraph [ref=f9e133]: Real-time threshold breaches
+          - generic [ref=f9e134]:
+            - heading "Field Incidents" [level=3] [ref=f9e136]
+            - generic [ref=f9e143]: "5"
+            - paragraph [ref=f9e144]: Citizens & Field Officers
+          - generic [ref=f9e145]:
+            - heading "Blocked Corridors" [level=3] [ref=f9e147]
+            - generic [ref=f9e151]: "8"
+            - paragraph [ref=f9e152]: Immediate clearance req.
+          - generic [ref=f9e153]:
+            - heading "Monitored Stations" [level=3] [ref=f9e155]
+            - generic [ref=f9e159]: "30"
+            - paragraph [ref=f9e160]: Telemetry sensors active
+        - generic [ref=f9e161]:
+          - generic [ref=f9e162]:
+            - generic [ref=f9e163]:
+              - generic [ref=f9e164]:
+                - heading "Pan-India Geospatial Risk Surveillance" [level=3] [ref=f9e165]
+                - generic [ref=f9e166]: All India
+              - link "Full Screen GIS →" [ref=f9e167] [cursor=pointer]:
+                - /url: /risk-map
+            - generic [ref=f9e169]:
+              - generic:
+                - generic [ref=f9e170]:
+                  - button "🇮🇳 Pan-India" [ref=f9e171]
+                  - button "🏔️ Western Himalayas" [ref=f9e173]
+                  - button "🌲 North-East Region" [ref=f9e175]
+                  - button "🌊 Western Ghats & Konkan" [ref=f9e177]
+                  - button "⛰️ Eastern Ghats" [ref=f9e179]
+                - generic [ref=f9e181]:
+                  - generic [ref=f9e182]:
+                    - button "Google Maps" [disabled] [ref=f9e183]
+                    - button "Leaflet Satellite" [ref=f9e187]
+                  - button "Refresh Live OpenWeatherMap Telemetry" [disabled] [ref=f9e193]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button [ref=f9e199] [cursor=pointer]
+                      - button [ref=f9e203] [cursor=pointer]
+                      - button [ref=f9e207] [cursor=pointer]
+                      - button [ref=f9e211] [cursor=pointer]
+                      - button [ref=f9e215] [cursor=pointer]
+                      - button [ref=f9e219] [cursor=pointer]
+                      - button [ref=f9e223] [cursor=pointer]
+                      - button [ref=f9e227] [cursor=pointer]
+                      - button [ref=f9e231] [cursor=pointer]
+                      - button [ref=f9e235] [cursor=pointer]
+                      - button [ref=f9e239] [cursor=pointer]
+                      - button [ref=f9e243] [cursor=pointer]
+                      - button [ref=f9e247] [cursor=pointer]
+                      - button [ref=f9e251] [cursor=pointer]
+                      - button [ref=f9e255] [cursor=pointer]
+                      - button [ref=f9e259] [cursor=pointer]
+                      - button [ref=f9e263] [cursor=pointer]
+                      - button [ref=f9e267] [cursor=pointer]
+                      - button [ref=f9e271] [cursor=pointer]
+                      - button [ref=f9e275] [cursor=pointer]
+                      - button [ref=f9e279] [cursor=pointer]
+                      - button [ref=f9e283] [cursor=pointer]
+                      - button [ref=f9e287] [cursor=pointer]
+                      - button [ref=f9e291] [cursor=pointer]
+                      - button [ref=f9e295] [cursor=pointer]
+                      - button [ref=f9e299] [cursor=pointer]
+                      - button [ref=f9e303] [cursor=pointer]
+                      - button [ref=f9e307] [cursor=pointer]
+                      - button [ref=f9e311] [cursor=pointer]
+                      - button [ref=f9e315] [cursor=pointer]
+                  - generic [ref=f9e319]:
+                    - link "Leaflet" [ref=f9e320] [cursor=pointer]:
+                      - /url: https://leafletjs.com
+                    - text: "| ©"
+                    - link "Esri" [ref=f9e325] [cursor=pointer]:
+                      - /url: https://www.esri.com/
+                    - text: ", Earthstar Geographics"
+              - generic [ref=f9e326]:
+                - generic [ref=f9e327]: "OWM Radar:"
+                - button "Precipitation" [ref=f9e330]
+                - button "Clouds" [ref=f9e333]
+                - button "Wind" [ref=f9e336]
+                - button "Animations" [ref=f9e342]
+          - generic [ref=f9e346]:
+            - generic [ref=f9e347]:
+              - generic [ref=f9e349]:
+                - heading "Live Weather Feed (OpenWeatherMap)" [level=3] [ref=f9e350]
+                - text: Direct satellite sensor feed
+              - generic [ref=f9e359]:
+                - button "Wayanad" [ref=f9e360]
+                - button "Joshimath" [ref=f9e361]
+                - button "Shimla" [ref=f9e362]
+                - button "Gangtok" [ref=f9e363]
+                - button "Ramban" [ref=f9e364]
+              - generic [ref=f9e365]: Fetching OpenWeatherMap telemetry...
+            - generic [ref=f9e366]:
+              - generic [ref=f9e367]:
+                - heading "Critical Warning Feed" [level=3] [ref=f9e368]
+                - link "View All (6)" [ref=f9e369] [cursor=pointer]:
+                  - /url: /alerts
+              - generic [ref=f9e370]:
+                - generic [ref=f9e371]:
+                  - generic [ref=f9e372]:
+                    - generic [ref=f9e373]: Western Ghats • Critical
+                    - generic [ref=f9e374]: 4 minutes ago
+                  - paragraph [ref=f9e375]: Precipitation threshold >200mm breached + severe saturated regolith slope failure warning.
+                - generic [ref=f9e376]:
+                  - generic [ref=f9e377]:
+                    - generic [ref=f9e378]: Western Himalayas • Critical
+                    - generic [ref=f9e379]: 12 minutes ago
+                  - paragraph [ref=f9e380]: Active ground subsidence combined with continuous monsoon downpour accelerating fissures.
+                - generic [ref=f9e381]:
+                  - generic [ref=f9e382]:
+                    - generic [ref=f9e383]: Western Himalayas • Critical
+                    - generic [ref=f9e384]: 20 minutes ago
+                  - paragraph [ref=f9e385]: Shooting stones and massive mud debris avalanche blocking NH-44 at Panthyal.

@@ -1,0 +1,230 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: 🇮🇳
+        - generic [ref=e8]:
+          - heading "ഭാരത്-ലെൻസ്" [level=1] [ref=e760]
+          - generic [ref=e10]: ദേശീയ ദുരന്ത നിവാരണ സംവിധാനം
+      - paragraph [ref=e11]: സ്മാർട്ട് ഇന്ത്യ ഹാക്കത്തോൺ 2026 പ്രോട്ടോടൈപ്പ് • ജിഎസ്ഐ & എൻഡിഎംഎ
+    - navigation [ref=e12]:
+      - link "ഡാഷ്‌ബോർഡ്" [ref=e761] [cursor=pointer]:
+        - /url: /
+      - link "ഭൂപടം (GIS മാപ്പ്)" [ref=e762] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI സാധ്യത പ്രവചനം" [ref=e763] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "മുന്നറിയിപ്പുകൾ" [ref=e764] [cursor=pointer]:
+        - /url: /alerts
+      - link "ഫീൽഡ് റിപ്പോർട്ടുകൾ" [ref=e765] [cursor=pointer]:
+        - /url: /reports
+      - link "വിശകലനം" [ref=e766] [cursor=pointer]:
+        - /url: /analytics
+      - link "സാങ്കേതിക വിവരങ്ങൾ" [ref=e767] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - generic [ref=e59]: "Google Maps API:"
+        - generic [ref=e60]: Integrated
+      - generic [ref=e62]:
+        - generic [ref=e63]: "OpenWeatherMap:"
+        - generic [ref=e64]: Live Telemetry
+      - generic [ref=e66]:
+        - generic [ref=e67]: "Pan-India Stations:"
+        - generic [ref=e68]: 30+ Monitored
+  - generic [ref=e69]:
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]: അടിയന്തര എൻഡിഎംഎ മുന്നറിയിപ്പ്
+          - generic [ref=e76]: വയനാട്, ജോഷിമഠ്, രാംബാൻ പാതകളിൽ ഉരുൾപൊട്ടൽ സാധ്യത അതിതീവ്രം. അതിശക്തമായ മഴ തുടരുന്നു.
+        - generic [ref=e77]:
+          - 'button "ശബ്ദ മുന്നറിയിപ്പ്: OFF" [ref=e768] [cursor=pointer]'
+          - button "×" [ref=e84]
+      - banner [ref=e85]:
+        - generic [ref=e87]:
+          - generic [ref=e88]: 🇮🇳
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - heading "ഭാരത്-ലെൻസ്" [level=2] [ref=e769]
+              - generic [ref=e92]: ദേശീയ ദുരന്ത നിവാരണ സംവിധാനം
+            - paragraph [ref=e93]: ദേശീയ ഉരുൾപൊട്ടൽ മുൻകൂർ മുന്നറിയിപ്പ് സംവിധാനം • അഖിലേന്ത്യാ കവറേജ്
+        - generic [ref=e94]:
+          - combobox [ref=e99] [cursor=pointer]:
+            - option "🇮🇳 ഇന്ത്യ മുഴുവൻ" [selected]
+            - option "🏔️ പശ്ചിമ ഹിമാലയം"
+            - option "🌊 പശ്ചിമഘട്ടം"
+            - option "🌲 വടക്കുകിഴക്കൻ മേഖല"
+            - option "⛰️ കിഴക്കൻഘട്ടം"
+          - button "ഉപഗ്രഹങ്ങൾ ഓൺലൈൻ" [ref=e770] [cursor=pointer]
+          - button "മലയാളം" [ref=e771] [cursor=pointer]
+          - link "4 സജീവ മുന്നറിയിപ്പുകൾ" [ref=e772] [cursor=pointer]:
+            - /url: /alerts
+    - main [ref=e117]:
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - generic [ref=e122]:
+              - generic [ref=e123]: National Landslide Early Warning
+              - generic [ref=e124]: Geological Survey of India & NDMA Integrated Command
+            - heading "അഖിലേന്ത്യാ ദുരന്ത നിരീക്ഷണ കേന്ദ്രം" [level=1] [ref=e773]
+            - paragraph [ref=e126]: പശ്ചിമഘട്ടത്തിലും ഹിമാലയത്തിലും തത്സമയ ജിയോടെക്നിക്കൽ, കാലാവസ്ഥാ ഉപഗ്രഹ നിരീക്ഷണം.
+          - button "അപകടം റിപ്പോർട്ട് ചെയ്യുക" [ref=e774] [cursor=pointer]
+        - generic [ref=e131]:
+          - button "🇮🇳 ഇന്ത്യ മുഴുവൻ" [ref=e775] [cursor=pointer]
+          - button "🏔️ പശ്ചിമ ഹിമാലയം" [ref=e776] [cursor=pointer]
+          - button "🌊 പശ്ചിമഘട്ടം" [ref=e777] [cursor=pointer]
+          - button "🌲 വടക്കുകിഴക്കൻ മേഖല" [ref=e778] [cursor=pointer]
+          - button "⛰️ കിഴക്കൻഘട്ടം" [ref=e779] [cursor=pointer]
+        - generic [ref=e137]:
+          - generic [ref=e138]:
+            - heading "അതിതീവ്ര & തീവ്ര മേഖലകൾ" [level=3] [ref=e780]
+            - generic [ref=e144]: "25"
+            - paragraph [ref=e145]: 9 തീവ്രമേഖലകൾ
+          - generic [ref=e146]:
+            - heading "സജീവ മുന്നറിയിപ്പുകൾ" [level=3] [ref=e781]
+            - generic [ref=e154]: "4"
+            - paragraph [ref=e155]: പരിധി ലംഘനങ്ങൾ
+          - generic [ref=e156]:
+            - heading "ഫീൽഡ് റിപ്പോർട്ടുകൾ" [level=3] [ref=e782]
+            - generic [ref=e165]: "5"
+            - paragraph [ref=e166]: ഉദ്യോഗസ്ഥരും നാട്ടുകാരും
+          - generic [ref=e167]:
+            - heading "തടസ്സപ്പെട്ട പാതകൾ" [level=3] [ref=e783]
+            - generic [ref=e173]: "8"
+            - paragraph [ref=e174]: ഉടൻ തുറക്കേണ്ടവ
+          - generic [ref=e175]:
+            - heading "നിരീക്ഷണ കേന്ദ്രങ്ങൾ" [level=3] [ref=e784]
+            - generic [ref=e181]: "30"
+            - paragraph [ref=e182]: സജീവ സെൻസറുകൾ
+        - generic [ref=e183]:
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - generic [ref=e186]:
+                - heading "Pan-India Geospatial Risk Surveillance" [level=3] [ref=e187]
+                - generic [ref=e188]: All India
+              - link "Full Screen GIS →" [ref=e189] [cursor=pointer]:
+                - /url: /risk-map
+            - generic [ref=e191]:
+              - generic:
+                - generic [ref=e194]:
+                  - button "🇮🇳 All India" [ref=e195] [cursor=pointer]
+                  - button "🏔️ Himalayas" [ref=e197] [cursor=pointer]
+                  - button "🌲 North-East" [ref=e199] [cursor=pointer]
+                  - button "🌊 W-Ghats" [ref=e201] [cursor=pointer]
+                  - button "⛰️ E-Ghats" [ref=e203] [cursor=pointer]
+                - generic [ref=e205]:
+                  - generic [ref=e206]:
+                    - button "Google" [ref=e207] [cursor=pointer]
+                    - button "Satellite" [ref=e211] [cursor=pointer]
+                  - button "Refresh Real-time OpenWeatherMap Telemetry" [ref=e217] [cursor=pointer]
+              - generic [ref=e447]:
+                - generic:
+                  - button "Keyboard shortcuts"
+                - region "Map" [ref=e448]
+                - generic [ref=e449]:
+                  - generic [ref=e572]:
+                    - generic:
+                      - generic:
+                        - button [ref=e574] [cursor=pointer]
+                        - button [ref=e575] [cursor=pointer]
+                        - button [ref=e576] [cursor=pointer]
+                        - button [ref=e577] [cursor=pointer]
+                        - button [ref=e578] [cursor=pointer]
+                        - button [ref=e579] [cursor=pointer]
+                        - button [ref=e580] [cursor=pointer]
+                        - button [ref=e581] [cursor=pointer]
+                        - button [ref=e582] [cursor=pointer]
+                        - button [ref=e583] [cursor=pointer]
+                        - button [ref=e584] [cursor=pointer]
+                        - button [ref=e585] [cursor=pointer]
+                        - button [ref=e586] [cursor=pointer]
+                        - button [ref=e587] [cursor=pointer]
+                        - button [ref=e588] [cursor=pointer]
+                        - button [ref=e589] [cursor=pointer]
+                        - button [ref=e590] [cursor=pointer]
+                        - button [ref=e591] [cursor=pointer]
+                        - button [ref=e592] [cursor=pointer]
+                        - button [ref=e593] [cursor=pointer]
+                        - button [ref=e594] [cursor=pointer]
+                        - button [ref=e595] [cursor=pointer]
+                        - button [ref=e596] [cursor=pointer]
+                        - button [ref=e597] [cursor=pointer]
+                        - button [ref=e598] [cursor=pointer]
+                        - button [ref=e599] [cursor=pointer]
+                        - button [ref=e600] [cursor=pointer]
+                        - button [ref=e601] [cursor=pointer]
+                        - button [ref=e602] [cursor=pointer]
+                        - button [ref=e603] [cursor=pointer]
+                  - iframe [aria-hidden] [ref=e604]
+                  - link "Open this area in Google Maps (opens a new window)" [ref=e606] [cursor=pointer]:
+                    - /url: https://maps.google.com/maps?ll=22.5937,78.9629&z=6&t=h&hl=en&gl=US&mapclient=apiv3
+                    - img "Google" [ref=e608]
+                  - generic [ref=e609]:
+                    - button "Keyboard shortcuts" [ref=e615] [cursor=pointer]
+                    - generic [ref=e616]: Map data ©2026 Google Imagery ©2026 NASA
+                    - link "Terms (opens in new tab)" [ref=e625] [cursor=pointer]:
+                      - /url: https://www.google.com/intl/en_US/help/terms_maps.html
+                      - text: Terms
+              - generic:
+                - generic [ref=e345]:
+                  - generic [ref=e346]: Critical
+                  - generic [ref=e349]: High
+                  - generic [ref=e352]: Moderate
+                  - generic [ref=e355]: Low
+                - generic [ref=e358]:
+                  - generic [ref=e359]: "റഡാർ:"
+                  - button "മഴ" [ref=e785] [cursor=pointer]
+                  - button "മേഘങ്ങൾ" [ref=e786] [cursor=pointer]
+                  - button "കാറ്റ്" [ref=e787] [cursor=pointer]
+                  - button "ഭുവൻ WMS" [ref=e788] [cursor=pointer]
+                  - button "IMD ഡോപ്ലർ" [ref=e789] [cursor=pointer]
+                  - 'button "Weather Particle Animation: On" [ref=e384] [cursor=pointer]'
+          - generic [ref=e388]:
+            - generic [ref=e389]:
+              - generic [ref=e391]:
+                - heading "തത്സമയ കാലാവസ്ഥ (OpenWeatherMap)" [level=3] [ref=e790]
+                - text: Direct satellite sensor feed
+              - generic [ref=e401]:
+                - button "Wayanad" [ref=e402] [cursor=pointer]
+                - button "Joshimath" [ref=e403] [cursor=pointer]
+                - button "Shimla" [ref=e404] [cursor=pointer]
+                - button "Gangtok" [ref=e405] [cursor=pointer]
+                - button "Ramban" [ref=e406] [cursor=pointer]
+              - generic [ref=e407]:
+                - generic [ref=e626]:
+                  - generic [ref=e627]:
+                    - generic [ref=e628]: Kalpatta, IN
+                    - generic [ref=e629]: 29.4°C
+                    - text: scattered clouds
+                  - generic [ref=e630]:
+                    - generic [ref=e631]: Rainfall Telemetry
+                    - text: Trace rain
+                - generic [ref=e632]:
+                  - generic [ref=e633]:
+                    - generic [ref=e634]: Humidity
+                    - generic [ref=e638]: 44%
+                  - generic [ref=e639]:
+                    - generic [ref=e640]: Wind
+                    - generic [ref=e645]: 1.96 m/s
+            - generic [ref=e408]:
+              - generic [ref=e409]:
+                - heading "അടിയന്തര മുന്നറിയിപ്പുകൾ" [level=3] [ref=e791]
+                - link "എല്ലാം കാണുക (6)" [ref=e792] [cursor=pointer]:
+                  - /url: /alerts
+              - generic [ref=e412]:
+                - generic [ref=e413]:
+                  - generic [ref=e414]:
+                    - generic [ref=e415]: Western Ghats • Critical
+                    - generic [ref=e416]: 4 minutes ago
+                  - paragraph [ref=e417]: Precipitation threshold >200mm breached + severe saturated regolith slope failure warning.
+                - generic [ref=e418]:
+                  - generic [ref=e419]:
+                    - generic [ref=e420]: Western Himalayas • Critical
+                    - generic [ref=e421]: 12 minutes ago
+                  - paragraph [ref=e422]: Active ground subsidence combined with continuous monsoon downpour accelerating fissures.
+                - generic [ref=e423]:
+                  - generic [ref=e424]:
+                    - generic [ref=e425]: Western Himalayas • Critical
+                    - generic [ref=e426]: 20 minutes ago
+                  - paragraph [ref=e427]: Shooting stones and massive mud debris avalanche blocking NH-44 at Panthyal.

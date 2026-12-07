@@ -1,0 +1,618 @@
+- generic [ref=f3e4]:
+  - generic [ref=f3e5]:
+    - complementary [ref=f3e6]:
+      - generic [ref=f3e13] [cursor=pointer]:
+        - generic [ref=f3e14]:
+          - generic [ref=f3e15]: MediVault
+          - generic [ref=f3e16]: AI
+        - paragraph [ref=f3e17]: HL7 FHIR R4 • DPDP 2023
+      - generic [ref=f3e18]:
+        - generic [ref=f3e19]:
+          - paragraph [ref=f3e20]: Menu Navigation
+          - navigation [ref=f3e21]:
+            - button "Home" [ref=f3e23] [cursor=pointer]
+            - generic [ref=f3e29]:
+              - button "Dashboard PATIENT" [ref=f3e30] [cursor=pointer]:
+                - generic [ref=f3e31]: Dashboard
+                - generic [ref=f3e38]: PATIENT
+              - generic [ref=f3e39]:
+                - generic [ref=f3e40]:
+                  - generic [ref=f3e41]: Workstation Pages
+                  - generic [ref=f3e43]: 8 Pages
+                - button "Unified Timeline Timeline" [active] [ref=f3e44] [cursor=pointer]:
+                  - generic [ref=f3e45]: Unified Timeline
+                  - generic [ref=f3e50]: Timeline
+                - button "Upload & OCR Tag OCR" [ref=f3e51] [cursor=pointer]:
+                  - generic [ref=f3e52]: Upload & OCR Tag
+                  - generic [ref=f3e57]: OCR
+                - button "Consent Manager DPDP" [ref=f3e58] [cursor=pointer]:
+                  - generic [ref=f3e59]: Consent Manager
+                  - generic [ref=f3e64]: DPDP
+                - button "Audit Log (DPDP 2023) Chain" [ref=f3e65] [cursor=pointer]:
+                  - generic [ref=f3e66]: Audit Log (DPDP 2023)
+                  - generic [ref=f3e71]: Chain
+                - button "Medications & Refills Rx" [ref=f3e72] [cursor=pointer]:
+                  - generic [ref=f3e73]: Medications & Refills
+                  - generic [ref=f3e78]: Rx
+                - button "Vitals & Lab Trends FHIR" [ref=f3e79] [cursor=pointer]:
+                  - generic [ref=f3e80]: Vitals & Lab Trends
+                  - generic [ref=f3e84]: FHIR
+                - button "Insurance Claims TPA" [ref=f3e85] [cursor=pointer]:
+                  - generic [ref=f3e86]: Insurance Claims
+                  - generic [ref=f3e91]: TPA
+                - button "AI Clinical Intelligence Co-Pilot" [ref=f3e92] [cursor=pointer]:
+                  - generic [ref=f3e93]: AI Clinical Intelligence
+                  - generic [ref=f3e98]: Co-Pilot
+        - generic [ref=f3e99]:
+          - paragraph [ref=f3e100]: Authentication
+          - generic [ref=f3e101]:
+            - button "Sign In" [ref=f3e102] [cursor=pointer]
+            - button "Sign Up" [ref=f3e103] [cursor=pointer]
+        - generic [ref=f3e104]:
+          - paragraph [ref=f3e105]: Interactive Tools
+          - generic [ref=f3e106]:
+            - button "Emergency QR Card Offline" [ref=f3e107] [cursor=pointer]:
+              - generic [ref=f3e108]: Emergency QR Card
+              - generic [ref=f3e112]: Offline
+            - button "Email Alerts Center 2" [ref=f3e113] [cursor=pointer]:
+              - generic [ref=f3e114]: Email Alerts Center
+              - generic [ref=f3e119]: "2"
+            - button "Notifications (SMS/Push) 2" [ref=f3e120] [cursor=pointer]:
+              - generic [ref=f3e121]: Notifications (SMS/Push)
+              - generic [ref=f3e126]: "2"
+        - generic [ref=f3e127]:
+          - generic [ref=f3e128]:
+            - paragraph [ref=f3e129]: Demo Role Switcher (8 Roles)
+            - button "View All" [ref=f3e130] [cursor=pointer]
+          - generic [ref=f3e131]:
+            - button "Patient (Aarav) ABHA Vault" [ref=f3e132] [cursor=pointer]:
+              - generic [ref=f3e133]: Patient (Aarav)
+              - generic [ref=f3e138]: ABHA Vault
+            - button "Doctor (Dr. Priya) Verified MD" [ref=f3e139] [cursor=pointer]:
+              - generic [ref=f3e140]: Doctor (Dr. Priya)
+              - generic [ref=f3e146]: Verified MD
+            - button "Hospital Admin Apollo Hub" [ref=f3e147] [cursor=pointer]:
+              - generic [ref=f3e148]: Hospital Admin
+              - generic [ref=f3e154]: Apollo Hub
+            - button "Diagnostic Lab Suburban NABL" [ref=f3e155] [cursor=pointer]:
+              - generic [ref=f3e156]: Diagnostic Lab
+              - generic [ref=f3e160]: Suburban NABL
+        - generic [ref=f3e161]:
+          - paragraph [ref=f3e162]: Accessibility & Language
+          - button "English" [ref=f3e164] [cursor=pointer]
+          - generic [ref=f3e172]:
+            - button "Light" [ref=f3e173] [cursor=pointer]
+            - button "Voice" [ref=f3e177] [cursor=pointer]
+            - button "A" [ref=f3e183] [cursor=pointer]
+        - generic [ref=f3e187]:
+          - paragraph [ref=f3e188]: Platform & Legal
+          - generic [ref=f3e189]:
+            - button "About MediVault AI Footer Section ↓" [ref=f3e190] [cursor=pointer]:
+              - generic [ref=f3e191]: About MediVault AI
+              - generic [ref=f3e195]: Footer Section ↓
+            - button "Privacy Policy (DPDP)" [ref=f3e196] [cursor=pointer]
+            - button "Consent Policy" [ref=f3e202] [cursor=pointer]
+            - button "24x7 Emergency Contact" [ref=f3e208] [cursor=pointer]
+      - generic [ref=f3e214]:
+        - generic [ref=f3e215]:
+          - generic [ref=f3e216]: A
+          - generic [ref=f3e217]:
+            - paragraph [ref=f3e218]: Aarav Patel
+            - paragraph [ref=f3e219]: patient • Active
+        - button "Sign Out" [ref=f3e220] [cursor=pointer]
+    - generic [ref=f3e224]:
+      - banner [ref=f3e225]:
+        - generic [ref=f3e226]:
+          - generic [ref=f3e228]:
+            - generic [ref=f3e229]:
+              - heading "Unified Health Timeline" [level=1] [ref=f3e603]
+              - generic [ref=f3e231]: FHIR R4 Connected
+            - paragraph [ref=f3e233]: Ayushman Bharat ABDM • Zero-Knowledge Encryption • DPDP Act 2023
+          - generic [ref=f3e234]:
+            - button "Emergency QR" [ref=f3e235] [cursor=pointer]
+            - button "Email Alerts 2" [ref=f3e239] [cursor=pointer]:
+              - generic [ref=f3e243]: Email Alerts
+              - generic [ref=f3e244]: "2"
+            - button "2" [ref=f3e245] [cursor=pointer]
+            - button "Toggle Light / Dark mode" [ref=f3e250] [cursor=pointer]
+            - generic [ref=f3e253]:
+              - generic [ref=f3e254]: A
+              - generic [ref=f3e255]:
+                - paragraph [ref=f3e256]: Aarav Patel
+                - paragraph [ref=f3e257]: patient
+      - main [ref=f3e258]:
+        - generic [ref=f3e259]:
+          - generic [ref=f3e559]:
+            - generic [ref=f3e560]:
+              - generic [ref=f3e561]:
+                - button "Dashboard Overview" [ref=f3e562] [cursor=pointer]
+                - generic [ref=f3e566]: Unified Timeline
+              - heading "Unified Health Timeline" [level=1] [ref=f3e604]
+              - paragraph [ref=f3e571]: Complete longitudinal medical history verified with SHA-256 blockchain proof.
+            - generic [ref=f3e572]:
+              - generic [ref=f3e573]:
+                - generic [ref=f3e574]: A
+                - generic [ref=f3e575]:
+                  - generic [ref=f3e576]: Aarav Patel
+                  - text: "ABHA: 91-4452-9810-3321 • O+"
+              - button "← All Workstations" [ref=f3e577] [cursor=pointer]
+          - generic [ref=f3e608]:
+            - generic [ref=f3e609]:
+              - generic [ref=f3e610]:
+                - button "All" [ref=f3e611] [cursor=pointer]
+                - button "Lab Report" [ref=f3e612] [cursor=pointer]
+                - button "Prescription" [ref=f3e613] [cursor=pointer]
+                - button "Imaging/DICOM" [ref=f3e614] [cursor=pointer]
+                - button "Discharge Summary" [ref=f3e615] [cursor=pointer]
+                - button "Vaccination" [ref=f3e616] [cursor=pointer]
+              - textbox "Search records, hospital, or lab..." [ref=f3e621]
+            - generic [ref=f3e622]:
+              - generic [ref=f3e623]:
+                - generic [ref=f3e624]:
+                  - generic [ref=f3e625]:
+                    - generic [ref=f3e626]: Lab Report
+                    - heading "Comprehensive Metabolic & Lipid Panel" [level=3] [ref=f3e627]
+                  - generic [ref=f3e628]:
+                    - generic [ref=f3e629]: 2026-10-14
+                    - generic [ref=f3e633]: •
+                    - generic [ref=f3e634]: Suburban Diagnostics, Koramangala
+                - generic [ref=f3e635]:
+                  - generic [ref=f3e636]:
+                    - generic [ref=f3e637]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e641]: AI Generated
+                  - paragraph [ref=f3e642]: Your overall health checkup is reassuring! HbA1c dropped to 6.4%, showing effective diabetes management. Your kidney filtration and bad cholesterol (LDL 98 mg/dL) are in the safe target zone.
+                - generic [ref=f3e643]:
+                  - generic [ref=f3e644]: HbA1c 6.4% (Pre-diabetic target)
+                  - generic [ref=f3e647]: Fasting Glucose 108 mg/dL (Mild elevation)
+                - generic [ref=f3e650]:
+                  - generic [ref=f3e651]: "Extracted Clinical Data (OCR):"
+                  - text: "HbA1c: 6.4% (Ref: 4.0 - 5.6%). Fasting Plasma Glucose: 108 mg/dL (Ref: 70 - 99 mg/dL). Total Cholesterol: 172 mg/dL. Triglycerides: 140 mg/dL. HDL: 48 mg/dL. LDL: 98 mg/dL. Serum Creatinine: 0.9 mg/dL. eGFR: 98 mL/min/1.73m2."
+                - generic [ref=f3e652]:
+                  - generic [ref=f3e653]:
+                    - generic [ref=f3e657]: "SHA-256: 0xa38c7f0912ab34cd67ef90..."
+                    - generic [ref=f3e658]: Verified
+                  - generic [ref=f3e659]:
+                    - button "Share Expiring Link" [ref=f3e660] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e668] [cursor=pointer]
+              - generic [ref=f3e673]:
+                - generic [ref=f3e674]:
+                  - generic [ref=f3e675]:
+                    - generic [ref=f3e676]: Prescription
+                    - heading "Cardiology & Metabolic Follow-up Rx" [level=3] [ref=f3e677]
+                  - generic [ref=f3e678]:
+                    - generic [ref=f3e679]: 2026-10-20
+                    - generic [ref=f3e683]: •
+                    - generic [ref=f3e684]: Apollo Hospital, Dr. Priya Sharma
+                - generic [ref=f3e685]:
+                  - generic [ref=f3e686]:
+                    - generic [ref=f3e687]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e691]: AI Generated
+                  - paragraph [ref=f3e692]: Dr. Priya Sharma prescribed your ongoing medications for blood sugar, blood pressure, and cholesterol maintenance. Remember to take Metformin right after breakfast and dinner to prevent tummy discomfort.
+                - generic [ref=f3e693]:
+                  - generic [ref=f3e694]: "Extracted Clinical Data (OCR):"
+                  - text: "Rx: 1. Tab Metformin Hydrochloride 500 mg - 1 tab twice daily after meals x 90 days. 2. Tab Telmisartan 40 mg - 1 tab once daily in morning x 90 days. 3. Tab Atorvastatin 10 mg - 1 tab at bedtime x 90 days. Advice: Continue low glycemic index diet, 30 min brisk walk 5x/week. Review with HbA1c after 3 months."
+                - generic [ref=f3e695]:
+                  - generic [ref=f3e696]:
+                    - generic [ref=f3e700]: "SHA-256: 0xb47d9e1823bc45de78fa01..."
+                    - generic [ref=f3e701]: Verified
+                  - generic [ref=f3e702]:
+                    - button "Share Expiring Link" [ref=f3e703] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e711] [cursor=pointer]
+              - generic [ref=f3e716]:
+                - generic [ref=f3e717]:
+                  - generic [ref=f3e718]:
+                    - generic [ref=f3e719]: Imaging/DICOM
+                    - heading "2D Echocardiogram & Color Doppler" [level=3] [ref=f3e720]
+                  - generic [ref=f3e721]:
+                    - generic [ref=f3e722]: 2026-07-12
+                    - generic [ref=f3e726]: •
+                    - generic [ref=f3e727]: Manipal Heart Institute
+                - generic [ref=f3e728]:
+                  - generic [ref=f3e729]:
+                    - generic [ref=f3e730]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e734]: AI Generated
+                  - paragraph [ref=f3e735]: Your heart's pumping efficiency (Ejection Fraction 62%) is robust and normal. The heart muscle shows slight thickening typical of long-term blood pressure, but no blockages or valve issues.
+                - generic [ref=f3e736]: Grade 1 Diastolic Relaxation Pattern
+                - generic [ref=f3e740]:
+                  - generic [ref=f3e741]: "Extracted Clinical Data (OCR):"
+                  - text: "Findings: Left Ventricular Ejection Fraction (LVEF): 62% (Normal). No regional wall motion abnormalities. Normal valves. Mild concentric LV remodeling consistent with chronic well-controlled hypertension. Grade 1 diastolic dysfunction."
+                - generic [ref=f3e742]:
+                  - generic [ref=f3e743]:
+                    - generic [ref=f3e747]: "SHA-256: 0xc58eaf2934cd56ef89ab12..."
+                    - generic [ref=f3e748]: Verified
+                  - generic [ref=f3e749]:
+                    - button "Share Expiring Link" [ref=f3e750] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e758] [cursor=pointer]
+              - generic [ref=f3e763]:
+                - generic [ref=f3e764]:
+                  - generic [ref=f3e765]:
+                    - generic [ref=f3e766]: Discharge Summary
+                    - heading "Elective Endoscopic Polypectomy" [level=3] [ref=f3e767]
+                  - generic [ref=f3e768]:
+                    - generic [ref=f3e769]: 2025-11-04
+                    - generic [ref=f3e773]: •
+                    - generic [ref=f3e774]: Aster CMI Hospital, Hebbal
+                - generic [ref=f3e775]:
+                  - generic [ref=f3e776]:
+                    - generic [ref=f3e777]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e781]: AI Generated
+                  - paragraph [ref=f3e782]: A small 6mm non-cancerous polyp was successfully removed from your bowel in 2025 without complications. Routine screening is advised again in 2030.
+                - generic [ref=f3e783]:
+                  - generic [ref=f3e784]: "Extracted Clinical Data (OCR):"
+                  - text: "Diagnosis: Benign sigmoid hyperplastic polyp (6mm). Procedure: Colonoscopy with cold snare polypectomy. Uneventful recovery. Histopathology confirmed benign nature. Repeat colonoscopy recommended in 5 years."
+                - generic [ref=f3e785]:
+                  - generic [ref=f3e786]:
+                    - generic [ref=f3e790]: "SHA-256: 0xd69fb03045de67fa90bc23..."
+                    - generic [ref=f3e791]: Verified
+                  - generic [ref=f3e792]:
+                    - button "Share Expiring Link" [ref=f3e793] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e801] [cursor=pointer]
+              - generic [ref=f3e806]:
+                - generic [ref=f3e807]:
+                  - generic [ref=f3e808]:
+                    - generic [ref=f3e809]: Vaccination
+                    - 'heading "Adult Immunization: Flu & Pneumococcal" [level=3] [ref=f3e810]'
+                  - generic [ref=f3e811]:
+                    - generic [ref=f3e812]: 2026-09-02
+                    - generic [ref=f3e816]: •
+                    - generic [ref=f3e817]: Apollo Clinic Indiranagar
+                - generic [ref=f3e818]:
+                  - generic [ref=f3e819]:
+                    - generic [ref=f3e820]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e824]: AI Generated
+                  - paragraph [ref=f3e825]: You have received your annual quadrivalent flu jab and pneumococcal vaccination protecting your lungs against pneumonia and seasonal influenza.
+                - generic [ref=f3e826]:
+                  - generic [ref=f3e827]: "Extracted Clinical Data (OCR):"
+                  - text: "Influenza Quadrivalent 2026-2027 Southern Hemisphere Batch #INF-8812. Prevnar-20 Pneumococcal Conjugate Vaccine Batch #PNV-4091 administered intramuscularly right deltoid. No adverse immediate reaction."
+                - generic [ref=f3e828]:
+                  - generic [ref=f3e829]:
+                    - generic [ref=f3e833]: "SHA-256: 0xe70ac14156ef78ab01cd34..."
+                    - generic [ref=f3e834]: Verified
+                  - generic [ref=f3e835]:
+                    - button "Share Expiring Link" [ref=f3e836] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e844] [cursor=pointer]
+              - generic [ref=f3e849]:
+                - generic [ref=f3e850]:
+                  - generic [ref=f3e851]:
+                    - generic [ref=f3e852]: Lab Report
+                    - heading "High-Sensitivity C-Reactive Protein (hs-CRP)" [level=3] [ref=f3e853]
+                  - generic [ref=f3e854]:
+                    - generic [ref=f3e855]: 2026-10-26
+                    - generic [ref=f3e859]: •
+                    - generic [ref=f3e860]: Dr. Lal PathLabs (NABL-ISO-15189)
+                - generic [ref=f3e861]:
+                  - generic [ref=f3e862]:
+                    - generic [ref=f3e863]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e867]: AI Generated
+                  - paragraph [ref=f3e868]: Verified High-Sensitivity C-Reactive Protein (hs-CRP) published with reference calibrations.
+                - generic [ref=f3e869]:
+                  - generic [ref=f3e870]: "Extracted Clinical Data (OCR):"
+                  - text: NABL Accredited Report for High-Sensitivity C-Reactive Protein (hs-CRP). Verified by pathologist.
+                - generic [ref=f3e871]:
+                  - generic [ref=f3e872]:
+                    - generic [ref=f3e876]: "SHA-256: 0x0fcce7ce18044669853356..."
+                    - generic [ref=f3e877]: Verified
+                  - generic [ref=f3e878]:
+                    - button "Share Expiring Link" [ref=f3e879] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e887] [cursor=pointer]
+              - generic [ref=f3e892]:
+                - generic [ref=f3e893]:
+                  - generic [ref=f3e894]:
+                    - generic [ref=f3e895]: Cardiology
+                    - heading "Holter Ambulatory Monitor 24H" [level=3] [ref=f3e896]
+                  - generic [ref=f3e897]:
+                    - generic [ref=f3e898]: 2026-10-26
+                    - generic [ref=f3e902]: •
+                    - generic [ref=f3e903]: Apollo Hospital Heart Institute
+                - generic [ref=f3e904]:
+                  - generic [ref=f3e905]:
+                    - generic [ref=f3e906]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e910]: AI Generated
+                  - paragraph [ref=f3e911]: Blood pressure 122/78 mmHg is in the optimal target zone.
+                - generic [ref=f3e912]:
+                  - generic [ref=f3e913]: "Extracted Clinical Data (OCR):"
+                  - text: Sinus rhythm maintained. Mean heart rate 72 bpm. BP recorded 122/78 mmHg. No runs of VT.
+                - generic [ref=f3e914]:
+                  - generic [ref=f3e915]:
+                    - generic [ref=f3e919]: "SHA-256: 0xc4a224a0f797b37cdd4c26..."
+                    - generic [ref=f3e920]: Verified
+                  - generic [ref=f3e921]:
+                    - button "Share Expiring Link" [ref=f3e922] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e930] [cursor=pointer]
+              - generic [ref=f3e935]:
+                - generic [ref=f3e936]:
+                  - generic [ref=f3e937]:
+                    - generic [ref=f3e938]: Lab Report
+                    - heading "High-Sensitivity C-Reactive Protein (hs-CRP)" [level=3] [ref=f3e939]
+                  - generic [ref=f3e940]:
+                    - generic [ref=f3e941]: 2026-10-26
+                    - generic [ref=f3e945]: •
+                    - generic [ref=f3e946]: Dr. Lal PathLabs (NABL-ISO-15189)
+                - generic [ref=f3e947]:
+                  - generic [ref=f3e948]:
+                    - generic [ref=f3e949]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e953]: AI Generated
+                  - paragraph [ref=f3e954]: Verified High-Sensitivity C-Reactive Protein (hs-CRP) published with reference calibrations.
+                - generic [ref=f3e955]:
+                  - generic [ref=f3e956]: "Extracted Clinical Data (OCR):"
+                  - text: NABL Accredited Report for High-Sensitivity C-Reactive Protein (hs-CRP). Verified by pathologist.
+                - generic [ref=f3e957]:
+                  - generic [ref=f3e958]:
+                    - generic [ref=f3e962]: "SHA-256: 0x156d688c9e43435aa58a01..."
+                    - generic [ref=f3e963]: Verified
+                  - generic [ref=f3e964]:
+                    - button "Share Expiring Link" [ref=f3e965] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e973] [cursor=pointer]
+              - generic [ref=f3e978]:
+                - generic [ref=f3e979]:
+                  - generic [ref=f3e980]:
+                    - generic [ref=f3e981]: Cardiology
+                    - heading "Holter Ambulatory Monitor 24H" [level=3] [ref=f3e982]
+                  - generic [ref=f3e983]:
+                    - generic [ref=f3e984]: 2026-10-26
+                    - generic [ref=f3e988]: •
+                    - generic [ref=f3e989]: Apollo Hospital Heart Institute
+                - generic [ref=f3e990]:
+                  - generic [ref=f3e991]:
+                    - generic [ref=f3e992]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e996]: AI Generated
+                  - paragraph [ref=f3e997]: Blood pressure 122/78 mmHg is in the optimal target zone.
+                - generic [ref=f3e998]:
+                  - generic [ref=f3e999]: "Extracted Clinical Data (OCR):"
+                  - text: Sinus rhythm maintained. Mean heart rate 72 bpm. BP recorded 122/78 mmHg. No runs of VT.
+                - generic [ref=f3e1000]:
+                  - generic [ref=f3e1001]:
+                    - generic [ref=f3e1005]: "SHA-256: 0x6a3598be884aaf37b060c4..."
+                    - generic [ref=f3e1006]: Verified
+                  - generic [ref=f3e1007]:
+                    - button "Share Expiring Link" [ref=f3e1008] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e1016] [cursor=pointer]
+              - generic [ref=f3e1021]:
+                - generic [ref=f3e1022]:
+                  - generic [ref=f3e1023]:
+                    - generic [ref=f3e1024]: Lab Report
+                    - heading "High-Sensitivity C-Reactive Protein (hs-CRP)" [level=3] [ref=f3e1025]
+                  - generic [ref=f3e1026]:
+                    - generic [ref=f3e1027]: 2026-10-26
+                    - generic [ref=f3e1031]: •
+                    - generic [ref=f3e1032]: Dr. Lal PathLabs (NABL-ISO-15189)
+                - generic [ref=f3e1033]:
+                  - generic [ref=f3e1034]:
+                    - generic [ref=f3e1035]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e1039]: AI Generated
+                  - paragraph [ref=f3e1040]: Verified High-Sensitivity C-Reactive Protein (hs-CRP) published with reference calibrations.
+                - generic [ref=f3e1041]:
+                  - generic [ref=f3e1042]: "Extracted Clinical Data (OCR):"
+                  - text: NABL Accredited Report for High-Sensitivity C-Reactive Protein (hs-CRP). Verified by pathologist.
+                - generic [ref=f3e1043]:
+                  - generic [ref=f3e1044]:
+                    - generic [ref=f3e1048]: "SHA-256: 0x4eface97b8b145219baa4e..."
+                    - generic [ref=f3e1049]: Verified
+                  - generic [ref=f3e1050]:
+                    - button "Share Expiring Link" [ref=f3e1051] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e1059] [cursor=pointer]
+              - generic [ref=f3e1064]:
+                - generic [ref=f3e1065]:
+                  - generic [ref=f3e1066]:
+                    - generic [ref=f3e1067]: Cardiology
+                    - heading "Holter Ambulatory Monitor 24H" [level=3] [ref=f3e1068]
+                  - generic [ref=f3e1069]:
+                    - generic [ref=f3e1070]: 2026-10-26
+                    - generic [ref=f3e1074]: •
+                    - generic [ref=f3e1075]: Apollo Hospital Heart Institute
+                - generic [ref=f3e1076]:
+                  - generic [ref=f3e1077]:
+                    - generic [ref=f3e1078]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e1082]: AI Generated
+                  - paragraph [ref=f3e1083]: Blood pressure 122/78 mmHg is in the optimal target zone.
+                - generic [ref=f3e1084]:
+                  - generic [ref=f3e1085]: "Extracted Clinical Data (OCR):"
+                  - text: Sinus rhythm maintained. Mean heart rate 72 bpm. BP recorded 122/78 mmHg. No runs of VT.
+                - generic [ref=f3e1086]:
+                  - generic [ref=f3e1087]:
+                    - generic [ref=f3e1091]: "SHA-256: 0xe2bad921b93004036d376b..."
+                    - generic [ref=f3e1092]: Verified
+                  - generic [ref=f3e1093]:
+                    - button "Share Expiring Link" [ref=f3e1094] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e1102] [cursor=pointer]
+              - generic [ref=f3e1107]:
+                - generic [ref=f3e1108]:
+                  - generic [ref=f3e1109]:
+                    - generic [ref=f3e1110]: Lab Report
+                    - heading "High-Sensitivity C-Reactive Protein (hs-CRP)" [level=3] [ref=f3e1111]
+                  - generic [ref=f3e1112]:
+                    - generic [ref=f3e1113]: 2026-10-26
+                    - generic [ref=f3e1117]: •
+                    - generic [ref=f3e1118]: Dr. Lal PathLabs (NABL-ISO-15189)
+                - generic [ref=f3e1119]:
+                  - generic [ref=f3e1120]:
+                    - generic [ref=f3e1121]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e1125]: AI Generated
+                  - paragraph [ref=f3e1126]: Verified High-Sensitivity C-Reactive Protein (hs-CRP) published with reference calibrations.
+                - generic [ref=f3e1127]:
+                  - generic [ref=f3e1128]: "Extracted Clinical Data (OCR):"
+                  - text: NABL Accredited Report for High-Sensitivity C-Reactive Protein (hs-CRP). Verified by pathologist.
+                - generic [ref=f3e1129]:
+                  - generic [ref=f3e1130]:
+                    - generic [ref=f3e1134]: "SHA-256: 0x7a661a7c4d894fc6a62811..."
+                    - generic [ref=f3e1135]: Verified
+                  - generic [ref=f3e1136]:
+                    - button "Share Expiring Link" [ref=f3e1137] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e1145] [cursor=pointer]
+              - generic [ref=f3e1150]:
+                - generic [ref=f3e1151]:
+                  - generic [ref=f3e1152]:
+                    - generic [ref=f3e1153]: Cardiology
+                    - heading "Holter Ambulatory Monitor 24H" [level=3] [ref=f3e1154]
+                  - generic [ref=f3e1155]:
+                    - generic [ref=f3e1156]: 2026-10-26
+                    - generic [ref=f3e1160]: •
+                    - generic [ref=f3e1161]: Apollo Hospital Heart Institute
+                - generic [ref=f3e1162]:
+                  - generic [ref=f3e1163]:
+                    - generic [ref=f3e1164]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e1168]: AI Generated
+                  - paragraph [ref=f3e1169]: Blood pressure 122/78 mmHg is in the optimal target zone.
+                - generic [ref=f3e1170]:
+                  - generic [ref=f3e1171]: "Extracted Clinical Data (OCR):"
+                  - text: Sinus rhythm maintained. Mean heart rate 72 bpm. BP recorded 122/78 mmHg. No runs of VT.
+                - generic [ref=f3e1172]:
+                  - generic [ref=f3e1173]:
+                    - generic [ref=f3e1177]: "SHA-256: 0x695aafb798fb34cf0ea227..."
+                    - generic [ref=f3e1178]: Verified
+                  - generic [ref=f3e1179]:
+                    - button "Share Expiring Link" [ref=f3e1180] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e1188] [cursor=pointer]
+              - generic [ref=f3e1193]:
+                - generic [ref=f3e1194]:
+                  - generic [ref=f3e1195]:
+                    - generic [ref=f3e1196]: Lab Report
+                    - heading "High-Sensitivity C-Reactive Protein (hs-CRP)" [level=3] [ref=f3e1197]
+                  - generic [ref=f3e1198]:
+                    - generic [ref=f3e1199]: 2026-10-26
+                    - generic [ref=f3e1203]: •
+                    - generic [ref=f3e1204]: Dr. Lal PathLabs (NABL-ISO-15189)
+                - generic [ref=f3e1205]:
+                  - generic [ref=f3e1206]:
+                    - generic [ref=f3e1207]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e1211]: AI Generated
+                  - paragraph [ref=f3e1212]: Verified High-Sensitivity C-Reactive Protein (hs-CRP) published with reference calibrations.
+                - generic [ref=f3e1213]:
+                  - generic [ref=f3e1214]: "Extracted Clinical Data (OCR):"
+                  - text: NABL Accredited Report for High-Sensitivity C-Reactive Protein (hs-CRP). Verified by pathologist.
+                - generic [ref=f3e1215]:
+                  - generic [ref=f3e1216]:
+                    - generic [ref=f3e1220]: "SHA-256: 0x4ff1dd424b2d4407a1e2d7..."
+                    - generic [ref=f3e1221]: Verified
+                  - generic [ref=f3e1222]:
+                    - button "Share Expiring Link" [ref=f3e1223] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e1231] [cursor=pointer]
+              - generic [ref=f3e1236]:
+                - generic [ref=f3e1237]:
+                  - generic [ref=f3e1238]:
+                    - generic [ref=f3e1239]: Cardiology
+                    - heading "Holter Ambulatory Monitor 24H" [level=3] [ref=f3e1240]
+                  - generic [ref=f3e1241]:
+                    - generic [ref=f3e1242]: 2026-10-26
+                    - generic [ref=f3e1246]: •
+                    - generic [ref=f3e1247]: Apollo Hospital Heart Institute
+                - generic [ref=f3e1248]:
+                  - generic [ref=f3e1249]:
+                    - generic [ref=f3e1250]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e1254]: AI Generated
+                  - paragraph [ref=f3e1255]: Blood pressure 122/78 mmHg is in the optimal target zone.
+                - generic [ref=f3e1256]:
+                  - generic [ref=f3e1257]: "Extracted Clinical Data (OCR):"
+                  - text: Sinus rhythm maintained. Mean heart rate 72 bpm. BP recorded 122/78 mmHg. No runs of VT.
+                - generic [ref=f3e1258]:
+                  - generic [ref=f3e1259]:
+                    - generic [ref=f3e1263]: "SHA-256: 0x4680c779772a72b39a14ac..."
+                    - generic [ref=f3e1264]: Verified
+                  - generic [ref=f3e1265]:
+                    - button "Share Expiring Link" [ref=f3e1266] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e1274] [cursor=pointer]
+              - generic [ref=f3e1279]:
+                - generic [ref=f3e1280]:
+                  - generic [ref=f3e1281]:
+                    - generic [ref=f3e1282]: Lab Report
+                    - heading "High-Sensitivity C-Reactive Protein (hs-CRP)" [level=3] [ref=f3e1283]
+                  - generic [ref=f3e1284]:
+                    - generic [ref=f3e1285]: 2026-10-26
+                    - generic [ref=f3e1289]: •
+                    - generic [ref=f3e1290]: Dr. Lal PathLabs (NABL-ISO-15189)
+                - generic [ref=f3e1291]:
+                  - generic [ref=f3e1292]:
+                    - generic [ref=f3e1293]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e1297]: AI Generated
+                  - paragraph [ref=f3e1298]: Verified High-Sensitivity C-Reactive Protein (hs-CRP) published with reference calibrations.
+                - generic [ref=f3e1299]:
+                  - generic [ref=f3e1300]: "Extracted Clinical Data (OCR):"
+                  - text: NABL Accredited Report for High-Sensitivity C-Reactive Protein (hs-CRP). Verified by pathologist.
+                - generic [ref=f3e1301]:
+                  - generic [ref=f3e1302]:
+                    - generic [ref=f3e1306]: "SHA-256: 0x1aa880b057134eedb2014b..."
+                    - generic [ref=f3e1307]: Verified
+                  - generic [ref=f3e1308]:
+                    - button "Share Expiring Link" [ref=f3e1309] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e1317] [cursor=pointer]
+              - generic [ref=f3e1322]:
+                - generic [ref=f3e1323]:
+                  - generic [ref=f3e1324]:
+                    - generic [ref=f3e1325]: Cardiology
+                    - heading "Holter Ambulatory Monitor 24H" [level=3] [ref=f3e1326]
+                  - generic [ref=f3e1327]:
+                    - generic [ref=f3e1328]: 2026-10-26
+                    - generic [ref=f3e1332]: •
+                    - generic [ref=f3e1333]: Apollo Hospital Heart Institute
+                - generic [ref=f3e1334]:
+                  - generic [ref=f3e1335]:
+                    - generic [ref=f3e1336]: Plain-Language Report Summary (EN)
+                    - generic [ref=f3e1340]: AI Generated
+                  - paragraph [ref=f3e1341]: Blood pressure 122/78 mmHg is in the optimal target zone.
+                - generic [ref=f3e1342]:
+                  - generic [ref=f3e1343]: "Extracted Clinical Data (OCR):"
+                  - text: Sinus rhythm maintained. Mean heart rate 72 bpm. BP recorded 122/78 mmHg. No runs of VT.
+                - generic [ref=f3e1344]:
+                  - generic [ref=f3e1345]:
+                    - generic [ref=f3e1349]: "SHA-256: 0x23966e518dbd3308c45875..."
+                    - generic [ref=f3e1350]: Verified
+                  - generic [ref=f3e1351]:
+                    - button "Share Expiring Link" [ref=f3e1352] [cursor=pointer]
+                    - button "Download PDF" [ref=f3e1360] [cursor=pointer]
+  - contentinfo [ref=f3e469]:
+    - generic [ref=f3e470]:
+      - generic [ref=f3e472]:
+        - generic [ref=f3e473]:
+          - generic [ref=f3e474]:
+            - generic [ref=f3e476]: About MediVault AI
+            - generic [ref=f3e479]: • Sovereign Health Data Architecture
+          - paragraph [ref=f3e480]: India's sovereign health record vault empowering citizens with patient-mediated consent, zero-knowledge AES-256 encryption, and seamless HL7 FHIR R4 interoperability aligned with NHA ABDM and DPDP Act 2023.
+        - generic [ref=f3e481]:
+          - generic [ref=f3e482]: ABDM / ABHA Aligned
+          - generic [ref=f3e486]: HL7 FHIR R4
+          - generic [ref=f3e490]: DPDP 2023
+      - generic [ref=f3e494]:
+        - generic [ref=f3e495]:
+          - generic [ref=f3e496]: MediVault AI
+          - paragraph [ref=f3e502]: India's first sovereign, FHIR-based patient health record assistant. Consolidating hospitals, diagnostics, and pharmacies under patient-directed cryptographic consent.
+          - generic [ref=f3e503]: DPDP Act 2023 & ABDM / ABHA Aligned
+        - generic [ref=f3e508]:
+          - heading "Platform" [level=4] [ref=f3e509]
+          - list [ref=f3e510]:
+            - listitem [ref=f3e511]:
+              - button "Home" [ref=f3e512] [cursor=pointer]
+            - listitem [ref=f3e513]:
+              - button "About MediVault AI" [ref=f3e514] [cursor=pointer]
+            - listitem [ref=f3e515]:
+              - button "Patient Health Vault" [ref=f3e516] [cursor=pointer]
+            - listitem [ref=f3e517]:
+              - button "Role-Based Portal Access" [ref=f3e518] [cursor=pointer]
+        - generic [ref=f3e519]:
+          - heading "Legal & Compliance" [level=4] [ref=f3e520]
+          - list [ref=f3e521]:
+            - listitem [ref=f3e522]:
+              - button "Privacy Policy (DPDP 2023)" [ref=f3e523] [cursor=pointer]
+            - listitem [ref=f3e524]:
+              - button "FHIR Consent Framework" [ref=f3e525] [cursor=pointer]
+            - listitem [ref=f3e526]:
+              - link "Zero-Knowledge Encryption Standard" [ref=f3e527] [cursor=pointer]:
+                - /url: "#security"
+            - listitem [ref=f3e528]:
+              - link "Immutable Audit Ledger Policy" [ref=f3e529] [cursor=pointer]:
+                - /url: "#audit"
+        - generic [ref=f3e530]:
+          - heading "Emergency & Grievance" [level=4] [ref=f3e531]
+          - generic [ref=f3e534]:
+            - paragraph [ref=f3e535]: "24x7 National Ambulance:"
+            - paragraph [ref=f3e536]: Dial 108 / 112
+            - generic [ref=f3e537]:
+              - paragraph [ref=f3e538]: "Data Grievance Officer:"
+              - paragraph [ref=f3e539]: Vikram Roy, CISO
+              - paragraph [ref=f3e540]: grievance@medivault.health
+      - generic [ref=f3e541]:
+        - paragraph [ref=f3e542]: © 2026 MediVault AI Technologies. All rights reserved.
+        - generic [ref=f3e543]:
+          - generic [ref=f3e544]: AES-256 E2EE Enabled
+          - generic [ref=f3e548]: •
+          - generic [ref=f3e549]: HL7 FHIR Release 4.0.1
+  - button "MediVault AI Clinical Assistant" [ref=f3e551] [cursor=pointer]

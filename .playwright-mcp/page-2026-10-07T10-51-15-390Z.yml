@@ -1,0 +1,71 @@
+- generic [ref=f4e3]:
+  - complementary [ref=f4e4]:
+    - heading "NER-LENS Smart India Hackathon 2026 Prototype" [level=1] [ref=f4e6]:
+      - text: NER-LENS
+      - generic [ref=f4e7]: Smart India Hackathon 2026 Prototype
+    - navigation [ref=f4e8]:
+      - link "Dashboard" [ref=f4e9] [cursor=pointer]:
+        - /url: /
+      - link "Risk Map" [ref=f4e15] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Prediction" [ref=f4e18] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Alerts" [ref=f4e21] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Reports" [ref=f4e25] [cursor=pointer]:
+        - /url: /reports
+      - link "Analytics" [ref=f4e29] [cursor=pointer]:
+        - /url: /analytics
+      - link "About" [ref=f4e32] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f4e36]:
+      - generic [ref=f4e37]: System Status
+      - paragraph [ref=f4e40]: All systems operational
+      - paragraph [ref=f4e41]: "Last updated: 2 minutes ago"
+  - generic [ref=f4e42]:
+    - banner [ref=f4e43]:
+      - heading "North Eastern Region Landslide Early Warning & Monitoring System" [level=2] [ref=f4e45]
+      - generic [ref=f4e46]:
+        - button "Network Online" [ref=f4e47]
+        - button "English" [ref=f4e54]
+        - button [ref=f4e59]
+    - main [ref=f4e64]:
+      - generic [ref=f4e66]:
+        - generic [ref=f4e67]:
+          - heading "AI Risk Prediction" [level=1] [ref=f4e68]
+          - paragraph [ref=f4e81]: The AI model analyzes rainfall, soil moisture, terrain, weather forecasts and historical landslide records to estimate landslide risk.
+        - generic [ref=f4e82]:
+          - generic [ref=f4e83]:
+            - heading "Environmental Parameters" [level=2] [ref=f4e84]
+            - generic [ref=f4e85]:
+              - generic [ref=f4e86]:
+                - generic [ref=f4e87]: Location / District
+                - generic [ref=f4e88]:
+                  - textbox "e.g. Shillong, IN" [ref=f4e93]
+                  - button "Get Real-time Weather" [disabled] [ref=f4e94]
+                - paragraph [ref=f4e98]: Enter a city to auto-fill current meteorological conditions via OpenWeatherMap.
+              - generic [ref=f4e99]:
+                - generic [ref=f4e100]:
+                  - generic [ref=f4e101]: Rainfall (24h) mm
+                  - spinbutton [ref=f4e102]: "50"
+                - generic [ref=f4e103]:
+                  - generic [ref=f4e104]: Forecast Rainfall mm
+                  - spinbutton [ref=f4e105]: "20"
+              - generic [ref=f4e106]:
+                - generic [ref=f4e107]:
+                  - generic [ref=f4e108]: Soil Moisture %
+                  - spinbutton [ref=f4e109]: "40"
+                - generic [ref=f4e110]:
+                  - generic [ref=f4e111]: Slope degrees
+                  - spinbutton [ref=f4e112]: "15"
+              - generic [ref=f4e113]:
+                - generic [ref=f4e114]:
+                  - generic [ref=f4e115]: Elevation m
+                  - spinbutton [ref=f4e116]: "1000"
+                - generic [ref=f4e117]:
+                  - generic [ref=f4e118]: Historical Incidents
+                  - spinbutton [ref=f4e119]: "0"
+              - button "Predict Risk" [disabled] [ref=f4e120]
+          - generic [ref=f4e124]:
+            - heading "Awaiting Parameters" [level=3] [ref=f4e128]
+            - paragraph [ref=f4e129]: Fill out the form and click predict to run the simulation through the ML model.

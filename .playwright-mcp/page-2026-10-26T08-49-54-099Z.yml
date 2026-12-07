@@ -1,0 +1,328 @@
+- generic [ref=f3e4]:
+  - generic [ref=f3e5]:
+    - complementary [ref=f3e6]:
+      - generic [ref=f3e13] [cursor=pointer]:
+        - generic [ref=f3e14]:
+          - generic [ref=f3e15]: MediVault
+          - generic [ref=f3e16]: AI
+        - paragraph [ref=f3e17]: HL7 FHIR R4 • DPDP 2023
+      - generic [ref=f3e18]:
+        - generic [ref=f3e19]:
+          - paragraph [ref=f3e20]: Menu Navigation
+          - navigation [ref=f3e21]:
+            - button "Home" [ref=f3e23] [cursor=pointer]
+            - generic [ref=f3e29]:
+              - button "Dashboard PATIENT" [ref=f3e30] [cursor=pointer]:
+                - generic [ref=f3e31]: Dashboard
+                - generic [ref=f3e38]: PATIENT
+              - generic [ref=f3e39]:
+                - generic [ref=f3e40]:
+                  - generic [ref=f3e41]: Workstation Pages
+                  - generic [ref=f3e43]: 8 Pages
+                - button "Unified Timeline Timeline" [ref=f3e44] [cursor=pointer]:
+                  - generic [ref=f3e45]: Unified Timeline
+                  - generic [ref=f3e50]: Timeline
+                - button "Upload & OCR Tag OCR" [ref=f3e51] [cursor=pointer]:
+                  - generic [ref=f3e52]: Upload & OCR Tag
+                  - generic [ref=f3e57]: OCR
+                - button "Consent Manager DPDP" [ref=f3e58] [cursor=pointer]:
+                  - generic [ref=f3e59]: Consent Manager
+                  - generic [ref=f3e64]: DPDP
+                - button "Audit Log (DPDP 2023) Chain" [ref=f3e65] [cursor=pointer]:
+                  - generic [ref=f3e66]: Audit Log (DPDP 2023)
+                  - generic [ref=f3e71]: Chain
+                - button "Medications & Refills Rx" [active] [ref=f3e72] [cursor=pointer]:
+                  - generic [ref=f3e73]: Medications & Refills
+                  - generic [ref=f3e78]: Rx
+                - button "Vitals & Lab Trends FHIR" [ref=f3e79] [cursor=pointer]:
+                  - generic [ref=f3e80]: Vitals & Lab Trends
+                  - generic [ref=f3e84]: FHIR
+                - button "Insurance Claims TPA" [ref=f3e85] [cursor=pointer]:
+                  - generic [ref=f3e86]: Insurance Claims
+                  - generic [ref=f3e91]: TPA
+                - button "AI Clinical Intelligence Co-Pilot" [ref=f3e92] [cursor=pointer]:
+                  - generic [ref=f3e93]: AI Clinical Intelligence
+                  - generic [ref=f3e98]: Co-Pilot
+        - generic [ref=f3e99]:
+          - paragraph [ref=f3e100]: Authentication
+          - generic [ref=f3e101]:
+            - button "Sign In" [ref=f3e102] [cursor=pointer]
+            - button "Sign Up" [ref=f3e103] [cursor=pointer]
+        - generic [ref=f3e104]:
+          - paragraph [ref=f3e105]: Interactive Tools
+          - generic [ref=f3e106]:
+            - button "Emergency QR Card Offline" [ref=f3e107] [cursor=pointer]:
+              - generic [ref=f3e108]: Emergency QR Card
+              - generic [ref=f3e112]: Offline
+            - button "Email Alerts Center 2" [ref=f3e113] [cursor=pointer]:
+              - generic [ref=f3e114]: Email Alerts Center
+              - generic [ref=f3e119]: "2"
+            - button "Notifications (SMS/Push) 2" [ref=f3e120] [cursor=pointer]:
+              - generic [ref=f3e121]: Notifications (SMS/Push)
+              - generic [ref=f3e126]: "2"
+        - generic [ref=f3e127]:
+          - generic [ref=f3e128]:
+            - paragraph [ref=f3e129]: Demo Role Switcher (8 Roles)
+            - button "View All" [ref=f3e130] [cursor=pointer]
+          - generic [ref=f3e131]:
+            - button "Patient (Aarav) ABHA Vault" [ref=f3e132] [cursor=pointer]:
+              - generic [ref=f3e133]: Patient (Aarav)
+              - generic [ref=f3e138]: ABHA Vault
+            - button "Doctor (Dr. Priya) Verified MD" [ref=f3e139] [cursor=pointer]:
+              - generic [ref=f3e140]: Doctor (Dr. Priya)
+              - generic [ref=f3e146]: Verified MD
+            - button "Hospital Admin Apollo Hub" [ref=f3e147] [cursor=pointer]:
+              - generic [ref=f3e148]: Hospital Admin
+              - generic [ref=f3e154]: Apollo Hub
+            - button "Diagnostic Lab Suburban NABL" [ref=f3e155] [cursor=pointer]:
+              - generic [ref=f3e156]: Diagnostic Lab
+              - generic [ref=f3e160]: Suburban NABL
+        - generic [ref=f3e161]:
+          - paragraph [ref=f3e162]: Accessibility & Language
+          - button "English" [ref=f3e164] [cursor=pointer]
+          - generic [ref=f3e172]:
+            - button "Light" [ref=f3e173] [cursor=pointer]
+            - button "Voice" [ref=f3e177] [cursor=pointer]
+            - button "A" [ref=f3e183] [cursor=pointer]
+        - generic [ref=f3e187]:
+          - paragraph [ref=f3e188]: Platform & Legal
+          - generic [ref=f3e189]:
+            - button "About MediVault AI Footer Section ↓" [ref=f3e190] [cursor=pointer]:
+              - generic [ref=f3e191]: About MediVault AI
+              - generic [ref=f3e195]: Footer Section ↓
+            - button "Privacy Policy (DPDP)" [ref=f3e196] [cursor=pointer]
+            - button "Consent Policy" [ref=f3e202] [cursor=pointer]
+            - button "24x7 Emergency Contact" [ref=f3e208] [cursor=pointer]
+      - generic [ref=f3e214]:
+        - generic [ref=f3e215]:
+          - generic [ref=f3e216]: A
+          - generic [ref=f3e217]:
+            - paragraph [ref=f3e218]: Aarav Patel
+            - paragraph [ref=f3e219]: patient • Active
+        - button "Sign Out" [ref=f3e220] [cursor=pointer]
+    - generic [ref=f3e224]:
+      - banner [ref=f3e225]:
+        - generic [ref=f3e226]:
+          - generic [ref=f3e228]:
+            - generic [ref=f3e229]:
+              - heading "Medications & Smart Refill Tracker" [level=1] [ref=f3e2184]
+              - generic [ref=f3e231]: FHIR R4 Connected
+            - paragraph [ref=f3e233]: Ayushman Bharat ABDM • Zero-Knowledge Encryption • DPDP Act 2023
+          - generic [ref=f3e234]:
+            - button "Emergency QR" [ref=f3e235] [cursor=pointer]
+            - button "Email Alerts 2" [ref=f3e239] [cursor=pointer]:
+              - generic [ref=f3e243]: Email Alerts
+              - generic [ref=f3e244]: "2"
+            - button "2" [ref=f3e245] [cursor=pointer]
+            - button "Toggle Light / Dark mode" [ref=f3e250] [cursor=pointer]
+            - generic [ref=f3e253]:
+              - generic [ref=f3e254]: A
+              - generic [ref=f3e255]:
+                - paragraph [ref=f3e256]: Aarav Patel
+                - paragraph [ref=f3e257]: patient
+      - main [ref=f3e258]:
+        - generic [ref=f3e259]:
+          - generic [ref=f3e559]:
+            - generic [ref=f3e560]:
+              - generic [ref=f3e561]:
+                - button "Dashboard Overview" [ref=f3e562] [cursor=pointer]
+                - generic [ref=f3e566]: Medications & Refills
+              - heading "Active Medications & Smart Refill Center" [level=1] [ref=f3e2185]
+              - paragraph [ref=f3e571]: Prescriptions synchronized with MedPlus Pharmacy with 1-click 90-day refills.
+            - generic [ref=f3e572]:
+              - generic [ref=f3e573]:
+                - generic [ref=f3e574]: A
+                - generic [ref=f3e575]:
+                  - generic [ref=f3e576]: Aarav Patel
+                  - text: "ABHA: 91-4452-9810-3321 • O+"
+              - button "← All Workstations" [ref=f3e577] [cursor=pointer]
+          - generic [ref=f3e2189]:
+            - generic [ref=f3e2190]:
+              - generic [ref=f3e2191]:
+                - heading "Active Medications & Refill Alerts" [level=3] [ref=f3e2192]
+                - paragraph [ref=f3e2193]: Synchronized with MedPlus Smart Pharmacy and prescribed by Dr. Priya Sharma.
+              - button "Request 90-Day Refill" [ref=f3e2194] [cursor=pointer]
+            - generic [ref=f3e2195]:
+              - generic [ref=f3e2196]:
+                - generic [ref=f3e2197]: 500 mg
+                - generic [ref=f3e2199]:
+                  - paragraph [ref=f3e2200]:
+                    - strong [ref=f3e2201]: "Frequency:"
+                    - text: Twice daily (BD)
+                  - paragraph [ref=f3e2202]:
+                    - strong [ref=f3e2203]: "Timing:"
+                    - text: Immediately after meals
+                  - paragraph [ref=f3e2204]:
+                    - strong [ref=f3e2205]: "Prescriber:"
+                  - paragraph [ref=f3e2206]:
+                    - strong [ref=f3e2207]: "Doses Remaining:"
+                    - text: doses
+              - generic [ref=f3e2208]:
+                - generic [ref=f3e2209]: 40 mg
+                - generic [ref=f3e2211]:
+                  - paragraph [ref=f3e2212]:
+                    - strong [ref=f3e2213]: "Frequency:"
+                    - text: Once daily (OD)
+                  - paragraph [ref=f3e2214]:
+                    - strong [ref=f3e2215]: "Timing:"
+                    - text: Morning after breakfast
+                  - paragraph [ref=f3e2216]:
+                    - strong [ref=f3e2217]: "Prescriber:"
+                  - paragraph [ref=f3e2218]:
+                    - strong [ref=f3e2219]: "Doses Remaining:"
+                    - text: doses
+              - generic [ref=f3e2220]:
+                - generic [ref=f3e2221]: 10 mg
+                - generic [ref=f3e2223]:
+                  - paragraph [ref=f3e2224]:
+                    - strong [ref=f3e2225]: "Frequency:"
+                    - text: Once daily (HS)
+                  - paragraph [ref=f3e2226]:
+                    - strong [ref=f3e2227]: "Timing:"
+                    - text: At bedtime
+                  - paragraph [ref=f3e2228]:
+                    - strong [ref=f3e2229]: "Prescriber:"
+                  - paragraph [ref=f3e2230]:
+                    - strong [ref=f3e2231]: "Doses Remaining:"
+                    - text: doses
+              - generic [ref=f3e2232]:
+                - generic [ref=f3e2233]: 60,000 IU
+                - generic [ref=f3e2235]:
+                  - paragraph [ref=f3e2236]:
+                    - strong [ref=f3e2237]: "Frequency:"
+                    - text: Once weekly
+                  - paragraph [ref=f3e2238]:
+                    - strong [ref=f3e2239]: "Timing:"
+                    - text: After meals
+                  - paragraph [ref=f3e2240]:
+                    - strong [ref=f3e2241]: "Prescriber:"
+                  - paragraph [ref=f3e2242]:
+                    - strong [ref=f3e2243]: "Doses Remaining:"
+                    - text: doses
+              - generic [ref=f3e2244]:
+                - generic [ref=f3e2245]: 60,000 IU
+                - generic [ref=f3e2247]:
+                  - paragraph [ref=f3e2248]:
+                    - strong [ref=f3e2249]: "Frequency:"
+                    - text: Once weekly
+                  - paragraph [ref=f3e2250]:
+                    - strong [ref=f3e2251]: "Timing:"
+                    - text: After meals
+                  - paragraph [ref=f3e2252]:
+                    - strong [ref=f3e2253]: "Prescriber:"
+                  - paragraph [ref=f3e2254]:
+                    - strong [ref=f3e2255]: "Doses Remaining:"
+                    - text: doses
+              - generic [ref=f3e2256]:
+                - generic [ref=f3e2257]: 60,000 IU
+                - generic [ref=f3e2259]:
+                  - paragraph [ref=f3e2260]:
+                    - strong [ref=f3e2261]: "Frequency:"
+                    - text: Once weekly
+                  - paragraph [ref=f3e2262]:
+                    - strong [ref=f3e2263]: "Timing:"
+                    - text: After meals
+                  - paragraph [ref=f3e2264]:
+                    - strong [ref=f3e2265]: "Prescriber:"
+                  - paragraph [ref=f3e2266]:
+                    - strong [ref=f3e2267]: "Doses Remaining:"
+                    - text: doses
+              - generic [ref=f3e2268]:
+                - generic [ref=f3e2269]: 60,000 IU
+                - generic [ref=f3e2271]:
+                  - paragraph [ref=f3e2272]:
+                    - strong [ref=f3e2273]: "Frequency:"
+                    - text: Once weekly
+                  - paragraph [ref=f3e2274]:
+                    - strong [ref=f3e2275]: "Timing:"
+                    - text: After meals
+                  - paragraph [ref=f3e2276]:
+                    - strong [ref=f3e2277]: "Prescriber:"
+                  - paragraph [ref=f3e2278]:
+                    - strong [ref=f3e2279]: "Doses Remaining:"
+                    - text: doses
+              - generic [ref=f3e2280]:
+                - generic [ref=f3e2281]: 60,000 IU
+                - generic [ref=f3e2283]:
+                  - paragraph [ref=f3e2284]:
+                    - strong [ref=f3e2285]: "Frequency:"
+                    - text: Once weekly
+                  - paragraph [ref=f3e2286]:
+                    - strong [ref=f3e2287]: "Timing:"
+                    - text: After meals
+                  - paragraph [ref=f3e2288]:
+                    - strong [ref=f3e2289]: "Prescriber:"
+                  - paragraph [ref=f3e2290]:
+                    - strong [ref=f3e2291]: "Doses Remaining:"
+                    - text: doses
+              - generic [ref=f3e2292]:
+                - generic [ref=f3e2293]: 60,000 IU
+                - generic [ref=f3e2295]:
+                  - paragraph [ref=f3e2296]:
+                    - strong [ref=f3e2297]: "Frequency:"
+                    - text: Once weekly
+                  - paragraph [ref=f3e2298]:
+                    - strong [ref=f3e2299]: "Timing:"
+                    - text: After meals
+                  - paragraph [ref=f3e2300]:
+                    - strong [ref=f3e2301]: "Prescriber:"
+                  - paragraph [ref=f3e2302]:
+                    - strong [ref=f3e2303]: "Doses Remaining:"
+                    - text: doses
+  - contentinfo [ref=f3e469]:
+    - generic [ref=f3e470]:
+      - generic [ref=f3e472]:
+        - generic [ref=f3e473]:
+          - generic [ref=f3e474]:
+            - generic [ref=f3e476]: About MediVault AI
+            - generic [ref=f3e479]: • Sovereign Health Data Architecture
+          - paragraph [ref=f3e480]: India's sovereign health record vault empowering citizens with patient-mediated consent, zero-knowledge AES-256 encryption, and seamless HL7 FHIR R4 interoperability aligned with NHA ABDM and DPDP Act 2023.
+        - generic [ref=f3e481]:
+          - generic [ref=f3e482]: ABDM / ABHA Aligned
+          - generic [ref=f3e486]: HL7 FHIR R4
+          - generic [ref=f3e490]: DPDP 2023
+      - generic [ref=f3e494]:
+        - generic [ref=f3e495]:
+          - generic [ref=f3e496]: MediVault AI
+          - paragraph [ref=f3e502]: India's first sovereign, FHIR-based patient health record assistant. Consolidating hospitals, diagnostics, and pharmacies under patient-directed cryptographic consent.
+          - generic [ref=f3e503]: DPDP Act 2023 & ABDM / ABHA Aligned
+        - generic [ref=f3e508]:
+          - heading "Platform" [level=4] [ref=f3e509]
+          - list [ref=f3e510]:
+            - listitem [ref=f3e511]:
+              - button "Home" [ref=f3e512] [cursor=pointer]
+            - listitem [ref=f3e513]:
+              - button "About MediVault AI" [ref=f3e514] [cursor=pointer]
+            - listitem [ref=f3e515]:
+              - button "Patient Health Vault" [ref=f3e516] [cursor=pointer]
+            - listitem [ref=f3e517]:
+              - button "Role-Based Portal Access" [ref=f3e518] [cursor=pointer]
+        - generic [ref=f3e519]:
+          - heading "Legal & Compliance" [level=4] [ref=f3e520]
+          - list [ref=f3e521]:
+            - listitem [ref=f3e522]:
+              - button "Privacy Policy (DPDP 2023)" [ref=f3e523] [cursor=pointer]
+            - listitem [ref=f3e524]:
+              - button "FHIR Consent Framework" [ref=f3e525] [cursor=pointer]
+            - listitem [ref=f3e526]:
+              - link "Zero-Knowledge Encryption Standard" [ref=f3e527] [cursor=pointer]:
+                - /url: "#security"
+            - listitem [ref=f3e528]:
+              - link "Immutable Audit Ledger Policy" [ref=f3e529] [cursor=pointer]:
+                - /url: "#audit"
+        - generic [ref=f3e530]:
+          - heading "Emergency & Grievance" [level=4] [ref=f3e531]
+          - generic [ref=f3e534]:
+            - paragraph [ref=f3e535]: "24x7 National Ambulance:"
+            - paragraph [ref=f3e536]: Dial 108 / 112
+            - generic [ref=f3e537]:
+              - paragraph [ref=f3e538]: "Data Grievance Officer:"
+              - paragraph [ref=f3e539]: Vikram Roy, CISO
+              - paragraph [ref=f3e540]: grievance@medivault.health
+      - generic [ref=f3e541]:
+        - paragraph [ref=f3e542]: © 2026 MediVault AI Technologies. All rights reserved.
+        - generic [ref=f3e543]:
+          - generic [ref=f3e544]: AES-256 E2EE Enabled
+          - generic [ref=f3e548]: •
+          - generic [ref=f3e549]: HL7 FHIR Release 4.0.1
+  - button "MediVault AI Clinical Assistant" [ref=f3e551] [cursor=pointer]

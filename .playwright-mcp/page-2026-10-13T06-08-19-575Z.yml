@@ -1,0 +1,195 @@
+- generic [ref=f22e3]:
+  - complementary [ref=f22e4]:
+    - generic [ref=f22e5]:
+      - generic [ref=f22e6]:
+        - generic [ref=f22e7]: 🇮🇳
+        - generic [ref=f22e8]:
+          - heading "BHARAT-LENS" [level=1] [ref=f22e9]
+          - generic [ref=f22e10]: National Disaster System
+      - paragraph [ref=f22e11]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+    - navigation [ref=f22e12]:
+      - link "Dashboard" [ref=f22e13] [cursor=pointer]:
+        - /url: /
+      - link "Pan-India GIS Map" [ref=f22e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Risk Prediction" [ref=f22e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Early Warnings & Alerts" [ref=f22e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Incident Reports" [ref=f22e43] [cursor=pointer]:
+        - /url: /reports
+      - link "Geomorphic Analytics" [ref=f22e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "System Architecture" [ref=f22e52] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f22e57]:
+      - generic [ref=f22e58]:
+        - generic [ref=f22e59]: "Google Maps API:"
+        - generic [ref=f22e60]: Integrated
+      - generic [ref=f22e62]:
+        - generic [ref=f22e63]: "OpenWeatherMap:"
+        - generic [ref=f22e64]: Live Telemetry
+      - generic [ref=f22e66]:
+        - generic [ref=f22e67]: "Pan-India Stations:"
+        - generic [ref=f22e68]: 30+ Monitored
+  - generic [ref=f22e69]:
+    - generic [ref=f22e70]:
+      - generic [ref=f22e71]:
+        - generic [ref=f22e72]:
+          - generic [ref=f22e73]: CRITICAL NDMA ALERT
+          - generic [ref=f22e76]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+        - generic [ref=f22e77]:
+          - 'button "Sound Alert: OFF" [ref=f22e78] [cursor=pointer]'
+          - button "×" [ref=f22e84]
+      - banner [ref=f22e85]:
+        - generic [ref=f22e87]:
+          - generic [ref=f22e88]: 🇮🇳
+          - generic [ref=f22e89]:
+            - generic [ref=f22e90]:
+              - heading "BHARAT-LENS" [level=2] [ref=f22e91]
+              - generic [ref=f22e92]: National Disaster System
+            - paragraph [ref=f22e93]: National Landslide Early Warning & Geospatial Surveillance System • All-India Coverage
+        - generic [ref=f22e94]:
+          - combobox [ref=f22e99] [cursor=pointer]:
+            - option "🇮🇳 All India" [selected]
+            - option "🏔️ Western Himalayas"
+            - option "🌊 Western Ghats"
+            - option "🌲 North-East"
+            - option "⛰️ Eastern Ghats"
+          - button "Satellites Online" [ref=f22e100] [cursor=pointer]
+          - button "English" [ref=f22e107] [cursor=pointer]
+          - link "4 active alerts" [ref=f22e112] [cursor=pointer]:
+            - /url: /alerts
+    - main [ref=f22e117]:
+      - generic [ref=f22e119]:
+        - generic [ref=f22e120]:
+          - generic [ref=f22e121]:
+            - generic [ref=f22e122]:
+              - generic [ref=f22e123]: National Landslide Early Warning
+              - generic [ref=f22e124]: Geological Survey of India & NDMA Integrated Command
+            - heading "Pan-India Disaster Risk Monitoring Dashboard" [level=1] [ref=f22e125]
+            - paragraph [ref=f22e126]: Live multi-sensor geotechnical and OpenWeatherMap satellite surveillance across high-vulnerability hill corridors.
+          - button "Report Incident" [ref=f22e128] [cursor=pointer]
+        - generic [ref=f22e131]:
+          - button "🇮🇳 All India" [ref=f22e132] [cursor=pointer]
+          - button "🏔️ Western Himalayas" [ref=f22e133] [cursor=pointer]
+          - button "🌊 Western Ghats" [ref=f22e134] [cursor=pointer]
+          - button "🌲 North-East" [ref=f22e135] [cursor=pointer]
+          - button "⛰️ Eastern Ghats" [ref=f22e136] [cursor=pointer]
+        - generic [ref=f22e137]:
+          - generic [ref=f22e138]:
+            - heading "Critical & High Risk" [level=3] [ref=f22e140]
+            - generic [ref=f22e144]: "25"
+            - paragraph [ref=f22e145]: 9 Critical hotspots
+          - generic [ref=f22e146]:
+            - heading "Active Alerts" [level=3] [ref=f22e148]
+            - generic [ref=f22e154]: "4"
+            - paragraph [ref=f22e155]: Real-time threshold breaches
+          - generic [ref=f22e156]:
+            - heading "Field Incidents" [level=3] [ref=f22e158]
+            - generic [ref=f22e165]: "6"
+            - paragraph [ref=f22e166]: Citizens & Field Officers
+          - generic [ref=f22e167]:
+            - heading "Blocked Corridors" [level=3] [ref=f22e169]
+            - generic [ref=f22e173]: "8"
+            - paragraph [ref=f22e174]: Immediate clearance req.
+          - generic [ref=f22e175]:
+            - heading "Monitored Stations" [level=3] [ref=f22e177]
+            - generic [ref=f22e181]: "30"
+            - paragraph [ref=f22e182]: Telemetry sensors active
+        - generic [ref=f22e183]:
+          - generic [ref=f22e184]:
+            - generic [ref=f22e185]:
+              - generic [ref=f22e186]:
+                - heading "Pan-India Geospatial Risk Surveillance" [level=3] [ref=f22e187]
+                - generic [ref=f22e188]: All India
+              - link "Full Screen GIS →" [ref=f22e189] [cursor=pointer]:
+                - /url: /risk-map
+            - generic [ref=f22e191]:
+              - generic:
+                - button "🇮🇳 All India" [ref=f22e195] [cursor=pointer]
+                - generic [ref=f22e199]:
+                  - generic [ref=f22e200]:
+                    - button "Google" [disabled] [ref=f22e201] [cursor=pointer]
+                    - button "Satellite" [ref=f22e205] [cursor=pointer]
+                  - button "Refresh Real-time OpenWeatherMap Telemetry" [disabled] [ref=f22e211] [cursor=pointer]
+              - generic [ref=f22e218]:
+                - generic:
+                  - generic:
+                    - button [ref=f22e219] [cursor=pointer]
+                    - button [ref=f22e223] [cursor=pointer]
+                    - button [ref=f22e227] [cursor=pointer]
+                    - button [ref=f22e231] [cursor=pointer]
+                    - button [ref=f22e235] [cursor=pointer]
+                    - button [ref=f22e239] [cursor=pointer]
+                    - button [ref=f22e243] [cursor=pointer]
+                    - button [ref=f22e247] [cursor=pointer]
+                    - button [ref=f22e251] [cursor=pointer]
+                    - button [ref=f22e255] [cursor=pointer]
+                    - button [ref=f22e259] [cursor=pointer]
+                    - button [ref=f22e263] [cursor=pointer]
+                    - button [ref=f22e267] [cursor=pointer]
+                    - button [ref=f22e271] [cursor=pointer]
+                    - button [ref=f22e275] [cursor=pointer]
+                    - button [ref=f22e279] [cursor=pointer]
+                    - button [ref=f22e283] [cursor=pointer]
+                    - button [ref=f22e287] [cursor=pointer]
+                    - button [ref=f22e291] [cursor=pointer]
+                    - button [ref=f22e295] [cursor=pointer]
+                    - button [ref=f22e299] [cursor=pointer]
+                    - button [ref=f22e303] [cursor=pointer]
+                    - button [ref=f22e307] [cursor=pointer]
+                    - button [ref=f22e311] [cursor=pointer]
+                    - button [ref=f22e315] [cursor=pointer]
+                    - button [ref=f22e319] [cursor=pointer]
+                    - button [ref=f22e323] [cursor=pointer]
+                    - button [ref=f22e327] [cursor=pointer]
+                    - button [ref=f22e331] [cursor=pointer]
+                    - button [ref=f22e335] [cursor=pointer]
+              - generic:
+                - generic [ref=f22e339]:
+                  - generic [ref=f22e340]: Critical
+                  - generic [ref=f22e343]: High
+                  - generic [ref=f22e346]: Moderate
+                  - generic [ref=f22e349]: Low
+                - generic [ref=f22e352]:
+                  - generic [ref=f22e353]: "Radar:"
+                  - button "Rain" [ref=f22e354] [cursor=pointer]
+                  - button "Clouds" [ref=f22e358] [cursor=pointer]
+                  - button "Wind" [ref=f22e362] [cursor=pointer]
+                  - button "Bhuvan WMS" [ref=f22e368] [cursor=pointer]
+                  - button "IMD Doppler" [ref=f22e372] [cursor=pointer]
+                  - 'button "Weather Particle Animation: On" [ref=f22e378] [cursor=pointer]'
+          - generic [ref=f22e382]:
+            - generic [ref=f22e383]:
+              - generic [ref=f22e385]:
+                - heading "Live Weather Feed (OpenWeatherMap)" [level=3] [ref=f22e386]
+                - text: Direct satellite sensor feed
+              - generic [ref=f22e395]:
+                - button "Wayanad" [ref=f22e396] [cursor=pointer]
+                - button "Joshimath" [ref=f22e397] [cursor=pointer]
+                - button "Shimla" [ref=f22e398] [cursor=pointer]
+                - button "Gangtok" [ref=f22e399] [cursor=pointer]
+                - button "Ramban" [ref=f22e400] [cursor=pointer]
+              - generic [ref=f22e401]: Fetching OpenWeatherMap telemetry...
+            - generic [ref=f22e402]:
+              - generic [ref=f22e403]:
+                - heading "Critical Warning Feed" [level=3] [ref=f22e404]
+                - link "View All (6)" [ref=f22e405] [cursor=pointer]:
+                  - /url: /alerts
+              - generic [ref=f22e406]:
+                - generic [ref=f22e407]:
+                  - generic [ref=f22e408]:
+                    - generic [ref=f22e409]: Western Ghats • Critical
+                    - generic [ref=f22e410]: 4 minutes ago
+                  - paragraph [ref=f22e411]: Precipitation threshold >200mm breached + severe saturated regolith slope failure warning.
+                - generic [ref=f22e412]:
+                  - generic [ref=f22e413]:
+                    - generic [ref=f22e414]: Western Himalayas • Critical
+                    - generic [ref=f22e415]: 12 minutes ago
+                  - paragraph [ref=f22e416]: Active ground subsidence combined with continuous monsoon downpour accelerating fissures.
+                - generic [ref=f22e417]:
+                  - generic [ref=f22e418]:
+                    - generic [ref=f22e419]: Western Himalayas • Critical
+                    - generic [ref=f22e420]: 20 minutes ago
+                  - paragraph [ref=f22e421]: Shooting stones and massive mud debris avalanche blocking NH-44 at Panthyal.

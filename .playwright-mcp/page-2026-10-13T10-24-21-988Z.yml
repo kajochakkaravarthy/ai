@@ -1,0 +1,110 @@
+- generic [ref=f52e3]:
+  - complementary [ref=f52e4]:
+    - generic [ref=f52e5]:
+      - generic [ref=f52e6]:
+        - generic [ref=f52e7]: 🇮🇳
+        - generic [ref=f52e8]:
+          - heading "ഭാരത്-ലെൻസ്" [level=1] [ref=f52e9]
+          - generic [ref=f52e10]: ദേശീയ ദുരന്ത നിവാരണ സംവിധാനം
+      - paragraph [ref=f52e11]: സ്മാർട്ട് ഇന്ത്യ ഹാക്കത്തോൺ 2026 പ്രോട്ടോടൈപ്പ് • ജിഎസ്ഐ & എൻഡിഎംഎ
+    - navigation [ref=f52e12]:
+      - link "ഡാഷ്‌ബോർഡ്" [ref=f52e13] [cursor=pointer]:
+        - /url: /
+      - link "ഭൂപടം (GIS മാപ്പ്)" [active] [ref=f52e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI സാധ്യത പ്രവചനം" [ref=f52e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "മുന്നറിയിപ്പുകൾ" [ref=f52e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "ഫീൽഡ് റിപ്പോർട്ടുകൾ" [ref=f52e43] [cursor=pointer]:
+        - /url: /reports
+      - link "വിശകലനം" [ref=f52e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "സാങ്കേതിക വിവരങ്ങൾ" [ref=f52e52] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f52e57]:
+      - generic [ref=f52e58]:
+        - generic [ref=f52e59]: "Google Maps API:"
+        - generic [ref=f52e60]: Integrated
+      - generic [ref=f52e62]:
+        - generic [ref=f52e63]: "OpenWeatherMap:"
+        - generic [ref=f52e64]: Live Telemetry
+      - generic [ref=f52e66]:
+        - generic [ref=f52e67]: "Pan-India Stations:"
+        - generic [ref=f52e68]: 30+ Monitored
+  - generic [ref=f52e69]:
+    - generic [ref=f52e70]:
+      - generic [ref=f52e71]:
+        - generic [ref=f52e72]:
+          - generic [ref=f52e73]: അടിയന്തര എൻഡിഎംഎ മുന്നറിയിപ്പ്
+          - generic [ref=f52e76]: വയനാട്, ജോഷിമഠ്, രാംബാൻ പാതകളിൽ ഉരുൾപൊട്ടൽ സാധ്യത അതിതീവ്രം. അതിശക്തമായ മഴ തുടരുന്നു.
+        - generic [ref=f52e77]:
+          - 'button "ശബ്ദ മുന്നറിയിപ്പ്: OFF" [ref=f52e78] [cursor=pointer]'
+          - button "×" [ref=f52e84]
+      - banner [ref=f52e85]:
+        - generic [ref=f52e87]:
+          - generic [ref=f52e88]: 🇮🇳
+          - generic [ref=f52e89]:
+            - generic [ref=f52e90]:
+              - heading "ഭാരത്-ലെൻസ്" [level=2] [ref=f52e91]
+              - generic [ref=f52e92]: ദേശീയ ദുരന്ത നിവാരണ സംവിധാനം
+            - paragraph [ref=f52e93]: ദേശീയ ഉരുൾപൊട്ടൽ മുൻകൂർ മുന്നറിയിപ്പ് സംവിധാനം • അഖിലേന്ത്യാ കവറേജ്
+        - generic [ref=f52e94]:
+          - combobox [ref=f52e99] [cursor=pointer]:
+            - option "🇮🇳 ഇന്ത്യ മുഴുവൻ" [selected]
+            - option "🏔️ പശ്ചിമ ഹിമാലയം"
+            - option "🌊 പശ്ചിമഘട്ടം"
+            - option "🌲 വടക്കുകിഴക്കൻ മേഖല"
+            - option "⛰️ കിഴക്കൻഘട്ടം"
+          - button "ഉപഗ്രഹങ്ങൾ ഓൺലൈൻ" [ref=f52e100] [cursor=pointer]
+          - button "മലയാളം" [ref=f52e107] [cursor=pointer]
+          - link "4 സജീവ മുന്നറിയിപ്പുകൾ" [ref=f52e112] [cursor=pointer]:
+            - /url: /alerts
+    - main [ref=f52e117]:
+      - generic [ref=f52e359]:
+        - generic [ref=f52e360]:
+          - generic [ref=f52e361]:
+            - generic [ref=f52e362]:
+              - generic [ref=f52e363]: Pan-India GIS Engine
+              - generic [ref=f52e364]: Geological Survey of India (GSI) & OWM Live Telemetry
+            - heading "ദേശീയ ഉരുൾപൊട്ടൽ GIS ഭൂപടം" [level=1] [ref=f52e365]
+            - paragraph [ref=f52e366]: പശ്ചിമഘട്ടം, ഹിമാലയം, വടക്കുകിഴക്കൻ മലനിരകളിൽ തത്സമയ അപകടസാധ്യതാ മാപ്പിംഗ്.
+          - generic [ref=f52e367]:
+            - generic [ref=f52e369]:
+              - 'textbox "സ്ഥലം തിരയുക (ഉദാ: വയനാട്, മൂന്നാർ, ഊട്ടി)..." [ref=f52e370]'
+              - button "കണ്ടെത്തുക" [ref=f52e372] [cursor=pointer]
+            - generic [ref=f52e373]:
+              - button "All" [ref=f52e374]
+              - button "Critical" [ref=f52e375]
+              - button "High" [ref=f52e376]
+              - button "Moderate" [ref=f52e377]
+        - generic [ref=f52e380]:
+          - generic:
+            - generic [ref=f52e383]:
+              - button "🇮🇳 All India" [ref=f52e384] [cursor=pointer]
+              - button "🏔️ Himalayas" [ref=f52e386] [cursor=pointer]
+              - button "🌲 North-East" [ref=f52e388] [cursor=pointer]
+              - button "🌊 W-Ghats" [ref=f52e390] [cursor=pointer]
+              - button "⛰️ E-Ghats" [ref=f52e392] [cursor=pointer]
+            - generic [ref=f52e394]:
+              - generic [ref=f52e395]:
+                - button "Google" [ref=f52e396] [cursor=pointer]
+                - button "Satellite" [ref=f52e400] [cursor=pointer]
+              - button "Refresh Real-time OpenWeatherMap Telemetry" [ref=f52e406] [cursor=pointer]
+          - generic [ref=f52e414]:
+            - region "Map" [ref=f52e415]
+            - iframe [aria-hidden] [ref=f52e420]
+          - generic:
+            - generic [ref=f52e421]:
+              - generic "Critical Risk (>75%)" [ref=f52e422]: Critical
+              - generic "High Risk (50-75%)" [ref=f52e425]: High
+              - generic "Moderate Risk (25-50%)" [ref=f52e428]: Moderate
+              - generic "Low Risk (<25%)" [ref=f52e431]: Low
+            - generic [ref=f52e434]:
+              - generic [ref=f52e435]: "റഡാർ:"
+              - button "മഴ" [ref=f52e436] [cursor=pointer]
+              - button "മേഘങ്ങൾ" [ref=f52e440] [cursor=pointer]
+              - button "കാറ്റ്" [ref=f52e444] [cursor=pointer]
+              - button "ഭുവൻ WMS" [ref=f52e450] [cursor=pointer]
+              - button "IMD ഡോപ്ലർ" [ref=f52e454] [cursor=pointer]
+              - 'button "Weather Particle Animation: On" [ref=f52e460] [cursor=pointer]'

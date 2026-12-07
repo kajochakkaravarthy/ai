@@ -1,0 +1,180 @@
+- generic [ref=f3e3]:
+  - complementary [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - generic [ref=f3e6]:
+        - generic [ref=f3e7]: 🇮🇳
+        - generic [ref=f3e8]:
+          - heading "BHARAT-LENS" [level=1] [ref=f3e9]
+          - generic [ref=f3e10]: National Disaster System
+      - paragraph [ref=f3e11]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+    - navigation [ref=f3e12]:
+      - link "Dashboard" [ref=f3e13] [cursor=pointer]:
+        - /url: /
+      - link "Pan-India GIS Map" [ref=f3e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Risk Prediction" [ref=f3e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Early Warnings & Alerts" [ref=f3e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Incident Reports" [ref=f3e43] [cursor=pointer]:
+        - /url: /reports
+      - link "Geomorphic Analytics" [ref=f3e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "System Architecture" [ref=f3e52] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f3e57]:
+      - generic [ref=f3e58]:
+        - generic [ref=f3e59]: "Google Maps API:"
+        - generic [ref=f3e60]: Integrated
+      - generic [ref=f3e62]:
+        - generic [ref=f3e63]: "OpenWeatherMap:"
+        - generic [ref=f3e64]: Live Telemetry
+      - generic [ref=f3e66]:
+        - generic [ref=f3e67]: "Pan-India Stations:"
+        - generic [ref=f3e68]: 30+ Monitored
+  - generic [ref=f3e69]:
+    - generic [ref=f3e70]:
+      - generic [ref=f3e71]:
+        - generic [ref=f3e72]:
+          - generic [ref=f3e73]: CRITICAL NDMA ALERT
+          - generic [ref=f3e76]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+        - generic [ref=f3e77]:
+          - 'button "Sound Alert: OFF" [ref=f3e78] [cursor=pointer]'
+          - button "×" [ref=f3e84]
+      - banner [ref=f3e85]:
+        - generic [ref=f3e87]:
+          - generic [ref=f3e88]: 🇮🇳
+          - generic [ref=f3e89]:
+            - generic [ref=f3e90]:
+              - heading "BHARAT-LENS" [level=2] [ref=f3e91]
+              - generic [ref=f3e92]: National Disaster System
+            - paragraph [ref=f3e93]: National Landslide Early Warning & Geospatial Surveillance System • All-India Coverage
+        - generic [ref=f3e94]:
+          - combobox [ref=f3e99] [cursor=pointer]:
+            - option "🇮🇳 All India" [selected]
+            - option "🏔️ Western Himalayas"
+            - option "🌊 Western Ghats"
+            - option "🌲 North-East"
+            - option "⛰️ Eastern Ghats"
+          - button "Satellites Online" [ref=f3e100] [cursor=pointer]
+          - button "English" [ref=f3e107] [cursor=pointer]
+          - link "4 active alerts" [ref=f3e112] [cursor=pointer]:
+            - /url: /alerts
+    - main [ref=f3e117]:
+      - generic [ref=f3e119]:
+        - generic [ref=f3e120]:
+          - generic [ref=f3e121]:
+            - generic [ref=f3e122]: Neural Risk Inference Engine
+            - generic [ref=f3e123]: Trained on Geological Survey of India (GSI) & IMD Threshold Curves
+          - heading "Pan-India AI Landslide Risk Prediction" [level=1] [ref=f3e124]
+          - paragraph [ref=f3e137]: Ingest real-time OpenWeatherMap atmospheric parameters, slope angle, altitude, and historical events to compute slope failure susceptibility anywhere in India.
+        - generic [ref=f3e138]:
+          - generic [ref=f3e139]: "Quick-Select High Hazard Hotspots Across India:"
+          - generic [ref=f3e143]:
+            - button "Wayanad(Western)" [ref=f3e144] [cursor=pointer]:
+              - text: Wayanad
+              - generic [ref=f3e145]: (Western)
+            - button "Joshimath(Western)" [ref=f3e146] [cursor=pointer]:
+              - text: Joshimath
+              - generic [ref=f3e147]: (Western)
+            - button "Shimla(Western)" [ref=f3e148] [cursor=pointer]:
+              - text: Shimla
+              - generic [ref=f3e149]: (Western)
+            - button "Ramban (NH-44)(Western)" [ref=f3e150] [cursor=pointer]:
+              - text: Ramban (NH-44)
+              - generic [ref=f3e151]: (Western)
+            - button "Munnar (Idukki)(Western)" [ref=f3e152] [cursor=pointer]:
+              - text: Munnar (Idukki)
+              - generic [ref=f3e153]: (Western)
+            - button "Gangtok(North-East)" [ref=f3e154] [cursor=pointer]:
+              - text: Gangtok
+              - generic [ref=f3e155]: (North-East)
+            - button "Darjeeling(North-East)" [ref=f3e156] [cursor=pointer]:
+              - text: Darjeeling
+              - generic [ref=f3e157]: (North-East)
+            - button "Raigad (Irshalwadi)(Western)" [ref=f3e158] [cursor=pointer]:
+              - text: Raigad (Irshalwadi)
+              - generic [ref=f3e159]: (Western)
+            - button "Aizawl(North-East)" [ref=f3e160] [cursor=pointer]:
+              - text: Aizawl
+              - generic [ref=f3e161]: (North-East)
+            - button "Nilgiris (Ooty)(Western)" [ref=f3e162] [cursor=pointer]:
+              - text: Nilgiris (Ooty)
+              - generic [ref=f3e163]: (Western)
+        - generic [ref=f3e164]:
+          - generic [ref=f3e165]:
+            - generic [ref=f3e166]:
+              - heading "Environmental & Geotechnical Inputs" [level=2] [ref=f3e167]
+              - generic [ref=f3e168]: Step 1 of 2
+            - generic [ref=f3e169]:
+              - generic [ref=f3e170]:
+                - generic [ref=f3e171]: Indian District / Hill Station Name
+                - generic [ref=f3e172]:
+                  - textbox "e.g. Wayanad, Joshimath, Munnar..." [ref=f3e177]: Wayanad, Kerala
+                  - button "Fetch Live OWM Weather" [ref=f3e178] [cursor=pointer]
+              - generic [ref=f3e183]:
+                - generic [ref=f3e184]:
+                  - generic [ref=f3e185]: Observed 24h Rain (mm)
+                  - spinbutton [ref=f3e186]: "165"
+                - generic [ref=f3e187]:
+                  - generic [ref=f3e188]: Forecast Rain (next 24h mm)
+                  - spinbutton [ref=f3e189]: "45"
+              - generic [ref=f3e190]:
+                - generic [ref=f3e191]:
+                  - generic [ref=f3e192]: Soil Saturation (%)
+                  - spinbutton [ref=f3e193]: "84"
+                - generic [ref=f3e194]:
+                  - generic [ref=f3e195]: Slope Gradient (degrees)
+                  - spinbutton [ref=f3e196]: "41"
+              - generic [ref=f3e197]:
+                - generic [ref=f3e198]:
+                  - generic [ref=f3e199]: Elevation (m MSL)
+                  - spinbutton [ref=f3e200]: "780"
+                - generic [ref=f3e201]:
+                  - generic [ref=f3e202]: Historical Slide Events
+                  - spinbutton [ref=f3e203]: "18"
+              - button "Running Geotechnical ML Model..." [disabled] [ref=f3e266] [cursor=pointer]
+          - generic [ref=f3e268]:
+            - heading "Computing Factor Susceptibility..." [level=3] [ref=f3e284]
+            - paragraph [ref=f3e285]: Cross-referencing soil pore pressure & rainfall thresholds
+        - generic [ref=f3e215]:
+          - generic [ref=f3e216]:
+            - heading "Saved Hazard Assessments History" [level=3] [ref=f3e220]
+            - generic [ref=f3e221]: 2 Records In Local Database
+          - table [ref=f3e223]:
+            - rowgroup [ref=f3e224]:
+              - row [ref=f3e225]:
+                - columnheader "ID & Timestamp" [ref=f3e226]
+                - columnheader "Location" [ref=f3e227]
+                - columnheader "Rainfall" [ref=f3e228]
+                - columnheader "Moisture" [ref=f3e229]
+                - columnheader "Slope" [ref=f3e230]
+                - columnheader "Risk Score" [ref=f3e231]
+                - columnheader "Actions" [ref=f3e232]
+            - rowgroup [ref=f3e233]:
+              - row [ref=f3e234]:
+                - cell "PRED-INIT-001 12 Oct 2026, 14:30" [ref=f3e235]:
+                  - generic [ref=f3e236]: PRED-INIT-001
+                  - text: 12 Oct 2026, 14:30
+                - cell "Wayanad (Chooralmala), Kerala" [ref=f3e237]
+                - cell "210 mm" [ref=f3e238]
+                - cell "88%" [ref=f3e239]
+                - cell "42°" [ref=f3e240]
+                - cell "89% • Critical" [ref=f3e241]
+                - cell [ref=f3e243]:
+                  - generic [ref=f3e244]:
+                    - button "Load" [ref=f3e245] [cursor=pointer]
+                    - button "Delete from history" [ref=f3e246] [cursor=pointer]
+              - row [ref=f3e250]:
+                - cell "PRED-INIT-002 12 Oct 2026, 11:15" [ref=f3e251]:
+                  - generic [ref=f3e252]: PRED-INIT-002
+                  - text: 12 Oct 2026, 11:15
+                - cell "Joshimath (Sunil Ward), Uttarakhand" [ref=f3e253]
+                - cell "145 mm" [ref=f3e254]
+                - cell "78%" [ref=f3e255]
+                - cell "38°" [ref=f3e256]
+                - cell "82% • Critical" [ref=f3e257]
+                - cell [ref=f3e259]:
+                  - generic [ref=f3e260]:
+                    - button "Load" [ref=f3e261] [cursor=pointer]
+                    - button "Delete from history" [ref=f3e262] [cursor=pointer]

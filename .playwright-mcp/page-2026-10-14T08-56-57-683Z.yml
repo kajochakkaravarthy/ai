@@ -1,0 +1,60 @@
+- generic [ref=f12e3]:
+  - generic [ref=f12e4]:
+    - generic [ref=f12e5]:
+      - generic [ref=f12e6]: गंभीर एन.डी.एम.ए. चेतावनी
+      - generic [ref=f12e9]: वायनाड, जोशीमठ और रामबन एन.एच.-44 गलियारों में ढलान विफलता का उच्च जोखिम बताया गया है। भारी वर्षा सक्रिय है।
+    - 'button "Sirens: OFF" [ref=f12e11] [cursor=pointer]'
+  - banner [ref=f12e19]:
+    - link "🇮🇳 भारत लेंस राष्ट्रीय आपदा प्रणाली भारतीय भूवैज्ञानिक सर्वेक्षण और एन.डी.एम.ए. एकीकृत कमान" [ref=f12e20] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f12e21]: 🇮🇳
+      - generic [ref=f12e22]:
+        - generic [ref=f12e23]:
+          - generic [ref=f12e24]: भारत लेंस
+          - generic [ref=f12e25]: राष्ट्रीय आपदा प्रणाली
+        - paragraph [ref=f12e26]: भारतीय भूवैज्ञानिक सर्वेक्षण और एन.डी.एम.ए. एकीकृत कमान
+    - generic [ref=f12e27]:
+      - generic [ref=f12e28]: उपग्रह
+      - button "हिन्दी" [ref=f12e32] [cursor=pointer]
+      - link "डैशबोर्ड" [ref=f12e37] [cursor=pointer]:
+        - /url: /
+  - main [ref=f12e41]:
+    - generic [ref=f12e42]:
+      - generic [ref=f12e44]:
+        - generic [ref=f12e45]: सक्रिय कमान टर्मिनल सत्र
+        - heading "टर्मिनल अधिकृत और क्रियाशील है" [level=2] [ref=f12e49]
+        - paragraph [ref=f12e50]: आपकी सुरक्षा निकासी सक्रिय है। आपके पास जी.आई.एस. निगरानी और चेतावनी का पूर्ण अधिकार है।
+      - generic [ref=f12e52]:
+        - generic [ref=f12e53]: RS
+        - generic [ref=f12e54]:
+          - generic [ref=f12e55]:
+            - generic [ref=f12e56]:
+              - heading "Dr. Rajeshwar Sharma" [level=3] [ref=f12e57]
+              - paragraph [ref=f12e58]: r.sharma@gsi.gov.in
+            - generic [ref=f12e59]: GSI Geoscientist
+          - generic [ref=f12e60]:
+            - generic [ref=f12e61]:
+              - generic [ref=f12e62]: Badge Identifier
+              - text: GSI-GEO-441
+            - generic [ref=f12e63]:
+              - generic [ref=f12e64]: Clearance Level
+              - text: Scientific Clearance Level 4
+            - generic [ref=f12e65]:
+              - generic [ref=f12e66]: Disaster Sector
+              - text: Western Himalayas
+            - generic [ref=f12e67]:
+              - generic [ref=f12e68]: Organization
+              - generic [ref=f12e69]: Geological Survey of India (GSI) - Northern Region
+      - generic [ref=f12e70]:
+        - button "राष्ट्रीय कमान डैशबोर्ड पर जाएँ" [ref=f12e71] [cursor=pointer]
+        - button "प्रोफ़ाइल बदलें" [ref=f12e75] [cursor=pointer]
+        - button "लॉग आउट करें" [ref=f12e81] [cursor=pointer]
+  - contentinfo [ref=f12e86]:
+    - generic [ref=f12e87]:
+      - paragraph [ref=f12e88]: स्मार्ट इंडिया हैकाथॉन 2026 प्रोटोटाइप • जी.एस.आई. और एन.डी.एम.ए. संरेखण
+      - generic [ref=f12e89]:
+        - generic [ref=f12e90]: 256-BIT AES ENCRYPTED
+        - generic [ref=f12e91]: •
+        - generic [ref=f12e92]: CERT-IN AUDITED
+        - generic [ref=f12e93]: •
+        - generic [ref=f12e94]: NIC DISASTER CLOUD

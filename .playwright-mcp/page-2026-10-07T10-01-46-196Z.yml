@@ -1,0 +1,54 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - heading "NER-LENS Smart India Hackathon 2026 Prototype" [level=1] [ref=e6]:
+      - text: NER-LENS
+      - generic [ref=e7]: Smart India Hackathon 2026 Prototype
+    - navigation [ref=e8]:
+      - link "Dashboard" [ref=e9] [cursor=pointer]:
+        - /url: /
+      - link "Risk Map" [ref=e15] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Prediction" [ref=e18] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Alerts" [ref=e21] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Reports" [ref=e25] [cursor=pointer]:
+        - /url: /reports
+      - link "Analytics" [ref=e29] [cursor=pointer]:
+        - /url: /analytics
+      - link "About" [ref=e32] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=e36]:
+      - generic [ref=e37]: System Status
+      - paragraph [ref=e40]: All systems operational
+      - paragraph [ref=e41]: "Last updated: 2 minutes ago"
+  - generic [ref=e42]:
+    - banner [ref=e43]:
+      - heading "North Eastern Region Landslide Early Warning & Monitoring System" [level=2] [ref=e45]
+      - generic [ref=e46]:
+        - button "Network Online" [ref=e47]
+        - button "English" [ref=e54]
+        - button [ref=e59]
+    - main [ref=e64]:
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - heading "GIS Risk Map" [level=1] [ref=e69]
+            - paragraph [ref=e70]: Detailed geographical view of landslide vulnerable zones
+          - generic [ref=e71]:
+            - button "All" [ref=e72]
+            - button "Critical" [ref=e73]
+            - button "High" [ref=e74]
+            - button "Moderate" [ref=e75]
+            - button "Low" [ref=e76]
+        - generic [ref=e79]:
+          - generic [ref=e82]:
+            - checkbox "Live Weather" [ref=e83] [cursor=pointer]
+            - generic [ref=e84] [cursor=pointer]: Live Weather
+          - generic [ref=e85]:
+            - heading "Risk Level" [level=4] [ref=e86]
+            - generic [ref=e87]:
+              - generic [ref=e88]: Critical
+              - generic [ref=e90]: High
+              - generic [ref=e92]: Moderate
+              - generic [ref=e94]: Low

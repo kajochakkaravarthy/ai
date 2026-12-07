@@ -1,0 +1,80 @@
+- generic [ref=f2e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic [ref=f2e6]: BHARAT-LENS
+          - generic [ref=f2e7]: 🇮🇳
+          - generic [ref=f2e8]: National Disaster System
+          - generic [ref=f2e9]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+          - generic:
+            - group:
+              - button "Dashboard" [ref=f2e10]
+              - button "Pan-India GIS Map" [ref=f2e11]
+              - button "AI Risk Prediction" [ref=f2e12]
+              - button "Early Warnings & Alerts" [ref=f2e13]
+              - button "Field Incident Reports" [ref=f2e14]
+              - button "Geomorphic Analytics" [ref=f2e15]
+              - button "System Architecture" [ref=f2e16]
+              - button "Officer Command Portal" [ref=f2e17]
+          - generic [ref=f2e18]: Dr. Rajeshwar Sharma
+          - generic [ref=f2e19]: RS
+          - generic [ref=f2e20]: GSI Geoscientist
+          - generic [ref=f2e21]: "Google Maps API:"
+          - generic [ref=f2e22]: "OpenWeatherMap:"
+          - generic [ref=f2e23]: "Pan-India Stations:"
+          - button "Sign Out" [ref=f2e24]
+          - generic [ref=f2e25]: Integrated
+          - generic [ref=f2e26]: Live Telemetry
+          - generic [ref=f2e27]: 30+ Monitored
+          - button "×" [ref=f2e28]
+          - 'button "Sound Alert: OFF" [ref=f2e29]'
+          - generic [ref=f2e30]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+          - generic [ref=f2e31]: CRITICAL NDMA ALERT
+          - button "🇮🇳 BHARAT-LENS National Disaster System National Landslide Early Warning & Geospatial Surveillance System" [ref=f2e32]
+          - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f2e33]
+          - button "Active Alerts" [ref=f2e34]
+          - button "उपग्रह" [ref=f2e35]
+          - button "English" [ref=f2e36]
+          - button "🇮🇳 All India" [ref=f2e37]
+          - generic [ref=f2e38]: "3"
+          - generic:
+            - generic:
+              - generic [ref=f2e119]:
+                - generic [active]: PAN-INDIA GIS ENGINE
+              - generic [ref=f2e120]: Geological Survey of India (GSI) & OWM Live Telemetry
+              - generic [ref=f2e121]: National Landslide GIS Risk Map
+              - textbox "Search location (e.g. Ooty, Munnar, Shimla)..." [ref=f2e123]
+              - button "All" [ref=f2e124]
+              - button "Critical" [ref=f2e125]
+              - button "High" [ref=f2e126]
+              - button "Moderate" [ref=f2e127]
+              - generic [ref=f2e128]:
+                - button [ref=f2e129]
+                - button [ref=f2e130]
+                - button [ref=f2e131]
+                - button [ref=f2e132]
+                - button [ref=f2e133]
+                - button [ref=f2e134]
+                - button [ref=f2e135]
+                - button [ref=f2e136]
+                - button [ref=f2e137]
+                - button [ref=f2e138]
+              - button "🇮🇳 India" [ref=f2e139]
+              - button "🏔️ Himalayas" [ref=f2e140]
+              - button "🌲 North-East" [ref=f2e141]
+              - button "🌊 W-Ghats" [ref=f2e142]
+              - button "⛰️ E-Ghats" [ref=f2e143]
+              - button "Satellite" [ref=f2e144]
+              - button "Street" [ref=f2e145]
+              - button "Rain" [ref=f2e146]
+              - button "Clouds" [ref=f2e147]
+              - button "Wind" [ref=f2e148]
+              - generic [ref=f2e149]: "RISK:"
+              - generic [ref=f2e150]: Crit
+              - generic [ref=f2e151]: High
+              - generic [ref=f2e152]: Mod
+              - generic [ref=f2e153]: Low
+              - generic [ref=f2e154]: "RADAR:"
+              - button "IMD" [ref=f2e155]
+          - button "Report Incident" [ref=f2e118]

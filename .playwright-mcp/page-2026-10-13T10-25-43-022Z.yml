@@ -1,0 +1,219 @@
+- generic [ref=f52e3]:
+  - complementary [ref=f52e4]:
+    - generic [ref=f52e5]:
+      - generic [ref=f52e6]:
+        - generic [ref=f52e7]: 🇮🇳
+        - generic [ref=f52e8]:
+          - heading "భరత-లెన్స్" [level=1] [ref=f52e714]
+          - generic [ref=f52e10]: జాతీయ విపత్తు వ్యవస్థ
+      - paragraph [ref=f52e11]: స్మార్ట్ ఇండియా హ్యాకథాన్ 2026 ప్రోటోటైప్ • జిఎస్ఐ మరియు ఎన్‌డిఎంఎ అమరిక
+    - navigation [ref=f52e12]:
+      - link "డాష్బోర్డ్" [ref=f52e715] [cursor=pointer]:
+        - /url: /
+      - link "భారతదేశం వ్యాప్త జిఐఎస్ మ్యాప్" [ref=f52e716] [cursor=pointer]:
+        - /url: /risk-map
+      - link "కృత్రిమ మేధా ప్రమాదం అంచనా" [ref=f52e717] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "ముందస్తు హెచ్చరికలు మరియు హెచ్చరికలు" [ref=f52e718] [cursor=pointer]:
+        - /url: /alerts
+      - link "క్షేత్రసంబంధిత సంఘటనల నివేదికలు" [ref=f52e719] [cursor=pointer]:
+        - /url: /reports
+      - link "భూరూప విశ్లేషణ" [ref=f52e720] [cursor=pointer]:
+        - /url: /analytics
+      - link "వ్యవస్థా నిర్మాణము" [ref=f52e721] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f52e57]:
+      - generic [ref=f52e58]:
+        - generic [ref=f52e59]: "Google Maps API:"
+        - generic [ref=f52e60]: Integrated
+      - generic [ref=f52e62]:
+        - generic [ref=f52e63]: "OpenWeatherMap:"
+        - generic [ref=f52e64]: Live Telemetry
+      - generic [ref=f52e66]:
+        - generic [ref=f52e67]: "Pan-India Stations:"
+        - generic [ref=f52e68]: 30+ Monitored
+  - generic [ref=f52e69]:
+    - generic [ref=f52e70]:
+      - generic [ref=f52e71]:
+        - generic [ref=f52e72]:
+          - generic [ref=f52e73]: క్లిష్టమైన ఎన్డీఎంఏ హెచ్చరిక
+          - generic [ref=f52e76]: వైనాడ్, జోషిమత్, రామ్‌బన్ ఎన్‌హెచ్-44 కారిడార్లలో వాలు కూలిపోయే ప్రమాదం ఎక్కువగా ఉన్నట్లు నివేదించబడింది. భారీ వర్షపాతం కొనసాగుతోంది.
+        - generic [ref=f52e77]:
+          - 'button "ధ్వని హెచ్చరిక: OFF" [ref=f52e722] [cursor=pointer]'
+          - button "×" [ref=f52e84]
+      - banner [ref=f52e85]:
+        - generic [ref=f52e87]:
+          - generic [ref=f52e88]: 🇮🇳
+          - generic [ref=f52e89]:
+            - generic [ref=f52e90]:
+              - heading "భరత-లెన్స్" [level=2] [ref=f52e723]
+              - generic [ref=f52e92]: జాతీయ విపత్తు వ్యవస్థ
+            - paragraph [ref=f52e93]: జాతీయ భూslide ముందస్తు హెచ్చరిక మరియు భౌగోళిక స్థాన పరిశీలన వ్యవస్థ • సమగ్ర భారతదేశం పరిధి
+        - generic [ref=f52e94]:
+          - combobox [ref=f52e99] [cursor=pointer]:
+            - option "🇮🇳 అఖిల భారత" [selected]
+            - option "🏔️ పశ్చిమ హిమాలయాలు"
+            - option "🌊 పశ్చిమఘాట్"
+            - option "🌲 ఈశాన్య"
+            - option "⛰️ తూర్పు కనుమలు"
+          - button "ఉపగ్రహాల" [ref=f52e724] [cursor=pointer]
+          - generic [ref=f52e106]:
+            - button "తెలుగు" [active] [ref=f52e725] [cursor=pointer]
+            - generic [ref=f52e736]:
+              - generic [ref=f52e737]:
+                - generic [ref=f52e738]: భారతీయ భాషను ఎంచుకోండి.
+                - generic [ref=f52e739]: 11 Indic
+              - generic [ref=f52e740]:
+                - button "English Pan-India English" [ref=f52e741] [cursor=pointer]:
+                  - generic [ref=f52e742]:
+                    - generic [ref=f52e743]: English
+                    - generic [ref=f52e744]: Pan-India
+                  - generic [ref=f52e745]: English
+                - button "हिन्दी North / Central Hindi" [ref=f52e746] [cursor=pointer]:
+                  - generic [ref=f52e747]:
+                    - generic [ref=f52e748]: हिन्दी
+                    - generic [ref=f52e749]: North / Central
+                  - generic [ref=f52e750]: Hindi
+                - button "മലയാളം Kerala (W-Ghats) Malayalam" [ref=f52e751] [cursor=pointer]:
+                  - generic [ref=f52e752]:
+                    - generic [ref=f52e753]: മലയാളം
+                    - generic [ref=f52e754]: Kerala (W-Ghats)
+                  - generic [ref=f52e755]: Malayalam
+                - button "தமிழ் Tamil Nadu (Nilgiris) Tamil" [ref=f52e756] [cursor=pointer]:
+                  - generic [ref=f52e757]:
+                    - generic [ref=f52e758]: தமிழ்
+                    - generic [ref=f52e759]: Tamil Nadu (Nilgiris)
+                  - generic [ref=f52e760]: Tamil
+                - button "తెలుగు Andhra (E-Ghats) Telugu" [ref=f52e761] [cursor=pointer]:
+                  - generic [ref=f52e762]:
+                    - generic [ref=f52e763]: తెలుగు
+                    - generic [ref=f52e764]: Andhra (E-Ghats)
+                  - generic [ref=f52e765]: Telugu
+                - button "मराठी Maharashtra (Konkan) Marathi" [ref=f52e766] [cursor=pointer]:
+                  - generic [ref=f52e767]:
+                    - generic [ref=f52e768]: मराठी
+                    - generic [ref=f52e769]: Maharashtra (Konkan)
+                  - generic [ref=f52e770]: Marathi
+                - button "বাংলা Bengal & North-East Bengali" [ref=f52e771] [cursor=pointer]:
+                  - generic [ref=f52e772]:
+                    - generic [ref=f52e773]: বাংলা
+                    - generic [ref=f52e774]: Bengal & North-East
+                  - generic [ref=f52e775]: Bengali
+                - button "ಕನ್ನಡ Karnataka (W-Ghats) Kannada" [ref=f52e776] [cursor=pointer]:
+                  - generic [ref=f52e777]:
+                    - generic [ref=f52e778]: ಕನ್ನಡ
+                    - generic [ref=f52e779]: Karnataka (W-Ghats)
+                  - generic [ref=f52e780]: Kannada
+                - button "ગુજરાતી Gujarat Coast Gujarati" [ref=f52e781] [cursor=pointer]:
+                  - generic [ref=f52e782]:
+                    - generic [ref=f52e783]: ગુજરાતી
+                    - generic [ref=f52e784]: Gujarat Coast
+                  - generic [ref=f52e785]: Gujarati
+                - button "ਪੰਜਾਬੀ Punjab & Himalayas Punjabi" [ref=f52e786] [cursor=pointer]:
+                  - generic [ref=f52e787]:
+                    - generic [ref=f52e788]: ਪੰਜਾਬੀ
+                    - generic [ref=f52e789]: Punjab & Himalayas
+                  - generic [ref=f52e790]: Punjabi
+                - button "ଓଡ଼ିଆ Odisha (E-Ghats) Odia" [ref=f52e791] [cursor=pointer]:
+                  - generic [ref=f52e792]:
+                    - generic [ref=f52e793]: ଓଡ଼ିଆ
+                    - generic [ref=f52e794]: Odisha (E-Ghats)
+                  - generic [ref=f52e795]: Odia
+              - generic [ref=f52e796]:
+                - generic [ref=f52e797]: Sarvam Indic AI
+                - generic [ref=f52e801]: Mayura & Bulbul
+          - link "4 హెచ్చరిక" [ref=f52e726] [cursor=pointer]:
+            - /url: /alerts
+    - main [ref=f52e117]:
+      - generic [ref=f52e359]:
+        - generic [ref=f52e360]:
+          - generic [ref=f52e361]:
+            - generic [ref=f52e362]:
+              - generic [ref=f52e363]: Pan-India GIS Engine
+              - generic [ref=f52e364]: Geological Survey of India (GSI) & OWM Live Telemetry
+            - heading "జాతీయ భూslide జిఐఎస్ ప్రమాద పటము" [level=1] [ref=f52e727]
+            - paragraph [ref=f52e366]: పశ్చిమ హిమాలయాలు, పశ్చిమ కనుమలు మరియు ఈశాన్య ప్రాంతాల గుండా పరస్పర చర్య కలిగిన బహుళ-ప్రమాదాల భౌగోళిక స్థాన ఆధారిత నిఘా.
+          - generic [ref=f52e367]:
+            - generic [ref=f52e369]:
+              - textbox "శోధన స్థానం (ఉదా. ఊటీ, మున్నార్, సిమ్లా)..." [ref=f52e728]
+              - button "దొరికిన" [ref=f52e729] [cursor=pointer]
+            - generic [ref=f52e373]:
+              - button "All" [ref=f52e374]
+              - button "Critical" [ref=f52e375]
+              - button "High" [ref=f52e376]
+              - button "Moderate" [ref=f52e377]
+        - generic [ref=f52e380]:
+          - generic:
+            - generic [ref=f52e383]:
+              - button "🇮🇳 All India" [ref=f52e384] [cursor=pointer]
+              - button "🏔️ Himalayas" [ref=f52e386] [cursor=pointer]
+              - button "🌲 North-East" [ref=f52e388] [cursor=pointer]
+              - button "🌊 W-Ghats" [ref=f52e390] [cursor=pointer]
+              - button "⛰️ E-Ghats" [ref=f52e392] [cursor=pointer]
+            - generic [ref=f52e394]:
+              - generic [ref=f52e395]:
+                - button "Google" [ref=f52e396] [cursor=pointer]
+                - button "Satellite" [ref=f52e400] [cursor=pointer]
+              - button "Refresh Real-time OpenWeatherMap Telemetry" [ref=f52e406] [cursor=pointer]
+          - generic [ref=f52e414]:
+            - generic:
+              - button "Keyboard shortcuts"
+            - region "Map" [ref=f52e415]
+            - generic [ref=f52e416]:
+              - generic [ref=f52e418]:
+                - generic:
+                  - generic:
+                    - button [ref=f52e596] [cursor=pointer]
+                    - button [ref=f52e597] [cursor=pointer]
+                    - button [ref=f52e598] [cursor=pointer]
+                    - button [ref=f52e599] [cursor=pointer]
+                    - button [ref=f52e600] [cursor=pointer]
+                    - button [ref=f52e601] [cursor=pointer]
+                    - button [ref=f52e602] [cursor=pointer]
+                    - button [ref=f52e603] [cursor=pointer]
+                    - button [ref=f52e604] [cursor=pointer]
+                    - button [ref=f52e605] [cursor=pointer]
+                    - button [ref=f52e606] [cursor=pointer]
+                    - button [ref=f52e607] [cursor=pointer]
+                    - button [ref=f52e608] [cursor=pointer]
+                    - button [ref=f52e609] [cursor=pointer]
+                    - button [ref=f52e610] [cursor=pointer]
+                    - button [ref=f52e611] [cursor=pointer]
+                    - button [ref=f52e612] [cursor=pointer]
+                    - button [ref=f52e613] [cursor=pointer]
+                    - button [ref=f52e614] [cursor=pointer]
+                    - button [ref=f52e615] [cursor=pointer]
+                    - button [ref=f52e616] [cursor=pointer]
+                    - button [ref=f52e617] [cursor=pointer]
+                    - button [ref=f52e618] [cursor=pointer]
+                    - button [ref=f52e619] [cursor=pointer]
+                    - button [ref=f52e620] [cursor=pointer]
+                    - button [ref=f52e621] [cursor=pointer]
+                    - button [ref=f52e622] [cursor=pointer]
+                    - button [ref=f52e623] [cursor=pointer]
+                    - button [ref=f52e624] [cursor=pointer]
+                    - button [ref=f52e625] [cursor=pointer]
+              - iframe [aria-hidden] [ref=f52e420]
+              - link "Open this area in Google Maps (opens a new window)" [ref=f52e627] [cursor=pointer]:
+                - /url: https://maps.google.com/maps?ll=22.5937,78.9629&z=5&t=h&hl=en&gl=US&mapclient=apiv3
+                - img "Google" [ref=f52e629]
+              - generic [ref=f52e630]:
+                - button "Keyboard shortcuts" [ref=f52e636] [cursor=pointer]
+                - generic [ref=f52e637]: Map data ©2026 Google Imagery ©2026 NASA
+                - link "Terms (opens in new tab)" [ref=f52e646] [cursor=pointer]:
+                  - /url: https://www.google.com/intl/en_US/help/terms_maps.html
+                  - text: Terms
+          - generic:
+            - generic [ref=f52e421]:
+              - generic "Critical Risk (>75%)" [ref=f52e422]: Critical
+              - generic "High Risk (50-75%)" [ref=f52e425]: High
+              - generic "Moderate Risk (25-50%)" [ref=f52e428]: Moderate
+              - generic "Low Risk (<25%)" [ref=f52e431]: Low
+            - generic [ref=f52e434]:
+              - generic [ref=f52e435]: "రాడార్:"
+              - button "వర్షం" [ref=f52e730] [cursor=pointer]
+              - button "మేఘాలు" [ref=f52e731] [cursor=pointer]
+              - button "గాలి" [ref=f52e732] [cursor=pointer]
+              - button "భువన్ WMS" [ref=f52e733] [cursor=pointer]
+              - button "డోప్లర్" [ref=f52e734] [cursor=pointer]
+              - 'button "Weather Particle Animation: On" [ref=f52e460] [cursor=pointer]'

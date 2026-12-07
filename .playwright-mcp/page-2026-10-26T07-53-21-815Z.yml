@@ -1,0 +1,304 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - complementary [ref=e6]:
+      - generic [ref=e13] [cursor=pointer]:
+        - generic [ref=e14]:
+          - generic [ref=e15]: MediVault
+          - generic [ref=e16]: AI
+        - paragraph [ref=e17]: HL7 FHIR R4 • DPDP 2023
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - paragraph [ref=e20]: Menu Navigation
+          - navigation [ref=e21]:
+            - button "Home" [ref=e23] [cursor=pointer]
+            - generic [ref=e29]:
+              - button "Dashboard PATIENT" [ref=e30] [cursor=pointer]:
+                - generic [ref=e31]: Dashboard
+                - generic [ref=e38]: PATIENT
+              - generic [ref=e39]:
+                - generic [ref=e40]:
+                  - generic [ref=e41]: Workstation Pages
+                  - generic [ref=e43]: 8 Pages
+                - button "Unified Timeline Timeline" [ref=e44] [cursor=pointer]:
+                  - generic [ref=e45]: Unified Timeline
+                  - generic [ref=e50]: Timeline
+                - button "Upload & OCR Tag OCR" [ref=e51] [cursor=pointer]:
+                  - generic [ref=e52]: Upload & OCR Tag
+                  - generic [ref=e57]: OCR
+                - button "Consent Manager DPDP" [ref=e58] [cursor=pointer]:
+                  - generic [ref=e59]: Consent Manager
+                  - generic [ref=e64]: DPDP
+                - button "Audit Log (DPDP 2023) Chain" [ref=e65] [cursor=pointer]:
+                  - generic [ref=e66]: Audit Log (DPDP 2023)
+                  - generic [ref=e71]: Chain
+                - button "Medications & Refills Rx" [ref=e72] [cursor=pointer]:
+                  - generic [ref=e73]: Medications & Refills
+                  - generic [ref=e78]: Rx
+                - button "Vitals & Lab Trends FHIR" [ref=e79] [cursor=pointer]:
+                  - generic [ref=e80]: Vitals & Lab Trends
+                  - generic [ref=e84]: FHIR
+                - button "Insurance Claims TPA" [ref=e85] [cursor=pointer]:
+                  - generic [ref=e86]: Insurance Claims
+                  - generic [ref=e91]: TPA
+                - button "AI Clinical Intelligence Co-Pilot" [ref=e92] [cursor=pointer]:
+                  - generic [ref=e93]: AI Clinical Intelligence
+                  - generic [ref=e98]: Co-Pilot
+        - generic [ref=e99]:
+          - paragraph [ref=e100]: Authentication
+          - generic [ref=e101]:
+            - button "Sign In" [ref=e102] [cursor=pointer]
+            - button "Sign Up" [ref=e103] [cursor=pointer]
+        - generic [ref=e104]:
+          - paragraph [ref=e105]: Interactive Tools
+          - generic [ref=e106]:
+            - button "Emergency QR Card Offline" [ref=e107] [cursor=pointer]:
+              - generic [ref=e108]: Emergency QR Card
+              - generic [ref=e112]: Offline
+            - button "Email Alerts Center 2" [ref=e113] [cursor=pointer]:
+              - generic [ref=e114]: Email Alerts Center
+              - generic [ref=e119]: "2"
+            - button "Notifications (SMS/Push) 2" [ref=e120] [cursor=pointer]:
+              - generic [ref=e121]: Notifications (SMS/Push)
+              - generic [ref=e126]: "2"
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - paragraph [ref=e129]: Demo Role Switcher (8 Roles)
+            - button "View All" [ref=e130] [cursor=pointer]
+          - generic [ref=e131]:
+            - button "Patient (Aarav) ABHA Vault" [ref=e132] [cursor=pointer]:
+              - generic [ref=e133]: Patient (Aarav)
+              - generic [ref=e138]: ABHA Vault
+            - button "Doctor (Dr. Priya) Verified MD" [ref=e139] [cursor=pointer]:
+              - generic [ref=e140]: Doctor (Dr. Priya)
+              - generic [ref=e146]: Verified MD
+            - button "Hospital Admin Apollo Hub" [ref=e147] [cursor=pointer]:
+              - generic [ref=e148]: Hospital Admin
+              - generic [ref=e154]: Apollo Hub
+            - button "Diagnostic Lab Suburban NABL" [ref=e155] [cursor=pointer]:
+              - generic [ref=e156]: Diagnostic Lab
+              - generic [ref=e160]: Suburban NABL
+        - generic [ref=e161]:
+          - paragraph [ref=e162]: Accessibility & Language
+          - button "English" [ref=e164] [cursor=pointer]
+          - generic [ref=e172]:
+            - button "Light" [ref=e173] [cursor=pointer]
+            - button "Voice" [ref=e177] [cursor=pointer]
+            - button "A" [ref=e183] [cursor=pointer]
+        - generic [ref=e187]:
+          - paragraph [ref=e188]: Platform & Legal
+          - generic [ref=e189]:
+            - button "About MediVault AI Footer Section ↓" [ref=e190] [cursor=pointer]:
+              - generic [ref=e191]: About MediVault AI
+              - generic [ref=e195]: Footer Section ↓
+            - button "Privacy Policy (DPDP)" [ref=e196] [cursor=pointer]
+            - button "Consent Policy" [ref=e202] [cursor=pointer]
+            - button "24x7 Emergency Contact" [ref=e208] [cursor=pointer]
+      - generic [ref=e214]:
+        - generic [ref=e215]:
+          - generic [ref=e216]: A
+          - generic [ref=e217]:
+            - paragraph [ref=e218]: Aarav Patel
+            - paragraph [ref=e219]: patient • Active
+        - button "Sign Out" [ref=e220] [cursor=pointer]
+    - generic [ref=e224]:
+      - banner [ref=e225]:
+        - generic [ref=e226]:
+          - generic [ref=e228]:
+            - generic [ref=e229]:
+              - heading "Patient Workspace Overview" [level=1] [ref=e230]
+              - generic [ref=e231]: FHIR R4 Connected
+            - paragraph [ref=e233]: Ayushman Bharat ABDM • Zero-Knowledge Encryption • DPDP Act 2023
+          - generic [ref=e234]:
+            - button "Emergency QR" [ref=e235] [cursor=pointer]
+            - button "Email Alerts 2" [ref=e239] [cursor=pointer]:
+              - generic [ref=e243]: Email Alerts
+              - generic [ref=e244]: "2"
+            - button "2" [ref=e245] [cursor=pointer]
+            - button "Toggle Light / Dark mode" [ref=e250] [cursor=pointer]
+            - generic [ref=e253]:
+              - generic [ref=e254]: A
+              - generic [ref=e255]:
+                - paragraph [ref=e256]: Aarav Patel
+                - paragraph [ref=e257]: patient
+      - main [ref=e258]:
+        - generic [ref=e260]:
+          - generic [ref=e261]:
+            - generic [ref=e262]:
+              - generic [ref=e263]:
+                - generic [ref=e264]: A
+                - generic [ref=e265]:
+                  - generic [ref=e266]:
+                    - heading "Aarav Patel" [level=1] [ref=e267]
+                    - generic [ref=e268]: "ABHA: 91-4452-9810-3321"
+                    - generic [ref=e272]: "Aadhaar: XXXX-XXXX-4982"
+                  - generic [ref=e273]:
+                    - generic [ref=e274]:
+                      - text: "Blood:"
+                      - strong [ref=e275]: O+
+                    - generic [ref=e276]: •
+                    - generic [ref=e277]:
+                      - text: "Age/Profile:"
+                      - strong [ref=e278]: 48 yrs / Male
+                    - generic [ref=e279]: •
+                    - generic [ref=e280]: "Allergies: Penicillin, Sulfa drugs"
+                    - generic [ref=e281]: •
+                    - generic [ref=e282]:
+                      - text: "Conditions:"
+                      - strong [ref=e283]: Type 2 Diabetes Mellitus, Essential Hypertension
+              - generic [ref=e284]:
+                - generic [ref=e285]:
+                  - generic [ref=e286]: Health Score
+                  - generic [ref=e287]: 88/100
+                - button "Offline QR Card" [ref=e288] [cursor=pointer]
+                - button "Teleconsult Video" [ref=e296] [cursor=pointer]
+            - generic [ref=e301]:
+              - generic [ref=e302]: "Switch Family Profile:"
+              - button "Aarav Patel (Primary)" [ref=e303] [cursor=pointer]
+              - button "Sunita Patel (Wife)" [ref=e304] [cursor=pointer]:
+                - generic [ref=e305]: Sunita Patel
+                - generic [ref=e306]: (Wife)
+              - button "Rohan Patel (Son)" [ref=e307] [cursor=pointer]:
+                - generic [ref=e308]: Rohan Patel
+                - generic [ref=e309]: (Son)
+              - button "Ramesh Patel (Father)" [ref=e310] [cursor=pointer]:
+                - generic [ref=e311]: Ramesh Patel
+                - generic [ref=e312]: (Father)
+          - generic [ref=e313]:
+            - generic [ref=e314]:
+              - generic [ref=e315]:
+                - heading "Clinical Workstation Pages" [level=3] [ref=e316]
+                - paragraph [ref=e317]: Select any dedicated page below or navigate directly via the left menu bar.
+              - generic [ref=e318]: 8 Dedicated Pages
+            - generic [ref=e319]:
+              - generic [ref=e320] [cursor=pointer]:
+                - generic [ref=e321]:
+                  - generic [ref=e322]: 5 Records
+                  - generic [ref=e328]:
+                    - heading "Unified Health Timeline" [level=4] [ref=e329]
+                    - paragraph [ref=e330]: Complete history with SHA-256 blockchain proof
+                - generic [ref=e331]: Open Page
+              - generic [ref=e336] [cursor=pointer]:
+                - generic [ref=e337]:
+                  - generic [ref=e338]: Instant OCR
+                  - generic [ref=e344]:
+                    - heading "Upload & OCR Tag" [level=4] [ref=e345]
+                    - paragraph [ref=e346]: Auto-extract LOINC codes & encrypt with AES-256
+                - generic [ref=e347]: Open Page
+              - generic [ref=e352] [cursor=pointer]:
+                - generic [ref=e353]:
+                  - generic [ref=e354]: 2 Active Grants
+                  - generic [ref=e360]:
+                    - heading "Consent Manager" [level=4] [ref=e361]
+                    - paragraph [ref=e362]: Granular DPDP Act 2023 access permissions
+                - generic [ref=e363]: Open Page
+              - generic [ref=e368] [cursor=pointer]:
+                - generic [ref=e369]:
+                  - generic [ref=e370]: Blockchain Trace
+                  - generic [ref=e376]:
+                    - heading "Audit Log (DPDP 2023)" [level=4] [ref=e377]
+                    - paragraph [ref=e378]: Immutable ledger tracking all provider queries
+                - generic [ref=e379]: Open Page
+              - generic [ref=e384] [cursor=pointer]:
+                - generic [ref=e385]:
+                  - generic [ref=e386]: 3 Prescriptions
+                  - generic [ref=e392]:
+                    - heading "Medications & Refills" [level=4] [ref=e393]
+                    - paragraph [ref=e394]: Track prescriptions & 1-click MedPlus refills
+                - generic [ref=e395]: Open Page
+              - generic [ref=e400] [cursor=pointer]:
+                - generic [ref=e401]:
+                  - generic [ref=e402]: FHIR Observations
+                  - generic [ref=e407]:
+                    - heading "Vitals & Lab Trends" [level=4] [ref=e408]
+                    - paragraph [ref=e409]: Longitudinal telemetry & standard reference ranges
+                - generic [ref=e410]: Open Page
+              - generic [ref=e415] [cursor=pointer]:
+                - generic [ref=e416]:
+                  - generic [ref=e417]: ₹45,000 Approved
+                  - generic [ref=e423]:
+                    - heading "Insurance Claims" [level=4] [ref=e424]
+                    - paragraph [ref=e425]: Cashless pre-auth and claim reimbursement status
+                - generic [ref=e426]: Open Page
+              - generic [ref=e431] [cursor=pointer]:
+                - generic [ref=e432]:
+                  - generic [ref=e433]: AI Co-Pilot
+                  - generic [ref=e439]:
+                    - heading "AI Clinical Intelligence" [level=4] [ref=e440]
+                    - paragraph [ref=e441]: Drug contraindication checks & symptom triage
+                - generic [ref=e442]: Open Page
+          - generic [ref=e447]:
+            - generic [ref=e448]:
+              - generic [ref=e449]:
+                - heading "Recent Medical Records Summary" [level=3] [ref=e450]
+                - paragraph [ref=e451]: Latest verified reports in your sovereign health vault.
+              - button "View Full Timeline Page" [ref=e452] [cursor=pointer]
+            - generic [ref=e456]:
+              - generic [ref=e457]:
+                - generic [ref=e458]: Lab Report
+                - heading "Comprehensive Metabolic & Lipid Panel" [level=4] [ref=e460]
+                - paragraph
+              - generic [ref=e461]:
+                - generic [ref=e462]: Prescription
+                - heading "Cardiology & Metabolic Follow-up Rx" [level=4] [ref=e464]
+                - paragraph
+              - generic [ref=e465]:
+                - generic [ref=e466]: Imaging/DICOM
+                - heading "2D Echocardiogram & Color Doppler" [level=4] [ref=e468]
+                - paragraph
+  - contentinfo [ref=e469]:
+    - generic [ref=e470]:
+      - generic [ref=e472]:
+        - generic [ref=e473]:
+          - generic [ref=e474]:
+            - generic [ref=e476]: About MediVault AI
+            - generic [ref=e479]: • Sovereign Health Data Architecture
+          - paragraph [ref=e480]: India's sovereign health record vault empowering citizens with patient-mediated consent, zero-knowledge AES-256 encryption, and seamless HL7 FHIR R4 interoperability aligned with NHA ABDM and DPDP Act 2023.
+        - generic [ref=e481]:
+          - generic [ref=e482]: ABDM / ABHA Aligned
+          - generic [ref=e486]: HL7 FHIR R4
+          - generic [ref=e490]: DPDP 2023
+      - generic [ref=e494]:
+        - generic [ref=e495]:
+          - generic [ref=e496]: MediVault AI
+          - paragraph [ref=e502]: India's first sovereign, FHIR-based patient health record assistant. Consolidating hospitals, diagnostics, and pharmacies under patient-directed cryptographic consent.
+          - generic [ref=e503]: DPDP Act 2023 & ABDM / ABHA Aligned
+        - generic [ref=e508]:
+          - heading "Platform" [level=4] [ref=e509]
+          - list [ref=e510]:
+            - listitem [ref=e511]:
+              - button "Home" [ref=e512] [cursor=pointer]
+            - listitem [ref=e513]:
+              - button "About MediVault AI" [ref=e514] [cursor=pointer]
+            - listitem [ref=e515]:
+              - button "Patient Health Vault" [ref=e516] [cursor=pointer]
+            - listitem [ref=e517]:
+              - button "Role-Based Portal Access" [ref=e518] [cursor=pointer]
+        - generic [ref=e519]:
+          - heading "Legal & Compliance" [level=4] [ref=e520]
+          - list [ref=e521]:
+            - listitem [ref=e522]:
+              - button "Privacy Policy (DPDP 2023)" [ref=e523] [cursor=pointer]
+            - listitem [ref=e524]:
+              - button "FHIR Consent Framework" [ref=e525] [cursor=pointer]
+            - listitem [ref=e526]:
+              - link "Zero-Knowledge Encryption Standard" [ref=e527] [cursor=pointer]:
+                - /url: "#security"
+            - listitem [ref=e528]:
+              - link "Immutable Audit Ledger Policy" [ref=e529] [cursor=pointer]:
+                - /url: "#audit"
+        - generic [ref=e530]:
+          - heading "Emergency & Grievance" [level=4] [ref=e531]
+          - generic [ref=e534]:
+            - paragraph [ref=e535]: "24x7 National Ambulance:"
+            - paragraph [ref=e536]: Dial 108 / 112
+            - generic [ref=e537]:
+              - paragraph [ref=e538]: "Data Grievance Officer:"
+              - paragraph [ref=e539]: Vikram Roy, CISO
+              - paragraph [ref=e540]: grievance@medivault.health
+      - generic [ref=e541]:
+        - paragraph [ref=e542]: © 2026 MediVault AI Technologies. All rights reserved.
+        - generic [ref=e543]:
+          - generic [ref=e544]: AES-256 E2EE Enabled
+          - generic [ref=e548]: •
+          - generic [ref=e549]: HL7 FHIR Release 4.0.1
+  - button "MediVault AI Clinical Assistant" [ref=e551] [cursor=pointer]

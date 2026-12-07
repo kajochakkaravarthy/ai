@@ -1,0 +1,282 @@
+- generic [ref=f9e3]:
+  - complementary [ref=f9e4]:
+    - generic [ref=f9e5]:
+      - generic [ref=f9e6]:
+        - generic [ref=f9e7]: 🇮🇳
+        - generic [ref=f9e8]:
+          - heading "भारत लेंस" [level=1] [ref=f9e9]
+          - generic [ref=f9e10]: राष्ट्रीय आपदा प्रणाली
+      - paragraph [ref=f9e11]: स्मार्ट इंडिया हैकाथॉन 2026 प्रोटोटाइप • जी.एस.आई. और एन.डी.एम.ए. संरेखण
+    - navigation [ref=f9e12]:
+      - link "डैशबोर्ड" [ref=f9e13] [cursor=pointer]:
+        - /url: /
+      - link "अखिल भारतीय जी.आई.एस. मानचित्र" [ref=f9e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "कृत्रिम बुद्धिमत्ता जोखिम पूर्वानुमान" [ref=f9e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "प्रारंभिक चेतावनियाँ और अलर्ट" [ref=f9e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "क्षेत्रीय घटना रिपोर्ट" [ref=f9e43] [cursor=pointer]:
+        - /url: /reports
+      - link "भू-आकृतिकी विश्लेषण" [ref=f9e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "प्रणाली संरचना" [ref=f9e52] [cursor=pointer]:
+        - /url: /about
+      - link "अधिकारी प्रोफ़ाइल" [ref=f9e56] [cursor=pointer]:
+        - /url: /login
+    - generic [ref=f9e62]:
+      - generic [ref=f9e63]: RS
+      - generic [ref=f9e64]:
+        - paragraph [ref=f9e65]: Dr. Rajeshwar Sharma
+        - paragraph [ref=f9e66]: GSI Geoscientist
+      - button "लॉग आउट करें" [ref=f9e68] [cursor=pointer]
+    - generic [ref=f9e73]:
+      - generic [ref=f9e74]:
+        - generic [ref=f9e75]: "Google Maps API:"
+        - generic [ref=f9e76]: एकीकृत
+      - generic [ref=f9e78]:
+        - generic [ref=f9e79]: "OpenWeatherMap:"
+        - generic [ref=f9e80]: प्रत्यक्ष टेलीमीटर
+      - generic [ref=f9e82]:
+        - generic [ref=f9e83]: सर्व-भारत स्थित स्टेशनः
+        - generic [ref=f9e84]: 30 से अधिक निगरानी
+  - generic [ref=f9e85]:
+    - generic [ref=f9e86]:
+      - generic [ref=f9e87]:
+        - generic [ref=f9e88]:
+          - generic [ref=f9e89]: गंभीर एन.डी.एम.ए. चेतावनी
+          - generic [ref=f9e92]: वायनाड, जोशीमठ और रामबन एन.एच.-44 गलियारों में ढलान विफलता का उच्च जोखिम बताया गया है। भारी वर्षा सक्रिय है।
+        - generic [ref=f9e93]:
+          - 'button "ध्वनि चेतावनी: OFF" [ref=f9e94] [cursor=pointer]'
+          - button "×" [ref=f9e100]
+      - banner [ref=f9e101]:
+        - generic [ref=f9e103]:
+          - generic [ref=f9e104]: 🇮🇳
+          - generic [ref=f9e105]:
+            - generic [ref=f9e106]:
+              - heading "भारत लेंस" [level=2] [ref=f9e107]
+              - generic [ref=f9e108]: राष्ट्रीय आपदा प्रणाली
+            - paragraph [ref=f9e109]: राष्ट्रीय भूस्खलन प्रारंभिक चेतावनी और भू-स्थानिक निगरानी प्रणाली • संपूर्ण भारत में कवरेज
+        - generic [ref=f9e110]:
+          - button "उपग्रह" [ref=f9e111] [cursor=pointer]
+          - button "हिन्दी" [ref=f9e118] [cursor=pointer]
+          - link "4 सक्रिय सूचना" [ref=f9e123] [cursor=pointer]:
+            - /url: /alerts
+          - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f9e129] [cursor=pointer]:
+            - generic [ref=f9e130]: RS
+            - generic [ref=f9e131]:
+              - generic [ref=f9e132]: Dr. Rajeshwar Sharma
+              - generic [ref=f9e133]: GSI Geoscientist
+    - main [ref=f9e136]:
+      - generic [ref=f9e138]:
+        - generic [ref=f9e139]:
+          - generic [ref=f9e140]:
+            - generic [ref=f9e141]:
+              - generic [ref=f9e142]: राष्ट्रीय भूस्खलन पूर्व चेतावनी
+              - generic [ref=f9e143]: भारतीय भूवैज्ञानिक सर्वेक्षण और एन.डी.एम.ए. एकीकृत कमान
+            - heading "सर्व-भारतीय आपदा जोखिम निगरानी डैशबोर्ड" [level=1] [ref=f9e144]
+            - paragraph [ref=f9e145]: उच्च-जोखिम वाले पहाड़ी गलियारों में लाइव मल्टी-सेंसर भू-तकनीकी और ओपनवेदरमैप उपग्रह निगरानी।
+          - button "घटना-वर्णन" [active] [ref=f9e147] [cursor=pointer]
+        - generic [ref=f9e150]:
+          - button "🇮🇳 अखिल भारतीय" [ref=f9e151] [cursor=pointer]
+          - button "🏔️ पश्चिमी हिमालय" [ref=f9e152] [cursor=pointer]
+          - button "🌊 पश्चिमी घाट" [ref=f9e153] [cursor=pointer]
+          - button "🌲 उत्तर-पूर्व" [ref=f9e154] [cursor=pointer]
+          - button "⛰️ पूर्वी घाट" [ref=f9e155] [cursor=pointer]
+        - generic [ref=f9e156]:
+          - generic [ref=f9e157]:
+            - heading "गंभीर और उच्च जोखिम" [level=3] [ref=f9e159]
+            - generic [ref=f9e163]: "25"
+            - paragraph [ref=f9e164]: 9 संकटग्रस्त क्षेत्र
+          - generic [ref=f9e165]:
+            - heading "सक्रिय चेतावनी" [level=3] [ref=f9e167]
+            - generic [ref=f9e173]: "4"
+            - paragraph [ref=f9e174]: वास्तविक समय सीमा का उल्लंघन
+          - generic [ref=f9e175]:
+            - heading "घटनाएँ" [level=3] [ref=f9e177]
+            - generic [ref=f9e184]: "6"
+            - paragraph [ref=f9e185]: नागरिक एवं क्षेत्र अधिकारी
+          - generic [ref=f9e186]:
+            - heading "अवरुद्ध गलियारे" [level=3] [ref=f9e188]
+            - generic [ref=f9e192]: "8"
+            - paragraph [ref=f9e193]: तत्काल मंजूरी आवश्यक है।
+          - generic [ref=f9e194]:
+            - heading "निगरानी केन्द्र" [level=3] [ref=f9e196]
+            - generic [ref=f9e200]: "30"
+            - paragraph [ref=f9e201]: टेलीमीट्री सेंसर सक्रिय
+        - generic [ref=f9e202]:
+          - generic [ref=f9e203]:
+            - generic [ref=f9e204]:
+              - generic [ref=f9e205]:
+                - heading "अखिल भारतीय भू-स्थानिक जोखिम निगरानी" [level=3] [ref=f9e206]
+                - generic [ref=f9e207]: All India
+              - link "पूर्ण स्क्रीन जी.आई.एस. →" [ref=f9e208] [cursor=pointer]:
+                - /url: /risk-map
+            - generic [ref=f9e210]:
+              - generic:
+                - button "🇮🇳 All India" [ref=f9e214] [cursor=pointer]
+                - generic [ref=f9e218]:
+                  - generic [ref=f9e219]:
+                    - button "Google" [ref=f9e220] [cursor=pointer]
+                    - button "Satellite" [ref=f9e224] [cursor=pointer]
+                  - button "Refresh Real-time OpenWeatherMap Telemetry" [ref=f9e230] [cursor=pointer]
+              - generic [ref=f9e437]:
+                - generic:
+                  - button "Keyboard shortcuts"
+                - region "Map" [ref=f9e438]
+                - generic [ref=f9e439]:
+                  - generic [ref=f9e549]:
+                    - generic:
+                      - generic:
+                        - button [ref=f9e551] [cursor=pointer]
+                        - button [ref=f9e552] [cursor=pointer]
+                        - button [ref=f9e553] [cursor=pointer]
+                        - button [ref=f9e554] [cursor=pointer]
+                        - button [ref=f9e555] [cursor=pointer]
+                        - button [ref=f9e556] [cursor=pointer]
+                        - button [ref=f9e557] [cursor=pointer]
+                        - button [ref=f9e558] [cursor=pointer]
+                        - button [ref=f9e559] [cursor=pointer]
+                        - button [ref=f9e560] [cursor=pointer]
+                        - button [ref=f9e561] [cursor=pointer]
+                        - button [ref=f9e562] [cursor=pointer]
+                        - button [ref=f9e563] [cursor=pointer]
+                        - button [ref=f9e564] [cursor=pointer]
+                        - button [ref=f9e565] [cursor=pointer]
+                        - button [ref=f9e566] [cursor=pointer]
+                        - button [ref=f9e567] [cursor=pointer]
+                        - button [ref=f9e568] [cursor=pointer]
+                        - button [ref=f9e569] [cursor=pointer]
+                        - button [ref=f9e570] [cursor=pointer]
+                        - button [ref=f9e571] [cursor=pointer]
+                        - button [ref=f9e572] [cursor=pointer]
+                        - button [ref=f9e573] [cursor=pointer]
+                        - button [ref=f9e574] [cursor=pointer]
+                        - button [ref=f9e575] [cursor=pointer]
+                        - button [ref=f9e576] [cursor=pointer]
+                        - button [ref=f9e577] [cursor=pointer]
+                        - button [ref=f9e578] [cursor=pointer]
+                        - button [ref=f9e579] [cursor=pointer]
+                        - button [ref=f9e580] [cursor=pointer]
+                  - iframe [aria-hidden] [ref=f9e581]
+                  - link "Open this area in Google Maps (opens a new window)" [ref=f9e583] [cursor=pointer]:
+                    - /url: https://maps.google.com/maps?ll=22.5937,78.9629&z=5&t=h&hl=en&gl=US&mapclient=apiv3
+                    - img "Google" [ref=f9e585]
+                  - generic [ref=f9e586]:
+                    - button "Keyboard shortcuts" [ref=f9e592] [cursor=pointer]
+                    - generic [ref=f9e593]: Map data ©2026 Google Imagery ©2026 NASA
+                    - link "Terms (opens in new tab)" [ref=f9e602] [cursor=pointer]:
+                      - /url: https://www.google.com/intl/en_US/help/terms_maps.html
+                      - text: Terms
+              - generic:
+                - generic [ref=f9e358]:
+                  - generic "Critical Risk (>75%)" [ref=f9e359]: महत्वपूर्ण
+                  - generic "High Risk (50-75%)" [ref=f9e362]: ऊंचा
+                  - generic "Moderate Risk (25-50%)" [ref=f9e365]: मध्यम
+                  - generic "Low Risk (<25%)" [ref=f9e368]: नीचा
+                - generic [ref=f9e371]:
+                  - button "वर्षा" [ref=f9e372] [cursor=pointer]
+                  - button "Toggle Cloud Satellite Layer" [ref=f9e376] [cursor=pointer]
+                  - button "Toggle Wind Vector Layer" [ref=f9e379] [cursor=pointer]
+                  - button "Toggle ISRO Bhuvan / Topographic Base Map" [ref=f9e384] [cursor=pointer]
+                  - button "Toggle IMD High-Resolution Doppler Radar Reflectivity" [ref=f9e387] [cursor=pointer]
+                  - 'button "Weather Particle Animation: On" [ref=f9e392] [cursor=pointer]'
+          - generic [ref=f9e396]:
+            - generic [ref=f9e397]:
+              - generic [ref=f9e399]:
+                - heading "मौसम की लाइव फ़ीड (OpenWeatherMap)" [level=3] [ref=f9e400]
+                - text: प्रत्यक्ष उपग्रह संवेदक फ़ीड
+              - generic [ref=f9e409]:
+                - button "Wayanad" [ref=f9e410] [cursor=pointer]
+                - button "Joshimath" [ref=f9e411] [cursor=pointer]
+                - button "Shimla" [ref=f9e412] [cursor=pointer]
+                - button "Gangtok" [ref=f9e413] [cursor=pointer]
+                - button "Ramban" [ref=f9e414] [cursor=pointer]
+              - generic [ref=f9e415]:
+                - generic [ref=f9e603]:
+                  - generic [ref=f9e604]:
+                    - generic [ref=f9e605]: Kalpatta, IN
+                    - generic [ref=f9e606]: 30.5°C
+                    - text: overcast clouds
+                  - generic [ref=f9e607]:
+                    - generic [ref=f9e608]: वर्षा टेलीमेट्री
+                    - text: बूंदाबांदी
+                - generic [ref=f9e609]:
+                  - generic [ref=f9e610]:
+                    - generic [ref=f9e611]: आर्द्रता
+                    - generic [ref=f9e615]: 44%
+                  - generic [ref=f9e616]:
+                    - generic [ref=f9e617]: हवा
+                    - generic [ref=f9e622]: 0.26 m/s
+            - generic [ref=f9e416]:
+              - generic [ref=f9e417]:
+                - heading "चेतावनी" [level=3] [ref=f9e418]
+                - link "सभी देखें (6)" [ref=f9e419] [cursor=pointer]:
+                  - /url: /alerts
+              - generic [ref=f9e420]:
+                - generic [ref=f9e421]:
+                  - generic [ref=f9e422]:
+                    - generic [ref=f9e423]: Western Ghats • Critical
+                    - generic [ref=f9e424]: 4 minutes ago
+                  - paragraph [ref=f9e425]: Precipitation threshold >200mm breached + severe saturated regolith slope failure warning.
+                - generic [ref=f9e426]:
+                  - generic [ref=f9e427]:
+                    - generic [ref=f9e428]: Western Himalayas • Critical
+                    - generic [ref=f9e429]: 12 minutes ago
+                  - paragraph [ref=f9e430]: Active ground subsidence combined with continuous monsoon downpour accelerating fissures.
+                - generic [ref=f9e431]:
+                  - generic [ref=f9e432]:
+                    - generic [ref=f9e433]: Western Himalayas • Critical
+                    - generic [ref=f9e434]: 20 minutes ago
+                  - paragraph [ref=f9e435]: Shooting stones and massive mud debris avalanche blocking NH-44 at Panthyal.
+  - generic [ref=f9e624]:
+    - generic [ref=f9e625]:
+      - generic [ref=f9e626]:
+        - text: Submit geotagged observation to National Disaster Database
+        - heading "File New Incident Report" [level=2] [ref=f9e627]
+      - button [ref=f9e628]
+    - generic [ref=f9e633]:
+      - generic [ref=f9e634]:
+        - generic [ref=f9e635]:
+          - generic [ref=f9e636]: Hazard Type
+          - combobox [ref=f9e637]:
+            - option "Landslide" [selected]
+            - option "Road Blockage"
+            - option "Slope Crack"
+            - option "Rockfall"
+            - option "Slope Movement"
+            - option "Flood"
+            - option "Other"
+        - generic [ref=f9e638]:
+          - generic [ref=f9e639]: Severity Level
+          - combobox [ref=f9e640]:
+            - option "Critical (Immediate Danger)"
+            - option "High (Road Blocked)" [selected]
+            - option "Medium (Active Movement)"
+            - option "Low (Fissure / Crack)"
+      - generic [ref=f9e641]:
+        - generic [ref=f9e642]:
+          - generic [ref=f9e643]: Geographic Region
+          - combobox [ref=f9e644]:
+            - option "Western Himalayas" [selected]
+            - option "Western Ghats"
+            - option "North-Eastern Region"
+            - option "Eastern Ghats"
+        - generic [ref=f9e645]:
+          - generic [ref=f9e646]: State
+          - textbox "e.g. Uttarakhand, Kerala, Himachal" [ref=f9e647]: Uttarakhand
+      - generic [ref=f9e648]:
+        - generic [ref=f9e649]: Location / Sector Name
+        - textbox "e.g. Meppadi-Chooralmala Ghat or NH-44 Panthyal" [ref=f9e654]
+      - generic [ref=f9e655]:
+        - generic [ref=f9e656]:
+          - generic [ref=f9e657]: GPS Coordinates (Lat, Lng)
+          - button "Detect My GPS" [ref=f9e658]
+        - textbox "e.g. 11.5543, 76.1340" [ref=f9e662]
+      - generic [ref=f9e663]:
+        - generic [ref=f9e664]: Incident Description & Field Notes
+        - textbox "Observed debris volume, road cracks, stranded vehicles..." [ref=f9e665]
+      - generic [ref=f9e666]:
+        - generic [ref=f9e667]: Geotagged Photo Verification
+        - generic [ref=f9e668] [cursor=pointer]: Attach slope photo (EXIF GPS auto-extracted)
+      - button "Submit Field Report" [disabled] [ref=f9e674] [cursor=pointer]

@@ -1,0 +1,164 @@
+- generic [ref=f15e3]:
+  - complementary [ref=f15e4]:
+    - generic [ref=f15e5]:
+      - generic [ref=f15e6]:
+        - generic [ref=f15e7]: 🇮🇳
+        - generic [ref=f15e8]:
+          - heading "BHARAT-LENS" [level=1] [ref=f15e9]
+          - generic [ref=f15e10]: Pan-India Disaster Platform
+      - paragraph [ref=f15e11]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+    - navigation [ref=f15e12]:
+      - link "Dashboard" [ref=f15e13] [cursor=pointer]:
+        - /url: /
+      - link "Pan-India GIS Map" [ref=f15e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Risk Prediction" [ref=f15e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Early Warnings & Alerts" [ref=f15e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Incident Reports" [ref=f15e43] [cursor=pointer]:
+        - /url: /reports
+      - link "Geomorphic Analytics" [ref=f15e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "System Architecture" [ref=f15e52] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f15e57]:
+      - generic [ref=f15e58]:
+        - generic [ref=f15e59]: "Google Maps API:"
+        - generic [ref=f15e60]: Integrated
+      - generic [ref=f15e62]:
+        - generic [ref=f15e63]: "OpenWeatherMap:"
+        - generic [ref=f15e64]: Live Telemetry
+      - generic [ref=f15e66]:
+        - generic [ref=f15e67]: "Pan-India Stations:"
+        - generic [ref=f15e68]: 30+ Monitored
+  - generic [ref=f15e69]:
+    - banner [ref=f15e70]:
+      - generic [ref=f15e72]:
+        - generic [ref=f15e73]: 🇮🇳
+        - generic [ref=f15e74]:
+          - generic [ref=f15e75]:
+            - heading "BHARAT-LENS" [level=2] [ref=f15e76]
+            - generic [ref=f15e77]: National Disaster System
+          - paragraph [ref=f15e78]: National Landslide Early Warning & Geospatial Surveillance System • All-India Coverage
+      - generic [ref=f15e79]:
+        - combobox [ref=f15e84] [cursor=pointer]:
+          - option "🇮🇳 Pan-India" [selected]
+          - option "🏔️ Western Himalayas"
+          - option "🌊 Western Ghats"
+          - option "🌲 North-East"
+          - option "⛰️ Eastern Ghats"
+        - button "Satellites Online" [ref=f15e85] [cursor=pointer]
+        - generic [ref=f15e91]:
+          - button "English" [active] [ref=f15e92] [cursor=pointer]
+          - generic [ref=f15e270]:
+            - generic [ref=f15e271]: Select Indian Language
+            - button "English" [ref=f15e272] [cursor=pointer]
+            - button "हिन्दी (Hindi)" [ref=f15e273] [cursor=pointer]
+            - button "മലയാളം (Malayalam)" [ref=f15e274] [cursor=pointer]
+            - button "मराठी (Marathi)" [ref=f15e275] [cursor=pointer]
+            - button "অসমীয়া (Assamese)" [ref=f15e276] [cursor=pointer]
+        - link "4 active alerts" [ref=f15e97] [cursor=pointer]:
+          - /url: /alerts
+    - main [ref=f15e102]:
+      - generic [ref=f15e104]:
+        - generic [ref=f15e105]:
+          - generic [ref=f15e106]:
+            - generic [ref=f15e107]: Crowdsourced & Tactical Verification
+            - heading "Pan-India Field Incident Reports" [level=1] [ref=f15e109]
+            - paragraph [ref=f15e113]: Geotagged slope movement, road cuts, and debris avalanches submitted by field officers & citizens.
+          - button "File New Field Report" [ref=f15e114] [cursor=pointer]
+        - generic [ref=f15e116]:
+          - generic [ref=f15e117]:
+            - generic [ref=f15e118]:
+              - button "All" [ref=f15e121] [cursor=pointer]
+              - button "Landslide" [ref=f15e122] [cursor=pointer]
+              - button "Road Blockage" [ref=f15e123] [cursor=pointer]
+              - button "Slope Crack" [ref=f15e124] [cursor=pointer]
+              - button "Rockfall" [ref=f15e125] [cursor=pointer]
+              - button "Flood" [ref=f15e126] [cursor=pointer]
+              - button "Critical" [ref=f15e127] [cursor=pointer]
+            - generic [ref=f15e128]:
+              - generic [ref=f15e129]: "Region:"
+              - combobox [ref=f15e130] [cursor=pointer]:
+                - option "🇮🇳 All India" [selected]
+                - option "🏔️ Western Himalayas"
+                - option "🌊 Western Ghats"
+                - option "🌲 North-East"
+          - table [ref=f15e132]:
+            - rowgroup [ref=f15e133]:
+              - row [ref=f15e134]:
+                - columnheader "Report ID" [ref=f15e135]
+                - columnheader "Location & Sector" [ref=f15e136]
+                - columnheader "Region & State" [ref=f15e137]
+                - columnheader "Hazard Type" [ref=f15e138]
+                - columnheader "Severity" [ref=f15e139]
+                - columnheader "Reporter" [ref=f15e140]
+                - columnheader "Time" [ref=f15e141]
+                - columnheader "NDRF Status" [ref=f15e142]
+            - rowgroup [ref=f15e143]:
+              - row [ref=f15e144]:
+                - cell "RPT-001" [ref=f15e145]
+                - 'cell "Wayanad, Meppadi-Chooralmala Bridge Point GPS: 11.5543, 76.1340" [ref=f15e146]':
+                  - generic [ref=f15e147]: Wayanad, Meppadi-Chooralmala Bridge Point
+                  - generic [ref=f15e148]: "GPS: 11.5543, 76.1340"
+                - cell "Western Ghats Kerala" [ref=f15e149]:
+                  - text: Western Ghats
+                  - generic [ref=f15e150]: Kerala
+                - cell "Landslide" [ref=f15e151]
+                - cell "Critical" [ref=f15e152]
+                - cell "Disaster Management Officer" [ref=f15e153]
+                - cell "11:15 AM" [ref=f15e154]
+                - cell "Verified" [ref=f15e155]
+              - row [ref=f15e158]:
+                - cell "RPT-002" [ref=f15e159]
+                - 'cell "Joshimath, Sunil Ward Crack Zone GPS: 30.5526, 79.5630" [ref=f15e160]':
+                  - generic [ref=f15e161]: Joshimath, Sunil Ward Crack Zone
+                  - generic [ref=f15e162]: "GPS: 30.5526, 79.5630"
+                - cell "Western Himalayas Uttarakhand" [ref=f15e163]:
+                  - text: Western Himalayas
+                  - generic [ref=f15e164]: Uttarakhand
+                - cell "Slope Crack" [ref=f15e165]
+                - cell "Critical" [ref=f15e166]
+                - cell "GSI Field Geologist" [ref=f15e167]
+                - cell "10:42 AM" [ref=f15e168]
+                - cell "Verified" [ref=f15e169]
+              - row [ref=f15e172]:
+                - cell "RPT-003" [ref=f15e173]
+                - 'cell "Ramban, NH-44 Panthyal Chute GPS: 33.2427, 75.1951" [ref=f15e174]':
+                  - generic [ref=f15e175]: Ramban, NH-44 Panthyal Chute
+                  - generic [ref=f15e176]: "GPS: 33.2427, 75.1951"
+                - cell "Western Himalayas Jammu & Kashmir" [ref=f15e177]:
+                  - text: Western Himalayas
+                  - generic [ref=f15e178]: Jammu & Kashmir
+                - cell "Rockfall" [ref=f15e179]
+                - cell "High" [ref=f15e180]
+                - cell "Traffic Police Inspector" [ref=f15e181]
+                - cell "09:30 AM" [ref=f15e182]
+                - cell "Verified" [ref=f15e183]
+              - row [ref=f15e186]:
+                - cell "RPT-004" [ref=f15e187]
+                - 'cell "Shillong, NH-06 Umiam Canyon GPS: 25.5788, 91.8933" [ref=f15e188]':
+                  - generic [ref=f15e189]: Shillong, NH-06 Umiam Canyon
+                  - generic [ref=f15e190]: "GPS: 25.5788, 91.8933"
+                - cell "North-East Meghalaya" [ref=f15e191]:
+                  - text: North-East
+                  - generic [ref=f15e192]: Meghalaya
+                - cell "Road Blockage" [ref=f15e193]
+                - cell "High" [ref=f15e194]
+                - cell "Public Works Department" [ref=f15e195]
+                - cell "08:50 AM" [ref=f15e196]
+                - cell "Verified" [ref=f15e197]
+              - row [ref=f15e200]:
+                - cell "RPT-005" [ref=f15e201]
+                - 'cell "Madikeri, Sampaje Ghat NH-275 GPS: 12.4244, 75.7382" [ref=f15e202]':
+                  - generic [ref=f15e203]: Madikeri, Sampaje Ghat NH-275
+                  - generic [ref=f15e204]: "GPS: 12.4244, 75.7382"
+                - cell "Western Ghats Karnataka" [ref=f15e205]:
+                  - text: Western Ghats
+                  - generic [ref=f15e206]: Karnataka
+                - cell "Slope Movement" [ref=f15e207]
+                - cell "Medium" [ref=f15e208]
+                - cell "Citizen Volunteer" [ref=f15e209]
+                - cell "07:20 AM" [ref=f15e210]
+                - cell "Pending" [ref=f15e211]

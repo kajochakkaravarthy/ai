@@ -1,0 +1,546 @@
+[     200ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=4af34b65:15804
+[     592ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ http://localhost:5173/@vite/client:356
+[  482363ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=4af34b65:15804
+[  483011ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ http://localhost:5173/@vite/client:356
+[ 1180745ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=4af34b65:15804
+[ 1181407ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ http://localhost:5173/@vite/client:356
+[ 1342794ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=4af34b65:15804
+[ 1345413ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ http://localhost:5173/@vite/client:356
+[ 1572867ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1081
+[ 1574315ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:15804
+[ 1575112ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ http://localhost:5173/@vite/client:356
+[ 2036965ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1081
+[ 2041535ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:15804
+[ 2042912ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ http://localhost:5173/@vite/client:356
+[ 2046083ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1081
+[ 2125205ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:15804
+[ 2126200ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/22/13.png?appid=e6090165b864748e28a4e7dfae26f0e8:0
+[ 2126201ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/22/14.png?appid=e6090165b864748e28a4e7dfae26f0e8:0
+[ 2126201ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/21/13.png?appid=e6090165b864748e28a4e7dfae26f0e8:0
+[ 2126201ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/23/13.png?appid=e6090165b864748e28a4e7dfae26f0e8:0
+[ 2126201ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/24/13.png?appid=e6090165b864748e28a4e7dfae26f0e8:0
+[ 2126201ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/23/14.png?appid=e6090165b864748e28a4e7dfae26f0e8:0
+[ 2126203ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/21/14.png?appid=e6090165b864748e28a4e7dfae26f0e8:0
+[ 2126203ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/24/14.png?appid=e6090165b864748e28a4e7dfae26f0e8:0
+[ 2126206ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=30.5526&lon=79.563&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126206ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126208ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=30.7346&lon=79.0669&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126208ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126209ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=31.1048&lon=77.1734&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126209ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126210ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=32.2432&lon=77.1892&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126210ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126211ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=33.2427&lon=75.1951&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126212ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126213ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=29.3919&lon=79.4542&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126213ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126215ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=31.5404&lon=78.2758&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126215ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126216ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=30.7268&lon=78.4354&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126217ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126218ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=11.5543&lon=76.134&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126218ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126219ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=10.0889&lon=77.0595&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126219ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126221ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=18.9167&lon=73.2333&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126221ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126222ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=19.16&lon=73.68&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126222ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126223ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=17.9237&lon=73.6586&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126223ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126224ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=12.4244&lon=75.7382&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126224ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126224ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=12.8953&lon=75.7877&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126224ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[ 2126226ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=11.5543&lon=76.134&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126226ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at loadWeather (http://localhost:5173/src/pages/Dashboard.tsx?t=1791874174420:58:24)
+    at http://localhost:5173/src/pages/Dashboard.tsx?t=1791874174420:68:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8300:313)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8372:14) @ http://localhost:5173/@vite/client:356
+[ 2126227ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=30.5526&lon=79.563&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126227ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126227ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=30.7346&lon=79.0669&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126228ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126228ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=31.1048&lon=77.1734&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126228ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126229ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=32.2432&lon=77.1892&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126229ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126229ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=33.2427&lon=75.1951&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126230ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126230ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=29.3919&lon=79.4542&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126230ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126232ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=31.5404&lon=78.2758&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126232ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126233ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=30.7268&lon=78.4354&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126233ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126234ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=11.5543&lon=76.134&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126234ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126235ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=10.0889&lon=77.0595&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126235ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126236ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=19.16&lon=73.68&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126236ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126237ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=18.9167&lon=73.2333&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126237ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126238ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=17.9237&lon=73.6586&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126238ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126239ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=12.4244&lon=75.7382&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126239ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126239ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=12.8953&lon=75.7877&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126240ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6) @ http://localhost:5173/@vite/client:356
+[ 2126240ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.openweathermap.org/data/2.5/weather?lat=11.5543&lon=76.134&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[ 2126240ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at loadWeather (http://localhost:5173/src/pages/Dashboard.tsx?t=1791874174420:58:24)
+    at http://localhost:5173/src/pages/Dashboard.tsx?t=1791874174420:68:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8401:6)
+    at recursivelyTraverseReconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8388:5)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8413:14) @ http://localhost:5173/@vite/client:356
+[ 2126462ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ http://localhost:5173/@vite/client:356
+[ 2126632ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true:0
+[ 2126907ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/23/14.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986457:0
+[ 2126907ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/22/14.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986457:0
+[ 2126931ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/22/13.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986457:0
+[ 2126931ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/23/13.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986457:0
+[ 2126931ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/24/13.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986457:0
+[ 2126931ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/24/14.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986457:0
+[ 2126932ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/21/14.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986457:0
+[ 2126932ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tile.openweathermap.org/map/precipitation_new/5/21/13.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986457:0
+[ 2127217ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo:0
+[ 2127569ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1081
+[13790678ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:15804
+[13791395ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://api.openweathermap.org/data/2.5/weather?lat=31.5404&lon=78.2758&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[13791395ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[13791399ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://api.openweathermap.org/data/2.5/weather?lat=30.7268&lon=78.4354&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[13791399ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[13791400ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://api.openweathermap.org/data/2.5/weather?lat=11.5543&lon=76.134&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[13791400ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[13791401ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://api.openweathermap.org/data/2.5/weather?lat=10.0889&lon=77.0595&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[13791401ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[13791406ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://api.openweathermap.org/data/2.5/weather?lat=18.9167&lon=73.2333&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[13791406ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[13791407ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://api.openweathermap.org/data/2.5/weather?lat=19.16&lon=73.68&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[13791407ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[13791407ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://api.openweathermap.org/data/2.5/weather?lat=17.9237&lon=73.6586&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[13791407ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[13791408ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://api.openweathermap.org/data/2.5/weather?lat=12.4244&lon=75.7382&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[13791408ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[13791408ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://api.openweathermap.org/data/2.5/weather?lat=12.8953&lon=75.7877&appid=e6090165b864748e28a4e7dfae26f0e8&units=metric:0
+[13791409ms] [ERROR] Error fetching weather by coords: TypeError: Failed to fetch
+    at fetchWeatherByCoords (http://localhost:5173/src/services/weatherService.ts:11:21)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:255:24
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:253:48
+    at http://localhost:5173/src/components/RiskMapComponent.tsx?t=1791874174420:270:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:14178:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:944:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6901:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:6936:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:8313:22) @ http://localhost:5173/@vite/client:356
+[13791938ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ http://localhost:5173/@vite/client:356
+[13796097ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe.woff2 @ http://localhost:5173/:0
+[13796106ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2 @ http://localhost:5173/:0
+[13810184ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1081
+[13854695ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:15804
+[13854887ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ http://localhost:5173/@vite/client:356
+[13855622ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://tile.openweathermap.org/map/precipitation_new/5/23/14.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986476:0
+[13855622ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://tile.openweathermap.org/map/precipitation_new/5/22/14.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986476:0
+[13855622ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://tile.openweathermap.org/map/precipitation_new/5/22/13.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986476:0
+[13855622ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://tile.openweathermap.org/map/precipitation_new/5/23/13.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986476:0
+[13855622ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://tile.openweathermap.org/map/precipitation_new/5/24/13.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986476:0
+[13855622ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://tile.openweathermap.org/map/precipitation_new/5/24/14.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986476:0
+[13855622ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://tile.openweathermap.org/map/precipitation_new/5/21/14.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986476:0
+[13855622ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://tile.openweathermap.org/map/precipitation_new/5/21/13.png?appid=e6090165b864748e28a4e7dfae26f0e8&_=2986476:0
+[13855677ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1081
+[14102101ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=7a7530e7:15804
+[14102527ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ http://localhost:5173/@vite/client:356

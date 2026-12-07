@@ -1,0 +1,200 @@
+- generic [ref=f4e3]:
+  - complementary [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - generic [ref=f4e6]:
+        - generic [ref=f4e7]: 🇮🇳
+        - generic [ref=f4e8]:
+          - heading "भारत लेंस" [level=1] [ref=f4e9]
+          - generic [ref=f4e10]: राष्ट्रीय आपदा प्रणाली
+      - paragraph [ref=f4e11]: स्मार्ट इंडिया हैकाथॉन 2026 प्रोटोटाइप • जी.एस.आई. और एन.डी.एम.ए. संरेखण
+    - navigation [ref=f4e12]:
+      - link "डैशबोर्ड" [ref=f4e13] [cursor=pointer]:
+        - /url: /
+      - link "अखिल भारतीय जी.आई.एस. मानचित्र" [ref=f4e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "कृत्रिम बुद्धिमत्ता जोखिम पूर्वानुमान" [ref=f4e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "प्रारंभिक चेतावनियाँ और अलर्ट" [ref=f4e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "क्षेत्रीय घटना रिपोर्ट" [ref=f4e43] [cursor=pointer]:
+        - /url: /reports
+      - link "भू-आकृतिकी विश्लेषण" [ref=f4e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "प्रणाली संरचना" [ref=f4e52] [cursor=pointer]:
+        - /url: /about
+      - link "अधिकारी प्रोफ़ाइल" [ref=f4e56] [cursor=pointer]:
+        - /url: /login
+    - generic [ref=f4e62]:
+      - generic [ref=f4e63]: RS
+      - generic [ref=f4e64]:
+        - paragraph [ref=f4e65]: Dr. Rajeshwar Sharma
+        - paragraph [ref=f4e66]: GSI Geoscientist
+      - button "लॉग आउट करें" [ref=f4e68] [cursor=pointer]
+    - generic [ref=f4e73]:
+      - generic [ref=f4e74]:
+        - generic [ref=f4e75]: "Google Maps API:"
+        - generic [ref=f4e76]: एकीकृत
+      - generic [ref=f4e78]:
+        - generic [ref=f4e79]: "OpenWeatherMap:"
+        - generic [ref=f4e80]: प्रत्यक्ष टेलीमीटर
+      - generic [ref=f4e82]:
+        - generic [ref=f4e83]: सर्व-भारत स्थित स्टेशनः
+        - generic [ref=f4e84]: 30 से अधिक निगरानी
+  - generic [ref=f4e85]:
+    - generic [ref=f4e86]:
+      - generic [ref=f4e87]:
+        - generic [ref=f4e88]:
+          - generic [ref=f4e89]: गंभीर एन.डी.एम.ए. चेतावनी
+          - generic [ref=f4e92]: वायनाड, जोशीमठ और रामबन एन.एच.-44 गलियारों में ढलान विफलता का उच्च जोखिम बताया गया है। भारी वर्षा सक्रिय है।
+        - generic [ref=f4e93]:
+          - 'button "ध्वनि चेतावनी: OFF" [ref=f4e94] [cursor=pointer]'
+          - button "×" [ref=f4e100]
+      - banner [ref=f4e101]:
+        - generic [ref=f4e103]:
+          - generic [ref=f4e104]: 🇮🇳
+          - generic [ref=f4e105]:
+            - generic [ref=f4e106]:
+              - heading "भारत लेंस" [level=2] [ref=f4e107]
+              - generic [ref=f4e108]: राष्ट्रीय आपदा प्रणाली
+            - paragraph [ref=f4e109]: राष्ट्रीय भूस्खलन प्रारंभिक चेतावनी और भू-स्थानिक निगरानी प्रणाली • संपूर्ण भारत में कवरेज
+        - generic [ref=f4e110]:
+          - button "उपग्रह" [ref=f4e111] [cursor=pointer]
+          - button "हिन्दी" [ref=f4e118] [cursor=pointer]
+          - link "4 सक्रिय सूचना" [ref=f4e123] [cursor=pointer]:
+            - /url: /alerts
+          - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f4e129] [cursor=pointer]:
+            - generic [ref=f4e130]: RS
+            - generic [ref=f4e131]:
+              - generic [ref=f4e132]: Dr. Rajeshwar Sharma
+              - generic [ref=f4e133]: GSI Geoscientist
+    - main [ref=f4e136]:
+      - generic [ref=f4e138]:
+        - generic [ref=f4e139]:
+          - generic [ref=f4e140]:
+            - generic [ref=f4e141]: तंत्रिका जोखिम अनुमान इंजन
+            - generic [ref=f4e142]: Trained on Geological Survey of India (GSI) & IMD Threshold Curves
+          - heading "अखंड भारत में एआई भूस्खलन जोखिम पूर्वानुमान" [level=1] [ref=f4e143]
+          - paragraph [ref=f4e156]: भारत में कहीं भी ढलान विफलता संवेदनशीलता की गणना करने के लिए वास्तविक समय ओपनवेदरमैप वायुमंडलीय मापदंडों, ढलान कोण, ऊंचाई और ऐतिहासिक घटनाओं को ग्रहण करता है।
+        - generic [ref=f4e157]:
+          - generic [ref=f4e158]: संवेदनशील पहाड़ी पूर्व निर्धारित चुनें।
+          - generic [ref=f4e162]:
+            - button "Wayanad(Western)" [ref=f4e163] [cursor=pointer]:
+              - text: Wayanad
+              - generic [ref=f4e164]: (Western)
+            - button "Joshimath(Western)" [ref=f4e165] [cursor=pointer]:
+              - text: Joshimath
+              - generic [ref=f4e166]: (Western)
+            - button "Shimla(Western)" [ref=f4e167] [cursor=pointer]:
+              - text: Shimla
+              - generic [ref=f4e168]: (Western)
+            - button "Ramban (NH-44)(Western)" [ref=f4e169] [cursor=pointer]:
+              - text: Ramban (NH-44)
+              - generic [ref=f4e170]: (Western)
+            - button "Munnar (Idukki)(Western)" [ref=f4e171] [cursor=pointer]:
+              - text: Munnar (Idukki)
+              - generic [ref=f4e172]: (Western)
+            - button "Gangtok(North-East)" [ref=f4e173] [cursor=pointer]:
+              - text: Gangtok
+              - generic [ref=f4e174]: (North-East)
+            - button "Darjeeling(North-East)" [ref=f4e175] [cursor=pointer]:
+              - text: Darjeeling
+              - generic [ref=f4e176]: (North-East)
+            - button "Raigad (Irshalwadi)(Western)" [ref=f4e177] [cursor=pointer]:
+              - text: Raigad (Irshalwadi)
+              - generic [ref=f4e178]: (Western)
+            - button "Aizawl(North-East)" [ref=f4e179] [cursor=pointer]:
+              - text: Aizawl
+              - generic [ref=f4e180]: (North-East)
+            - button "Nilgiris (Ooty)(Western)" [ref=f4e181] [cursor=pointer]:
+              - text: Nilgiris (Ooty)
+              - generic [ref=f4e182]: (Western)
+        - generic [ref=f4e183]:
+          - generic [ref=f4e184]:
+            - generic [ref=f4e185]:
+              - heading "भू-आकृति एवं वायुमंडलीय निवेश मापदंड" [level=2] [ref=f4e186]
+              - generic [ref=f4e187]: Step 1 of 2
+            - generic [ref=f4e188]:
+              - generic [ref=f4e189]:
+                - generic [ref=f4e190]: लक्षित पहाड़ी क्षेत्र/स्थान
+                - generic [ref=f4e191]:
+                  - textbox "e.g. Wayanad, Joshimath, Munnar..." [ref=f4e196]: Wayanad, Kerala
+                  - button "लाइव ओ.डब्ल्यू.एम. मौसम की जानकारी प्राप्त करें" [ref=f4e197] [cursor=pointer]
+              - generic [ref=f4e202]:
+                - generic [ref=f4e203]:
+                  - generic [ref=f4e204]: 24 घंटे की संचयी वर्षा (मि.मी.)
+                  - spinbutton [ref=f4e205]: "165"
+                - generic [ref=f4e206]:
+                  - generic [ref=f4e207]: 3-दिवसीय वर्षा पूर्वानुमान (मि.मी.)
+                  - spinbutton [ref=f4e208]: "45"
+              - generic [ref=f4e209]:
+                - generic [ref=f4e210]:
+                  - generic [ref=f4e211]: मृदा संतृप्ति/छिद्र आर्द्रता (%)
+                  - spinbutton [ref=f4e212]: "84"
+                - generic [ref=f4e213]:
+                  - generic [ref=f4e214]: ढलान कोण (डिग्री)
+                  - spinbutton [ref=f4e215]: "41"
+              - generic [ref=f4e216]:
+                - generic [ref=f4e217]:
+                  - generic [ref=f4e218]: समुद्र तल से ऊँचाई (मीटर)
+                  - spinbutton [ref=f4e219]: "780"
+                - generic [ref=f4e220]:
+                  - generic [ref=f4e221]: ऐतिहासिक भूस्खलन आवृत्ति (पिछले 10 वर्ष)
+                  - spinbutton [ref=f4e222]: "18"
+              - button "भूस्खलन भेद्यता विश्लेषण निष्पादित करें" [ref=f4e223] [cursor=pointer]
+          - generic [ref=f4e228]:
+            - heading "Inference Engine Ready" [level=3] [ref=f4e232]
+            - paragraph [ref=f4e233]: Choose any Indian hill station preset above, or enter coordinates/district name to ingest real-time weather from OpenWeatherMap and trigger model prediction.
+        - generic [ref=f4e234]:
+          - generic [ref=f4e235]:
+            - heading "सहेजा गया ख़तरा आकलन इतिहास" [level=3] [ref=f4e239]
+            - generic [ref=f4e240]: 3 Records In Local Database
+          - table [ref=f4e242]:
+            - rowgroup [ref=f4e243]:
+              - row [ref=f4e244]:
+                - columnheader "Report ID" [ref=f4e245]
+                - columnheader "Location & Sector" [ref=f4e246]
+                - columnheader "वर्षा टेलीमेट्री" [ref=f4e247]
+                - columnheader "आर्द्रता" [ref=f4e248]
+                - columnheader "ढलान कोण (डिग्री)" [ref=f4e249]
+                - columnheader "Risk Index" [ref=f4e250]
+                - columnheader "कार्य" [ref=f4e251]
+            - rowgroup [ref=f4e252]:
+              - row [ref=f4e253]:
+                - cell "PRED-902101 Oct 13, 2026, 11:08 AM" [ref=f4e254]:
+                  - generic [ref=f4e255]: PRED-902101
+                  - text: Oct 13, 2026, 11:08 AM
+                - cell "Wayanad, Kerala" [ref=f4e256]
+                - cell "165 mm" [ref=f4e257]
+                - cell "84%" [ref=f4e258]
+                - cell "41°" [ref=f4e259]
+                - cell "79% • High" [ref=f4e260]
+                - cell [ref=f4e262]:
+                  - generic [ref=f4e263]:
+                    - button "Load" [ref=f4e264] [cursor=pointer]
+                    - button "Delete from history" [ref=f4e265] [cursor=pointer]
+              - row [ref=f4e269]:
+                - cell "PRED-INIT-001 12 Oct 2026, 14:30" [ref=f4e270]:
+                  - generic [ref=f4e271]: PRED-INIT-001
+                  - text: 12 Oct 2026, 14:30
+                - cell "Wayanad (Chooralmala), Kerala" [ref=f4e272]
+                - cell "210 mm" [ref=f4e273]
+                - cell "88%" [ref=f4e274]
+                - cell "42°" [ref=f4e275]
+                - cell "89% • Critical" [ref=f4e276]
+                - cell [ref=f4e278]:
+                  - generic [ref=f4e279]:
+                    - button "Load" [ref=f4e280] [cursor=pointer]
+                    - button "Delete from history" [ref=f4e281] [cursor=pointer]
+              - row [ref=f4e285]:
+                - cell "PRED-INIT-002 12 Oct 2026, 11:15" [ref=f4e286]:
+                  - generic [ref=f4e287]: PRED-INIT-002
+                  - text: 12 Oct 2026, 11:15
+                - cell "Joshimath (Sunil Ward), Uttarakhand" [ref=f4e288]
+                - cell "145 mm" [ref=f4e289]
+                - cell "78%" [ref=f4e290]
+                - cell "38°" [ref=f4e291]
+                - cell "82% • Critical" [ref=f4e292]
+                - cell [ref=f4e294]:
+                  - generic [ref=f4e295]:
+                    - button "Load" [ref=f4e296] [cursor=pointer]
+                    - button "Delete from history" [ref=f4e297] [cursor=pointer]

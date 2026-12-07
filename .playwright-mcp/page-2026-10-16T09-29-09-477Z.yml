@@ -1,0 +1,19 @@
+- generic [ref=e118]:
+  - alertdialog:
+    - generic "Alert":
+      - generic [ref=e119]:
+        - generic [active]: Select Indian Language / भारतीय भाषा 11 Indic
+      - generic:
+        - generic:
+          - group:
+            - button "English Pan-India English" [ref=e120]
+            - button "हिन्दी North / Central Hindi" [ref=e121]
+            - button "മലയാളം Kerala (W-Ghats) Malayalam" [ref=e122]
+            - button "தமிழ் Tamil Nadu (Nilgiris) Tamil" [ref=e123]
+            - button "తెలుగు Andhra (E-Ghats) Telugu" [ref=e124]
+            - button "मराठी Maharashtra (Konkan) Marathi" [ref=e125]
+            - button "বাংলা Bengal & North-East Bengali" [ref=e126]
+            - button "ಕನ್ನಡ Karnataka (W-Ghats) Kannada" [ref=e127]
+            - button "ગુજરાતી Gujarat Coast Gujarati" [ref=e128]
+            - button "ਪੰਜਾਬੀ Punjab & Himalayas Punjabi" [ref=e129]
+            - button "ଓଡ଼ିଆ Odisha (E-Ghats) Odia" [ref=e130]

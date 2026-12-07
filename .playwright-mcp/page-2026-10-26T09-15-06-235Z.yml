@@ -1,0 +1,238 @@
+- generic [ref=f5e1]:
+  - generic [ref=f5e242]:
+    - complementary [ref=f5e243]:
+      - generic [ref=f5e244]:
+        - generic [ref=f5e245]:
+          - generic [ref=f5e246]: 🇮🇳
+          - generic [ref=f5e247]:
+            - heading "BHARAT-LENS" [level=1] [ref=f5e248]
+            - generic [ref=f5e249]: National Disaster System
+        - paragraph [ref=f5e250]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+      - navigation [ref=f5e251]:
+        - link "Dashboard" [ref=f5e252] [cursor=pointer]:
+          - /url: /
+        - link "Pan-India GIS Map" [ref=f5e259] [cursor=pointer]:
+          - /url: /risk-map
+        - link "AI Risk Prediction" [ref=f5e263] [cursor=pointer]:
+          - /url: /ai-prediction
+        - link "Early Warnings & Alerts" [ref=f5e277] [cursor=pointer]:
+          - /url: /alerts
+        - link "Field Incident Reports" [ref=f5e282] [cursor=pointer]:
+          - /url: /reports
+        - link "Geomorphic Analytics" [active] [ref=f5e287] [cursor=pointer]:
+          - /url: /analytics
+        - link "System Architecture" [ref=f5e291] [cursor=pointer]:
+          - /url: /about
+        - link "Officer Command Portal" [ref=f5e295] [cursor=pointer]:
+          - /url: /login
+      - generic [ref=f5e301]:
+        - generic [ref=f5e302]: RS
+        - generic [ref=f5e303]:
+          - paragraph [ref=f5e304]: Dr. Rajeshwar Sharma
+          - paragraph [ref=f5e305]: GSI Geoscientist
+        - button "Sign Out" [ref=f5e307] [cursor=pointer]
+      - generic [ref=f5e312]:
+        - generic [ref=f5e313]:
+          - generic [ref=f5e314]: "Google Maps API:"
+          - generic [ref=f5e315]: Integrated
+        - generic [ref=f5e317]:
+          - generic [ref=f5e318]: "OpenWeatherMap:"
+          - generic [ref=f5e319]: Live Telemetry
+        - generic [ref=f5e321]:
+          - generic [ref=f5e322]: "Pan-India Stations:"
+          - generic [ref=f5e323]: 30+ Monitored
+    - generic [ref=f5e324]:
+      - generic [ref=f5e325]:
+        - generic [ref=f5e326]:
+          - generic [ref=f5e327]:
+            - generic [ref=f5e328]: CRITICAL NDMA ALERT
+            - generic [ref=f5e331]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+          - generic [ref=f5e332]:
+            - 'button "Sound Alert: OFF" [ref=f5e333] [cursor=pointer]'
+            - button "×" [ref=f5e339]
+        - banner [ref=f5e340]:
+          - generic [ref=f5e342]:
+            - generic [ref=f5e343]: 🇮🇳
+            - generic [ref=f5e344]:
+              - generic [ref=f5e345]:
+                - heading "BHARAT-LENS" [level=2] [ref=f5e346]
+                - generic [ref=f5e347]: National Disaster System
+              - paragraph [ref=f5e348]: National Landslide Early Warning & Geospatial Surveillance System • All-India Coverage
+          - generic [ref=f5e349]:
+            - combobox [ref=f5e354] [cursor=pointer]:
+              - option "🇮🇳 All India" [selected]
+              - option "🏔️ Western Himalayas"
+              - option "🌊 Western Ghats"
+              - option "🌲 North-East"
+              - option "⛰️ Eastern Ghats"
+            - button "Satellites Online" [ref=f5e355] [cursor=pointer]
+            - button "English" [ref=f5e362] [cursor=pointer]
+            - link "3 active alerts" [ref=f5e1267] [cursor=pointer]:
+              - /url: /alerts
+            - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f5e373] [cursor=pointer]:
+              - generic [ref=f5e374]: RS
+              - generic [ref=f5e375]:
+                - generic [ref=f5e376]: Dr. Rajeshwar Sharma
+                - generic [ref=f5e377]: GSI Geoscientist
+      - main [ref=f5e380]:
+        - generic [ref=f5e1502]:
+          - generic [ref=f5e1503]:
+            - generic [ref=f5e1504]:
+              - generic [ref=f5e1505]: National Geomorphic Analytics
+              - heading "Pan-India Landslide Analytics & Trends" [level=1] [ref=f5e1507]
+              - paragraph [ref=f5e1510]: Geospatial correlation of precipitation triggers, regolith shear failure, and historical slide recurrence.
+            - generic [ref=f5e1511]:
+              - button "🇮🇳 All India" [ref=f5e1512]
+              - button "🏔️ Western Himalayas" [ref=f5e1513]
+              - button "🌊 Western Ghats" [ref=f5e1514]
+              - button "🌲 North-East" [ref=f5e1515]
+          - generic [ref=f5e1516]:
+            - generic [ref=f5e1517]:
+              - generic [ref=f5e1518]:
+                - generic [ref=f5e1519]:
+                  - heading "Rainfall (24h) vs Landslide Susceptibility" [level=3] [ref=f5e1520]
+                  - paragraph [ref=f5e1521]: Comparing observed downpour with ML risk index
+                - generic [ref=f5e1522]: All India
+              - generic [ref=f5e1525]:
+                - list [ref=f5e1527]:
+                  - listitem [ref=f5e1528]:
+                    - img "24h Rainfall (mm) legend icon" [ref=f5e1529]
+                    - text: 24h Rainfall (mm)
+                  - listitem [ref=f5e1531]:
+                    - img "Risk Score (%) legend icon" [ref=f5e1532]
+                    - text: Risk Score (%)
+                - application [ref=f5e1534]:
+                  - generic [ref=f5e1538]:
+                    - generic [ref=f5e1539]:
+                      - generic [ref=f5e1540]: Joshimath
+                      - generic [ref=f5e1542]: Shimla
+                      - generic [ref=f5e1544]: Kullu - Manali
+                      - generic [ref=f5e1546]: Ramban
+                      - generic [ref=f5e1548]: Nainital
+                    - generic [ref=f5e1550]:
+                      - generic [ref=f5e1551]: "0"
+                      - generic [ref=f5e1553]: "50"
+                      - generic [ref=f5e1555]: "100"
+                      - generic [ref=f5e1557]: "150"
+                      - generic [ref=f5e1559]: "200"
+                    - generic [ref=f5e1561]:
+                      - generic [ref=f5e1562]: "0"
+                      - generic [ref=f5e1564]: "25"
+                      - generic [ref=f5e1566]: "50"
+                      - generic [ref=f5e1568]: "75"
+                      - generic [ref=f5e1570]: "100"
+            - generic [ref=f5e1572]:
+              - generic [ref=f5e1573]:
+                - generic [ref=f5e1574]:
+                  - heading "State Landslide Hazard Ranking" [level=3] [ref=f5e1575]
+                  - paragraph [ref=f5e1576]: Composite vulnerability across key hill states
+                - generic [ref=f5e1577]: GSI National Baseline
+              - application [ref=f5e1581]:
+                - generic [ref=f5e1585]:
+                  - generic [ref=f5e1586]:
+                    - generic [ref=f5e1587]: "0"
+                    - generic [ref=f5e1589]: "25"
+                    - generic [ref=f5e1591]: "50"
+                    - generic [ref=f5e1593]: "75"
+                    - generic [ref=f5e1595]: "100"
+                  - generic [ref=f5e1597]:
+                    - generic [ref=f5e1598]: Kerala
+                    - generic [ref=f5e1600]: Uttarakhand
+                    - generic [ref=f5e1602]: J&K
+                    - generic [ref=f5e1604]: Sikkim
+                    - generic [ref=f5e1606]: Himachal
+                    - generic [ref=f5e1608]: Maharashtra
+                    - generic [ref=f5e1610]: Meghalaya
+                    - generic [ref=f5e1612]: Karnataka
+                    - generic [ref=f5e1614]: TamilNadu
+          - generic [ref=f5e1616]:
+            - generic [ref=f5e1617]:
+              - generic [ref=f5e1619]:
+                - heading "Monsoon Seasonal Incidence Curves (India)" [level=3] [ref=f5e1620]
+                - paragraph [ref=f5e1624]: Historical seasonal frequency across Indian corridors
+              - generic [ref=f5e1627]:
+                - list [ref=f5e1629]:
+                  - listitem [ref=f5e1630]:
+                    - img "North-East legend icon" [ref=f5e1631]
+                    - text: North-East
+                  - listitem [ref=f5e1633]:
+                    - img "Western Ghats legend icon" [ref=f5e1634]
+                    - text: Western Ghats
+                  - listitem [ref=f5e1636]:
+                    - img "Western Himalayas legend icon" [ref=f5e1637]
+                    - text: Western Himalayas
+                - application [ref=f5e1639]:
+                  - generic [ref=f5e1665]:
+                    - generic [ref=f5e1666]:
+                      - generic [ref=f5e1667]: Jan
+                      - generic [ref=f5e1669]: Feb
+                      - generic [ref=f5e1671]: Mar
+                      - generic [ref=f5e1673]: Apr
+                      - generic [ref=f5e1675]: May
+                      - generic [ref=f5e1677]: Jun
+                      - generic [ref=f5e1679]: Jul
+                      - generic [ref=f5e1681]: Aug
+                      - generic [ref=f5e1683]: Sep
+                      - generic [ref=f5e1685]: Oct
+                      - generic [ref=f5e1687]: Nov
+                      - generic [ref=f5e1689]: Dec
+                    - generic [ref=f5e1691]:
+                      - generic [ref=f5e1692]: "0"
+                      - generic [ref=f5e1694]: "20"
+                      - generic [ref=f5e1696]: "40"
+                      - generic [ref=f5e1698]: "60"
+                      - generic [ref=f5e1700]: "80"
+            - generic [ref=f5e1702]:
+              - generic [ref=f5e1703]:
+                - heading "Critical Hill Hotspots" [level=3] [ref=f5e1704]
+                - generic [ref=f5e1707]: Score >80%
+              - generic [ref=f5e1708]:
+                - generic [ref=f5e1709]:
+                  - generic [ref=f5e1710]:
+                    - generic [ref=f5e1711]: "1"
+                    - generic [ref=f5e1712]:
+                      - heading "Wayanad (Chooralmala / Meppadi)" [level=4] [ref=f5e1713]
+                      - generic [ref=f5e1714]: Kerala • 41° slope
+                  - generic [ref=f5e1715]:
+                    - generic [ref=f5e1716]: 98%
+                    - generic [ref=f5e1717]: Critical
+                - generic [ref=f5e1718]:
+                  - generic [ref=f5e1719]:
+                    - generic [ref=f5e1720]: "2"
+                    - generic [ref=f5e1721]:
+                      - heading "Joshimath (Chamoli)" [level=4] [ref=f5e1722]
+                      - generic [ref=f5e1723]: Uttarakhand • 38° slope
+                  - generic [ref=f5e1724]:
+                    - generic [ref=f5e1725]: 96%
+                    - generic [ref=f5e1726]: Critical
+                - generic [ref=f5e1727]:
+                  - generic [ref=f5e1728]:
+                    - generic [ref=f5e1729]: "3"
+                    - generic [ref=f5e1730]:
+                      - heading "Ramban (Panthyal / Khooni Nala)" [level=4] [ref=f5e1731]
+                      - generic [ref=f5e1732]: Jammu & Kashmir • 42° slope
+                  - generic [ref=f5e1733]:
+                    - generic [ref=f5e1734]: 95%
+                    - generic [ref=f5e1735]: Critical
+                - generic [ref=f5e1736]:
+                  - generic [ref=f5e1737]:
+                    - generic [ref=f5e1738]: "4"
+                    - generic [ref=f5e1739]:
+                      - heading "Noney / Tupul (Railway Yard)" [level=4] [ref=f5e1740]
+                      - generic [ref=f5e1741]: Manipur • 45° slope
+                  - generic [ref=f5e1742]:
+                    - generic [ref=f5e1743]: 95%
+                    - generic [ref=f5e1744]: Critical
+                - generic [ref=f5e1745]:
+                  - generic [ref=f5e1746]:
+                    - generic [ref=f5e1747]: "5"
+                    - generic [ref=f5e1748]:
+                      - heading "Gangtok & Mangan (Teesta Basin)" [level=4] [ref=f5e1749]
+                      - generic [ref=f5e1750]: Sikkim • 44° slope
+                  - generic [ref=f5e1751]:
+                    - generic [ref=f5e1752]: 94%
+                    - generic [ref=f5e1753]: Critical
+              - generic [ref=f5e1754]:
+                - generic [ref=f5e1755]: "Critical Highway Intercepts:"
+                - generic [ref=f5e1756]: NH-44, NH-07, NH-10, NH-66
+  - generic [aria-hidden] [ref=f5e1757]: "20"

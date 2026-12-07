@@ -1,0 +1,62 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2083]:
+    - generic [ref=f5e2084]:
+      - generic [ref=f5e2085]:
+        - generic [ref=f5e2086]: CRITICAL NDMA ALERT
+        - generic [ref=f5e2089]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+      - 'button "Sirens: OFF" [ref=f5e2091] [cursor=pointer]'
+    - banner [ref=f5e2099]:
+      - link "🇮🇳 BHARAT-LENS National Disaster System Geological Survey of India & NDMA Integrated Command" [ref=f5e2100] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f5e2101]: 🇮🇳
+        - generic [ref=f5e2102]:
+          - generic [ref=f5e2103]:
+            - generic [ref=f5e2104]: BHARAT-LENS
+            - generic [ref=f5e2105]: National Disaster System
+          - paragraph [ref=f5e2106]: Geological Survey of India & NDMA Integrated Command
+      - generic [ref=f5e2107]:
+        - generic [ref=f5e2108]: Satellites Online
+        - button "English" [ref=f5e2112] [cursor=pointer]
+        - link "Dashboard" [ref=f5e2117] [cursor=pointer]:
+          - /url: /
+    - main [ref=f5e2121]:
+      - generic [ref=f5e2122]:
+        - generic [ref=f5e2166]:
+          - generic [ref=f5e2167]: Active Command Terminal Session
+          - heading "Terminal Operational & Authorized" [level=2] [ref=f5e2283]
+          - paragraph [ref=f5e2284]: Your security clearance token is currently active. You have full access to GIS monitoring, AI early warnings, and emergency dispatches.
+        - generic [ref=f5e2286]:
+          - generic [ref=f5e2287]: SD
+          - generic [ref=f5e2288]:
+            - generic [ref=f5e2289]:
+              - generic [ref=f5e2290]:
+                - heading "Dr. Sunita Deshmukh" [level=3] [ref=f5e2291]
+                - paragraph [ref=f5e2292]: s.deshmukh@ndma.gov.in
+              - generic [ref=f5e2293]: NDMA Officer
+            - generic [ref=f5e2294]:
+              - generic [ref=f5e2295]:
+                - generic [ref=f5e2296]: Badge Identifier
+                - text: NDMA-HQ-092
+              - generic [ref=f5e2297]:
+                - generic [ref=f5e2298]: Clearance Level
+                - text: Apex Clearance Level 5
+              - generic [ref=f5e2299]:
+                - generic [ref=f5e2300]: Disaster Sector
+                - text: All India
+              - generic [ref=f5e2301]:
+                - generic [ref=f5e2302]: Organization
+                - generic [ref=f5e2303]: National Disaster Management Authority (Apex Command)
+        - generic [ref=f5e2304]:
+          - button "Enter National Command Dashboard" [ref=f5e2305] [cursor=pointer]
+          - button "Switch Officer Role" [ref=f5e2309] [cursor=pointer]
+          - button "Log Out" [ref=f5e2315] [cursor=pointer]
+    - contentinfo [ref=f5e2268]:
+      - generic [ref=f5e2269]:
+        - paragraph [ref=f5e2270]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+        - generic [ref=f5e2271]:
+          - generic [ref=f5e2272]: 256-BIT AES ENCRYPTED
+          - generic [ref=f5e2273]: •
+          - generic [ref=f5e2274]: CERT-IN AUDITED
+          - generic [ref=f5e2275]: •
+          - generic [ref=f5e2276]: NIC DISASTER CLOUD
+  - generic [aria-hidden] [ref=f5e1757]: "20"

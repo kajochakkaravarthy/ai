@@ -1,0 +1,183 @@
+- generic [ref=f3e3]:
+  - complementary [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - generic [ref=f3e6]:
+        - generic [ref=f3e7]: 🇮🇳
+        - generic [ref=f3e8]:
+          - heading "BHARAT-LENS" [level=1] [ref=f3e9]
+          - generic [ref=f3e10]: National Disaster System
+      - paragraph [ref=f3e11]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+    - navigation [ref=f3e12]:
+      - link "Dashboard" [ref=f3e13] [cursor=pointer]:
+        - /url: /
+      - link "Pan-India GIS Map" [ref=f3e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Risk Prediction" [ref=f3e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Early Warnings & Alerts" [ref=f3e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Incident Reports" [ref=f3e43] [cursor=pointer]:
+        - /url: /reports
+      - link "Geomorphic Analytics" [ref=f3e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "System Architecture" [ref=f3e52] [cursor=pointer]:
+        - /url: /about
+      - link "Officer Command Portal" [ref=f3e56] [cursor=pointer]:
+        - /url: /login
+    - generic [ref=f3e62]:
+      - generic [ref=f3e63]: RS
+      - generic [ref=f3e64]:
+        - paragraph [ref=f3e65]: Dr. Rajeshwar Sharma
+        - paragraph [ref=f3e66]: GSI Geoscientist
+      - button "Sign Out" [ref=f3e68] [cursor=pointer]
+    - generic [ref=f3e73]:
+      - generic [ref=f3e74]:
+        - generic [ref=f3e75]: "Google Maps API:"
+        - generic [ref=f3e76]: Integrated
+      - generic [ref=f3e78]:
+        - generic [ref=f3e79]: "OpenWeatherMap:"
+        - generic [ref=f3e80]: Live Telemetry
+      - generic [ref=f3e82]:
+        - generic [ref=f3e83]: "Pan-India Stations:"
+        - generic [ref=f3e84]: 30+ Monitored
+  - generic [ref=f3e85]:
+    - generic [ref=f3e86]:
+      - generic [ref=f3e87]:
+        - generic [ref=f3e88]:
+          - generic [ref=f3e89]: CRITICAL NDMA ALERT
+          - generic [ref=f3e92]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+        - generic [ref=f3e93]:
+          - 'button "Sound Alert: OFF" [ref=f3e94] [cursor=pointer]'
+          - button "×" [ref=f3e100]
+      - banner [ref=f3e101]:
+        - generic [ref=f3e103]:
+          - generic [ref=f3e104]: 🇮🇳
+          - generic [ref=f3e105]:
+            - generic [ref=f3e106]:
+              - heading "BHARAT-LENS" [level=2] [ref=f3e107]
+              - generic [ref=f3e108]: National Disaster System
+            - paragraph [ref=f3e109]: National Landslide Early Warning & Geospatial Surveillance System • All-India Coverage
+        - generic [ref=f3e110]:
+          - combobox [ref=f3e115] [cursor=pointer]:
+            - option "🇮🇳 All India" [selected]
+            - option "🏔️ Western Himalayas"
+            - option "🌊 Western Ghats"
+            - option "🌲 North-East"
+            - option "⛰️ Eastern Ghats"
+          - button "Satellites Online" [ref=f3e116] [cursor=pointer]
+          - button "English" [ref=f3e123] [cursor=pointer]
+          - link "4 active alerts" [ref=f3e128] [cursor=pointer]:
+            - /url: /alerts
+          - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f3e134] [cursor=pointer]:
+            - generic [ref=f3e135]: RS
+            - generic [ref=f3e136]:
+              - generic [ref=f3e137]: Dr. Rajeshwar Sharma
+              - generic [ref=f3e138]: GSI Geoscientist
+    - main [ref=f3e141]:
+      - generic [ref=f3e143]:
+        - generic [ref=f3e144]:
+          - generic [ref=f3e145]:
+            - generic [ref=f3e146]:
+              - generic [ref=f3e147]: Pan-India GIS Engine
+              - generic [ref=f3e148]: Geological Survey of India (GSI) & OWM Live Telemetry
+            - heading "National Landslide GIS Risk Map" [level=1] [ref=f3e149]
+            - paragraph [ref=f3e150]: Interactive multi-hazard geospatial surveillance across Western Himalayas, Western Ghats, and North-East corridors.
+          - generic [ref=f3e151]:
+            - generic [ref=f3e153]:
+              - textbox "Search location (e.g. Ooty, Munnar, Shimla)..." [ref=f3e154]
+              - button "Locate" [ref=f3e156] [cursor=pointer]
+            - generic [ref=f3e157]:
+              - button "All" [ref=f3e158]
+              - button "Critical" [ref=f3e159]
+              - button "High" [ref=f3e160]
+              - button "Moderate" [ref=f3e161]
+        - generic [ref=f3e164]:
+          - generic:
+            - generic [ref=f3e167]:
+              - button "🇮🇳 All India" [ref=f3e168] [cursor=pointer]
+              - button "🏔️ Himalayas" [ref=f3e170] [cursor=pointer]
+              - button "🌲 North-East" [ref=f3e172] [cursor=pointer]
+              - button "🌊 W-Ghats" [ref=f3e174] [cursor=pointer]
+              - button "⛰️ E-Ghats" [ref=f3e176] [cursor=pointer]
+            - generic [ref=f3e178]:
+              - generic [ref=f3e179]:
+                - button "Google" [disabled] [ref=f3e180] [cursor=pointer]
+                - button "Satellite" [ref=f3e184] [cursor=pointer]
+              - button "Refresh Real-time OpenWeatherMap Telemetry" [disabled] [ref=f3e190] [cursor=pointer]
+          - generic [ref=f3e197]:
+            - generic:
+              - generic:
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button [ref=f3e198] [cursor=pointer]
+                - button [ref=f3e202] [cursor=pointer]
+                - button [ref=f3e206] [cursor=pointer]
+                - button [ref=f3e210] [cursor=pointer]
+                - button [ref=f3e214] [cursor=pointer]
+                - button [ref=f3e218] [cursor=pointer]
+                - button [ref=f3e222] [cursor=pointer]
+                - button [ref=f3e226] [cursor=pointer]
+                - button [ref=f3e230] [cursor=pointer]
+                - button [ref=f3e234] [cursor=pointer]
+                - button [ref=f3e238] [cursor=pointer]
+                - button [ref=f3e242] [cursor=pointer]
+                - button [ref=f3e246] [cursor=pointer]
+                - button [ref=f3e250] [cursor=pointer]
+                - button [ref=f3e254] [cursor=pointer]
+                - button [ref=f3e258] [cursor=pointer]
+                - button [ref=f3e262] [cursor=pointer]
+                - button [ref=f3e266] [cursor=pointer]
+                - button [ref=f3e270] [cursor=pointer]
+                - button [ref=f3e274] [cursor=pointer]
+                - button [ref=f3e278] [cursor=pointer]
+                - button [ref=f3e282] [cursor=pointer]
+                - button [ref=f3e286] [cursor=pointer]
+                - button [ref=f3e290] [cursor=pointer]
+                - button [ref=f3e294] [cursor=pointer]
+                - button [ref=f3e298] [cursor=pointer]
+                - button [ref=f3e302] [cursor=pointer]
+                - button [ref=f3e306] [cursor=pointer]
+                - button [ref=f3e310] [cursor=pointer]
+                - button [ref=f3e314] [cursor=pointer]
+          - generic:
+            - generic [ref=f3e318]:
+              - generic "Critical Risk (>75%)" [ref=f3e319]: Critical
+              - generic "High Risk (50-75%)" [ref=f3e322]: High
+              - generic "Moderate Risk (25-50%)" [ref=f3e325]: Moderate
+              - generic "Low Risk (<25%)" [ref=f3e328]: Low
+            - generic [ref=f3e331]:
+              - generic [ref=f3e332]: "Radar:"
+              - button "Rain" [ref=f3e333] [cursor=pointer]
+              - button "Clouds" [ref=f3e337] [cursor=pointer]
+              - button "Wind" [ref=f3e341] [cursor=pointer]
+              - button "Bhuvan/Topo" [ref=f3e347] [cursor=pointer]
+              - button "IMD Doppler" [ref=f3e351] [cursor=pointer]
+              - 'button "Weather Particle Animation: On" [ref=f3e357] [cursor=pointer]'

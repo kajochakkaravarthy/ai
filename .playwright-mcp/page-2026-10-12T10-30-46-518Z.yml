@@ -1,0 +1,178 @@
+- generic [ref=f6e3]:
+  - complementary [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - generic [ref=f6e6]:
+        - generic [ref=f6e7]: 🇮🇳
+        - generic [ref=f6e8]:
+          - heading "BHARAT-LENS" [level=1] [ref=f6e9]
+          - generic [ref=f6e10]: Pan-India Disaster Platform
+      - paragraph [ref=f6e11]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+    - navigation [ref=f6e12]:
+      - link "Dashboard" [ref=f6e13] [cursor=pointer]:
+        - /url: /
+      - link "Pan-India GIS Map" [ref=f6e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Risk Prediction" [ref=f6e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Early Warnings & Alerts" [ref=f6e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Incident Reports" [ref=f6e43] [cursor=pointer]:
+        - /url: /reports
+      - link "Geomorphic Analytics" [ref=f6e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "System Architecture" [ref=f6e52] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f6e57]:
+      - generic [ref=f6e58]:
+        - generic [ref=f6e59]: "Google Maps API:"
+        - generic [ref=f6e60]: Integrated
+      - generic [ref=f6e62]:
+        - generic [ref=f6e63]: "OpenWeatherMap:"
+        - generic [ref=f6e64]: Live Telemetry
+      - generic [ref=f6e66]:
+        - generic [ref=f6e67]: "Pan-India Stations:"
+        - generic [ref=f6e68]: 30+ Monitored
+  - generic [ref=f6e69]:
+    - banner [ref=f6e70]:
+      - generic [ref=f6e72]:
+        - generic [ref=f6e73]: 🇮🇳
+        - generic [ref=f6e74]:
+          - generic [ref=f6e75]:
+            - heading "BHARAT-LENS" [level=2] [ref=f6e76]
+            - generic [ref=f6e77]: National Disaster System
+          - paragraph [ref=f6e78]: National Landslide Early Warning & Geospatial Surveillance System • All-India Coverage
+      - generic [ref=f6e79]:
+        - combobox [ref=f6e84] [cursor=pointer]:
+          - option "🇮🇳 Pan-India" [selected]
+          - option "🏔️ Western Himalayas"
+          - option "🌊 Western Ghats"
+          - option "🌲 North-East"
+          - option "⛰️ Eastern Ghats"
+        - button "Satellites Online" [ref=f6e85]
+        - button "English" [ref=f6e92]
+        - link "4 active alerts" [ref=f6e97] [cursor=pointer]:
+          - /url: /alerts
+    - main [ref=f6e102]:
+      - generic [ref=f6e104]:
+        - generic [ref=f6e105]:
+          - generic [ref=f6e106]:
+            - generic [ref=f6e107]: National Early Warning Broadcast
+            - heading "Pan-India Landslide Alerts & Warnings" [level=1] [ref=f6e109]
+            - paragraph [ref=f6e113]: Real-time threshold breaches across Himalayan, Western Ghats, and North-Eastern corridors.
+          - generic [ref=f6e114]:
+            - combobox [ref=f6e115]:
+              - option "🇮🇳 All India" [selected]
+              - option "🏔️ Western Himalayas"
+              - option "🌊 Western Ghats"
+              - option "🌲 North-East"
+            - generic [ref=f6e116]:
+              - button "All" [ref=f6e117]
+              - button "Critical" [ref=f6e118]
+              - button "High" [ref=f6e119]
+        - generic [ref=f6e120]:
+          - generic [ref=f6e122]:
+            - generic [ref=f6e123]:
+              - generic [ref=f6e124]:
+                - generic [ref=f6e125]: Critical ALERT
+                - generic [ref=f6e126]: Western Ghats
+                - generic [ref=f6e127]: 4 minutes ago
+              - heading "Wayanad (Chooralmala / Meppadi) (Kerala)" [level=3] [ref=f6e128]
+              - paragraph [ref=f6e129]: "Intercept Highway: Meppadi-Chooralmala Ghat Road"
+              - generic [ref=f6e130]:
+                - generic [ref=f6e131]:
+                  - generic [ref=f6e132]: "Hazard Trigger Analysis:"
+                  - paragraph [ref=f6e133]: Precipitation threshold >200mm breached + severe saturated regolith slope failure warning.
+                - generic [ref=f6e137]:
+                  - generic [ref=f6e138]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f6e139]: Immediate evacuation of Chooralmala-Mundakkai riverine slopes. Divert all ghat traffic.
+            - generic [ref=f6e140]:
+              - button "View on GIS Map" [ref=f6e141]
+              - button "Mark Reviewed" [ref=f6e144]
+          - generic [ref=f6e149]:
+            - generic [ref=f6e150]:
+              - generic [ref=f6e151]:
+                - generic [ref=f6e152]: Critical ALERT
+                - generic [ref=f6e153]: Western Himalayas
+                - generic [ref=f6e154]: 12 minutes ago
+              - heading "Joshimath (Chamoli) (Uttarakhand)" [level=3] [ref=f6e155]
+              - paragraph [ref=f6e156]: "Intercept Highway: Badrinath National Highway NH-07"
+              - generic [ref=f6e157]:
+                - generic [ref=f6e158]:
+                  - generic [ref=f6e159]: "Hazard Trigger Analysis:"
+                  - paragraph [ref=f6e160]: Active ground subsidence combined with continuous monsoon downpour accelerating fissures.
+                - generic [ref=f6e164]:
+                  - generic [ref=f6e165]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f6e166]: Suspend heavy vehicle movement on NH-07. Initiate drone volumetric survey of active fissures.
+            - generic [ref=f6e167]:
+              - button "View on GIS Map" [ref=f6e168]
+              - button "Mark Reviewed" [ref=f6e171]
+          - generic [ref=f6e176]:
+            - generic [ref=f6e177]:
+              - generic [ref=f6e178]:
+                - generic [ref=f6e179]: Critical ALERT
+                - generic [ref=f6e180]: Western Himalayas
+                - generic [ref=f6e181]: 20 minutes ago
+              - heading "Ramban (Panthyal / Khooni Nala) (Jammu & Kashmir)" [level=3] [ref=f6e182]
+              - paragraph [ref=f6e183]: "Intercept Highway: Jammu-Srinagar Highway NH-44"
+              - generic [ref=f6e184]:
+                - generic [ref=f6e185]:
+                  - generic [ref=f6e186]: "Hazard Trigger Analysis:"
+                  - paragraph [ref=f6e187]: Shooting stones and massive mud debris avalanche blocking NH-44 at Panthyal.
+                - generic [ref=f6e191]:
+                  - generic [ref=f6e192]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f6e193]: Halt all vehicular convoys at Udhampur and Qazigund. Mobilize BRO earthmovers.
+            - generic [ref=f6e194]:
+              - button "View on GIS Map" [ref=f6e195]
+              - button "Mark Reviewed" [ref=f6e198]
+          - generic [ref=f6e203]:
+            - generic [ref=f6e204]:
+              - generic [ref=f6e205]:
+                - generic [ref=f6e206]: Critical ALERT
+                - generic [ref=f6e207]: North-East
+                - generic [ref=f6e208]: 35 minutes ago
+              - heading "Gangtok & Mangan (Teesta Basin) (Sikkim)" [level=3] [ref=f6e209]
+              - paragraph [ref=f6e210]: "Intercept Highway: Siliguri-Gangtok Highway NH-10"
+              - generic [ref=f6e211]:
+                - generic [ref=f6e212]:
+                  - generic [ref=f6e213]: "Hazard Trigger Analysis:"
+                  - paragraph [ref=f6e214]: Teesta basin torrential deluge triggering multi-point road slumping on NH-10.
+                - generic [ref=f6e218]:
+                  - generic [ref=f6e219]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f6e220]: Issue high-level advisory for Sikkim-Siliguri axis. Keep NDRF battalion on 15-min standby.
+            - generic [ref=f6e221]:
+              - button "View on GIS Map" [ref=f6e222]
+              - button "Mark Reviewed" [ref=f6e225]
+          - generic [ref=f6e230]:
+            - generic [ref=f6e231]:
+              - generic [ref=f6e232]:
+                - generic [ref=f6e233]: Critical ALERT
+                - generic [ref=f6e234]: Western Ghats
+                - generic [ref=f6e235]: 50 minutes ago
+                - generic [ref=f6e236]: Reviewed by NDRF
+              - heading "Raigad (Irshalwadi / Mahad) (Maharashtra)" [level=3] [ref=f6e240]
+              - paragraph [ref=f6e241]: "Intercept Highway: Mumbai-Goa Highway NH-66"
+              - generic [ref=f6e242]:
+                - generic [ref=f6e243]:
+                  - generic [ref=f6e244]: "Hazard Trigger Analysis:"
+                  - paragraph [ref=f6e245]: Intense Konkan cloudburst (178mm/24h) causing high pore-water pressure on steep Sahyadri spur.
+                - generic [ref=f6e249]:
+                  - generic [ref=f6e250]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f6e251]: Issue priority warning to tribal hamlets along the ridge. Establish relief camp at base camp.
+            - button "View on GIS Map" [ref=f6e253]
+          - generic [ref=f6e257]:
+            - generic [ref=f6e258]:
+              - generic [ref=f6e259]:
+                - generic [ref=f6e260]: High ALERT
+                - generic [ref=f6e261]: Western Himalayas
+                - generic [ref=f6e262]: 1 hour ago
+                - generic [ref=f6e263]: Reviewed by NDRF
+              - heading "Shimla (Summer Hill & Tutikandi) (Himachal Pradesh)" [level=3] [ref=f6e267]
+              - paragraph [ref=f6e268]: "Intercept Highway: Shimla-Kalka Highway NH-05"
+              - generic [ref=f6e269]:
+                - generic [ref=f6e270]:
+                  - generic [ref=f6e271]: "Hazard Trigger Analysis:"
+                  - paragraph [ref=f6e272]: Saturated slope mantle beneath residential sectors with localized tree tilting.
+                - generic [ref=f6e276]:
+                  - generic [ref=f6e277]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f6e278]: Inspect drainage channels and issue caution notice to multi-story structures on steep grade.
+            - button "View on GIS Map" [ref=f6e280]

@@ -1,0 +1,67 @@
+- generic [ref=f5e3]:
+  - complementary [ref=f5e4]:
+    - heading "NER-LENS Smart India Hackathon 2026 Prototype" [level=1] [ref=f5e6]:
+      - text: NER-LENS
+      - generic [ref=f5e7]: Smart India Hackathon 2026 Prototype
+    - navigation [ref=f5e8]:
+      - link "Dashboard" [ref=f5e9] [cursor=pointer]:
+        - /url: /
+      - link "Risk Map" [ref=f5e15] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Prediction" [ref=f5e18] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Alerts" [ref=f5e21] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Reports" [ref=f5e25] [cursor=pointer]:
+        - /url: /reports
+      - link "Analytics" [ref=f5e29] [cursor=pointer]:
+        - /url: /analytics
+      - link "About" [ref=f5e32] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f5e36]:
+      - generic [ref=f5e37]: System Status
+      - paragraph [ref=f5e40]: All systems operational
+      - paragraph [ref=f5e41]: "Last updated: 2 minutes ago"
+  - generic [ref=f5e42]:
+    - banner [ref=f5e43]:
+      - heading "North Eastern Region Landslide Early Warning & Monitoring System" [level=2] [ref=f5e45]
+      - generic [ref=f5e46]:
+        - button "Network Online" [ref=f5e47]
+        - button "English" [ref=f5e54]
+        - button [ref=f5e59]
+    - main [ref=f5e64]:
+      - generic [ref=f5e66]:
+        - generic [ref=f5e67]:
+          - heading "About NER-LENS" [level=1] [ref=f5e68]
+          - paragraph [ref=f5e69]: North Eastern Region Landslide Early Warning & Monitoring System
+        - generic [ref=f5e70]:
+          - generic [ref=f5e71]:
+            - heading "The Problem" [level=2] [ref=f5e77]
+            - paragraph [ref=f5e78]: The North Eastern Region is highly vulnerable to landslides due to heavy rainfall, steep terrain, seismic activity, and challenging geographical conditions. Traditional monitoring systems are often reactive rather than predictive, leading to delayed emergency responses and severe economic/human losses.
+          - generic [ref=f5e79]:
+            - heading "Our Solution" [level=2] [ref=f5e83]
+            - paragraph [ref=f5e84]: NER-LENS combines environmental data, AI-based risk prediction, GIS visualization, field reports, and automated alerts to support preventive disaster management. It acts as an integrated dashboard for authorities to monitor vulnerability and initiate early action.
+        - heading "System Architecture" [level=2] [ref=f5e85]
+        - generic [ref=f5e87]:
+          - generic [ref=f5e88]:
+            - generic [ref=f5e89]: Weather Data
+            - generic [ref=f5e93]: Terrain Data
+            - generic [ref=f5e97]: Historical Data
+            - generic [ref=f5e101]: Field Reports
+          - generic [ref=f5e109]: Data Processing & Pipeline
+          - generic [ref=f5e112]:
+            - generic [ref=f5e116]: AI/ML Risk Model
+            - generic [ref=f5e117]: Neural Network & Random Forest
+          - generic [ref=f5e120]:
+            - generic [ref=f5e121]: GIS Web Dashboard
+            - generic [ref=f5e124]: Alerts & Emergency Response
+        - heading "Key Features" [level=2] [ref=f5e128]
+        - generic [ref=f5e129]:
+          - paragraph [ref=f5e131]: AI-based risk prediction
+          - paragraph [ref=f5e133]: GIS risk mapping
+          - paragraph [ref=f5e135]: Weather monitoring
+          - paragraph [ref=f5e137]: Field reporting
+          - paragraph [ref=f5e139]: Early warnings
+          - paragraph [ref=f5e141]: Road connectivity monitoring
+          - paragraph [ref=f5e143]: Offline reporting
+          - paragraph [ref=f5e145]: Multilingual alerts

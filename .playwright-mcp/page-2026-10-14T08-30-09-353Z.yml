@@ -1,0 +1,230 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e3]:
+    - complementary [ref=f7e4]:
+      - generic [ref=f7e5]:
+        - generic [ref=f7e6]:
+          - generic [ref=f7e7]: 🇮🇳
+          - generic [ref=f7e8]:
+            - heading "भारत लेंस" [level=1] [ref=f7e9]
+            - generic [ref=f7e10]: राष्ट्रीय आपदा प्रणाली
+        - paragraph [ref=f7e11]: स्मार्ट इंडिया हैकाथॉन 2026 प्रोटोटाइप • जी.एस.आई. और एन.डी.एम.ए. संरेखण
+      - navigation [ref=f7e12]:
+        - link "डैशबोर्ड" [ref=f7e13] [cursor=pointer]:
+          - /url: /
+        - link "अखिल भारतीय जी.आई.एस. मानचित्र" [ref=f7e20] [cursor=pointer]:
+          - /url: /risk-map
+        - link "कृत्रिम बुद्धिमत्ता जोखिम पूर्वानुमान" [ref=f7e24] [cursor=pointer]:
+          - /url: /ai-prediction
+        - link "प्रारंभिक चेतावनियाँ और अलर्ट" [ref=f7e38] [cursor=pointer]:
+          - /url: /alerts
+        - link "क्षेत्रीय घटना रिपोर्ट" [ref=f7e43] [cursor=pointer]:
+          - /url: /reports
+        - link "भू-आकृतिकी विश्लेषण" [ref=f7e48] [cursor=pointer]:
+          - /url: /analytics
+        - link "प्रणाली संरचना" [ref=f7e52] [cursor=pointer]:
+          - /url: /about
+        - link "अधिकारी प्रोफ़ाइल" [ref=f7e56] [cursor=pointer]:
+          - /url: /login
+      - generic [ref=f7e62]:
+        - generic [ref=f7e63]: RS
+        - generic [ref=f7e64]:
+          - paragraph [ref=f7e65]: Dr. Rajeshwar Sharma
+          - paragraph [ref=f7e66]: GSI Geoscientist
+        - button "लॉग आउट करें" [ref=f7e68] [cursor=pointer]
+      - generic [ref=f7e73]:
+        - generic [ref=f7e74]:
+          - generic [ref=f7e75]: "Google Maps API:"
+          - generic [ref=f7e76]: एकीकृत
+        - generic [ref=f7e78]:
+          - generic [ref=f7e79]: "OpenWeatherMap:"
+          - generic [ref=f7e80]: प्रत्यक्ष टेलीमीटर
+        - generic [ref=f7e82]:
+          - generic [ref=f7e83]: सर्व-भारत स्थित स्टेशनः
+          - generic [ref=f7e84]: 30 से अधिक निगरानी
+    - generic [ref=f7e85]:
+      - generic [ref=f7e86]:
+        - generic [ref=f7e87]:
+          - generic [ref=f7e88]:
+            - generic [ref=f7e89]: गंभीर एन.डी.एम.ए. चेतावनी
+            - generic [ref=f7e92]: वायनाड, जोशीमठ और रामबन एन.एच.-44 गलियारों में ढलान विफलता का उच्च जोखिम बताया गया है। भारी वर्षा सक्रिय है।
+          - generic [ref=f7e93]:
+            - 'button "ध्वनि चेतावनी: OFF" [ref=f7e94] [cursor=pointer]'
+            - button "×" [ref=f7e100]
+        - banner [ref=f7e101]:
+          - generic [ref=f7e103]:
+            - generic [ref=f7e104]: 🇮🇳
+            - generic [ref=f7e105]:
+              - generic [ref=f7e106]:
+                - heading "भारत लेंस" [level=2] [ref=f7e107]
+                - generic [ref=f7e108]: राष्ट्रीय आपदा प्रणाली
+              - paragraph [ref=f7e109]: राष्ट्रीय भूस्खलन प्रारंभिक चेतावनी और भू-स्थानिक निगरानी प्रणाली • संपूर्ण भारत में कवरेज
+          - generic [ref=f7e110]:
+            - button "उपग्रह" [ref=f7e111] [cursor=pointer]
+            - button "हिन्दी" [ref=f7e118] [cursor=pointer]
+            - link "4 सक्रिय सूचना" [ref=f7e123] [cursor=pointer]:
+              - /url: /alerts
+            - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f7e129] [cursor=pointer]:
+              - generic [ref=f7e130]: RS
+              - generic [ref=f7e131]:
+                - generic [ref=f7e132]: Dr. Rajeshwar Sharma
+                - generic [ref=f7e133]: GSI Geoscientist
+      - main [ref=f7e136]:
+        - generic [ref=f7e138]:
+          - generic [ref=f7e139]:
+            - generic [ref=f7e140]:
+              - generic [ref=f7e141]: National Geomorphic Analytics
+              - heading "Pan-India Landslide Analytics & Trends" [level=1] [ref=f7e143]
+              - paragraph [ref=f7e146]: Geospatial correlation of precipitation triggers, regolith shear failure, and historical slide recurrence.
+            - generic [ref=f7e147]:
+              - button "🇮🇳 अखिल भारतीय" [ref=f7e148]
+              - button "🏔️ पश्चिमी हिमालय" [ref=f7e149]
+              - button "🌊 पश्चिमी घाट" [ref=f7e150]
+              - button "🌲 उत्तर-पूर्व" [ref=f7e151]
+          - generic [ref=f7e152]:
+            - generic [ref=f7e153]:
+              - generic [ref=f7e154]:
+                - generic [ref=f7e155]:
+                  - heading "Rainfall (24h) vs Landslide Susceptibility" [level=3] [ref=f7e156]
+                  - paragraph [ref=f7e157]: Comparing observed downpour with ML risk index
+                - generic [ref=f7e158]: All India
+              - generic [ref=f7e161]:
+                - list [ref=f7e163]:
+                  - listitem [ref=f7e164]:
+                    - img "24h Rainfall (mm) legend icon" [ref=f7e165]
+                    - text: 24h Rainfall (mm)
+                  - listitem [ref=f7e167]:
+                    - img "Risk Score (%) legend icon" [ref=f7e168]
+                    - text: Risk Score (%)
+                - application [ref=f7e170]:
+                  - generic [ref=f7e174]:
+                    - generic [ref=f7e175]:
+                      - generic [ref=f7e176]: Joshimath
+                      - generic [ref=f7e178]: Kullu - Manali
+                      - generic [ref=f7e180]: Nainital
+                    - generic [ref=f7e182]:
+                      - generic [ref=f7e183]: "0"
+                      - generic [ref=f7e185]: "50"
+                      - generic [ref=f7e187]: "100"
+                      - generic [ref=f7e189]: "150"
+                      - generic [ref=f7e191]: "200"
+                    - generic [ref=f7e193]:
+                      - generic [ref=f7e194]: "0"
+                      - generic [ref=f7e196]: "25"
+                      - generic [ref=f7e198]: "50"
+                      - generic [ref=f7e200]: "75"
+                      - generic [ref=f7e202]: "100"
+            - generic [ref=f7e204]:
+              - generic [ref=f7e205]:
+                - generic [ref=f7e206]:
+                  - heading "State Landslide Hazard Ranking" [level=3] [ref=f7e207]
+                  - paragraph [ref=f7e208]: Composite vulnerability across key hill states
+                - generic [ref=f7e209]: GSI National Baseline
+              - application [ref=f7e213]:
+                - generic [ref=f7e217]:
+                  - generic [ref=f7e218]:
+                    - generic [ref=f7e219]: "0"
+                    - generic [ref=f7e221]: "25"
+                    - generic [ref=f7e223]: "50"
+                    - generic [ref=f7e225]: "75"
+                    - generic [ref=f7e227]: "100"
+                  - generic [ref=f7e229]:
+                    - generic [ref=f7e230]: Kerala
+                    - generic [ref=f7e232]: Uttarakhand
+                    - generic [ref=f7e234]: J&K
+                    - generic [ref=f7e236]: Sikkim
+                    - generic [ref=f7e238]: Himachal
+                    - generic [ref=f7e240]: Maharashtra
+                    - generic [ref=f7e242]: Meghalaya
+                    - generic [ref=f7e244]: Karnataka
+                    - generic [ref=f7e246]: TamilNadu
+          - generic [ref=f7e248]:
+            - generic [ref=f7e249]:
+              - generic [ref=f7e251]:
+                - heading "Monsoon Seasonal Incidence Curves (India)" [level=3] [ref=f7e252]
+                - paragraph [ref=f7e256]: Historical seasonal frequency across Indian corridors
+              - generic [ref=f7e259]:
+                - list [ref=f7e261]:
+                  - listitem [ref=f7e262]:
+                    - img "North-East legend icon" [ref=f7e263]
+                    - text: North-East
+                  - listitem [ref=f7e265]:
+                    - img "Western Ghats legend icon" [ref=f7e266]
+                    - text: Western Ghats
+                  - listitem [ref=f7e268]:
+                    - img "Western Himalayas legend icon" [ref=f7e269]
+                    - text: Western Himalayas
+                - application [ref=f7e271]:
+                  - generic [ref=f7e297]:
+                    - generic [ref=f7e298]:
+                      - generic [ref=f7e299]: Jan
+                      - generic [ref=f7e301]: Feb
+                      - generic [ref=f7e303]: Mar
+                      - generic [ref=f7e305]: Apr
+                      - generic [ref=f7e307]: May
+                      - generic [ref=f7e309]: Jun
+                      - generic [ref=f7e311]: Jul
+                      - generic [ref=f7e313]: Aug
+                      - generic [ref=f7e315]: Sep
+                      - generic [ref=f7e317]: Oct
+                      - generic [ref=f7e319]: Nov
+                      - generic [ref=f7e321]: Dec
+                    - generic [ref=f7e323]:
+                      - generic [ref=f7e324]: "0"
+                      - generic [ref=f7e326]: "20"
+                      - generic [ref=f7e328]: "40"
+                      - generic [ref=f7e330]: "60"
+                      - generic [ref=f7e332]: "80"
+            - generic [ref=f7e334]:
+              - generic [ref=f7e335]:
+                - heading "High-Risk Monitored Hotspots (Top 5)" [level=3] [ref=f7e336]
+                - generic [ref=f7e339]: Score >80%
+              - generic [ref=f7e340]:
+                - generic [ref=f7e341]:
+                  - generic [ref=f7e342]:
+                    - generic [ref=f7e343]: "1"
+                    - generic [ref=f7e344]:
+                      - heading "Wayanad (Chooralmala / Meppadi)" [level=4] [ref=f7e345]
+                      - generic [ref=f7e346]: Kerala • 41° slope
+                  - generic [ref=f7e347]:
+                    - generic [ref=f7e348]: 98%
+                    - generic [ref=f7e349]: Critical
+                - generic [ref=f7e350]:
+                  - generic [ref=f7e351]:
+                    - generic [ref=f7e352]: "2"
+                    - generic [ref=f7e353]:
+                      - heading "Joshimath (Chamoli)" [level=4] [ref=f7e354]
+                      - generic [ref=f7e355]: Uttarakhand • 38° slope
+                  - generic [ref=f7e356]:
+                    - generic [ref=f7e357]: 96%
+                    - generic [ref=f7e358]: Critical
+                - generic [ref=f7e359]:
+                  - generic [ref=f7e360]:
+                    - generic [ref=f7e361]: "3"
+                    - generic [ref=f7e362]:
+                      - heading "Ramban (Panthyal / Khooni Nala)" [level=4] [ref=f7e363]
+                      - generic [ref=f7e364]: Jammu & Kashmir • 42° slope
+                  - generic [ref=f7e365]:
+                    - generic [ref=f7e366]: 95%
+                    - generic [ref=f7e367]: Critical
+                - generic [ref=f7e368]:
+                  - generic [ref=f7e369]:
+                    - generic [ref=f7e370]: "4"
+                    - generic [ref=f7e371]:
+                      - heading "Noney / Tupul (Railway Yard)" [level=4] [ref=f7e372]
+                      - generic [ref=f7e373]: Manipur • 45° slope
+                  - generic [ref=f7e374]:
+                    - generic [ref=f7e375]: 95%
+                    - generic [ref=f7e376]: Critical
+                - generic [ref=f7e377]:
+                  - generic [ref=f7e378]:
+                    - generic [ref=f7e379]: "5"
+                    - generic [ref=f7e380]:
+                      - heading "Gangtok & Mangan (Teesta Basin)" [level=4] [ref=f7e381]
+                      - generic [ref=f7e382]: Sikkim • 44° slope
+                  - generic [ref=f7e383]:
+                    - generic [ref=f7e384]: 94%
+                    - generic [ref=f7e385]: Critical
+              - generic [ref=f7e386]:
+                - generic [ref=f7e387]: अवरोधित राजमार्ग
+                - generic [ref=f7e388]: NH-44, NH-07, NH-10, NH-66
+  - generic [aria-hidden] [ref=f7e389]: "20"

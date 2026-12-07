@@ -1,0 +1,38 @@
+- generic [ref=e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic [ref=e6]:
+            - generic [active]: CRITICAL NDMA ALERT
+          - generic [ref=e7]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+          - 'button "Sirens: OFF" [ref=e8]'
+          - button "🇮🇳 BHARAT-LENS NATIONAL DISASTER SYSTEM Geological Survey of India & NDMA Integrated Command" [ref=e9]
+          - generic [ref=e10]: Satellites Online
+          - button "English" [ref=e11]
+          - button "Dashboard" [ref=e12]
+          - group:
+            - generic [ref=e13]: ACTIVE COMMAND TERMINAL SESSION
+            - generic [ref=e14]: Terminal Operational & Authorized
+            - generic [ref=e15]: Your security clearance token is currently active. You have full access to GIS monitoring, AI early warnings, and emergency dispatches.
+            - generic [ref=e16]: RS
+            - generic [ref=e17]: r.sharma@gsi.gov.in
+            - generic [ref=e18]: Dr. Rajeshwar Sharma
+            - generic [ref=e19]: GSI Geoscientist
+            - generic [ref=e20]: BADGE IDENTIFIER
+            - generic [ref=e21]: CLEARANCE LEVEL
+            - generic [ref=e22]: GSI-GEO-441
+            - generic [ref=e23]: Scientific Clearance Level 4
+            - generic [ref=e24]: DISASTER SECTOR
+            - generic [ref=e25]: ORGANIZATION
+            - generic [ref=e26]: Western Himalayas
+            - generic [ref=e27]: Geological Survey of India (GSI) - Northern Region
+            - button "Enter National Command Dashboard" [ref=e28]
+            - button "Switch Officer Role" [ref=e29]
+            - button "Log Out" [ref=e30]
+          - generic [ref=e31]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+          - generic [ref=e32]: 256-BIT AES ENCRYPTED
+          - generic [ref=e33]: •
+          - generic [ref=e34]: CERT-IN AUDITED
+          - generic [ref=e35]: •
+          - generic [ref=e36]: NIC DISASTER CLOUD

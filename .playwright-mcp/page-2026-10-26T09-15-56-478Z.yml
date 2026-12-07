@@ -1,0 +1,218 @@
+- generic [ref=f5e1]:
+  - generic [ref=f5e242]:
+    - complementary [ref=f5e243]:
+      - generic [ref=f5e244]:
+        - generic [ref=f5e245]:
+          - generic [ref=f5e246]: 🇮🇳
+          - generic [ref=f5e247]:
+            - heading "BHARAT-LENS" [level=1] [ref=f5e248]
+            - generic [ref=f5e249]: National Disaster System
+        - paragraph [ref=f5e250]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+      - navigation [ref=f5e251]:
+        - link "Dashboard" [ref=f5e252] [cursor=pointer]:
+          - /url: /
+        - link "Pan-India GIS Map" [ref=f5e259] [cursor=pointer]:
+          - /url: /risk-map
+        - link "AI Risk Prediction" [ref=f5e263] [cursor=pointer]:
+          - /url: /ai-prediction
+        - link "Early Warnings & Alerts" [ref=f5e277] [cursor=pointer]:
+          - /url: /alerts
+        - link "Field Incident Reports" [ref=f5e282] [cursor=pointer]:
+          - /url: /reports
+        - link "Geomorphic Analytics" [ref=f5e287] [cursor=pointer]:
+          - /url: /analytics
+        - link "System Architecture" [ref=f5e291] [cursor=pointer]:
+          - /url: /about
+        - link "Officer Command Portal" [ref=f5e295] [cursor=pointer]:
+          - /url: /login
+      - generic [ref=f5e301]:
+        - generic [ref=f5e302]: RS
+        - generic [ref=f5e303]:
+          - paragraph [ref=f5e304]: Dr. Rajeshwar Sharma
+          - paragraph [ref=f5e305]: GSI Geoscientist
+        - button "Sign Out" [ref=f5e307] [cursor=pointer]
+      - generic [ref=f5e312]:
+        - generic [ref=f5e313]:
+          - generic [ref=f5e314]: "Google Maps API:"
+          - generic [ref=f5e315]: Integrated
+        - generic [ref=f5e317]:
+          - generic [ref=f5e318]: "OpenWeatherMap:"
+          - generic [ref=f5e319]: Live Telemetry
+        - generic [ref=f5e321]:
+          - generic [ref=f5e322]: "Pan-India Stations:"
+          - generic [ref=f5e323]: 30+ Monitored
+    - generic [ref=f5e324]:
+      - generic [ref=f5e325]:
+        - generic [ref=f5e326]:
+          - generic [ref=f5e327]:
+            - generic [ref=f5e328]: CRITICAL NDMA ALERT
+            - generic [ref=f5e331]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+          - generic [ref=f5e332]:
+            - 'button "Sound Alert: OFF" [ref=f5e333] [cursor=pointer]'
+            - button "×" [ref=f5e339]
+        - banner [ref=f5e340]:
+          - generic [ref=f5e342]:
+            - generic [ref=f5e343]: 🇮🇳
+            - generic [ref=f5e344]:
+              - generic [ref=f5e345]:
+                - heading "BHARAT-LENS" [level=2] [ref=f5e346]
+                - generic [ref=f5e347]: National Disaster System
+              - paragraph [ref=f5e348]: National Landslide Early Warning & Geospatial Surveillance System • All-India Coverage
+          - generic [ref=f5e349]:
+            - combobox [ref=f5e354] [cursor=pointer]:
+              - option "🇮🇳 All India" [selected]
+              - option "🏔️ Western Himalayas"
+              - option "🌊 Western Ghats"
+              - option "🌲 North-East"
+              - option "⛰️ Eastern Ghats"
+            - button "Satellites Online" [ref=f5e355] [cursor=pointer]
+            - generic [ref=f5e361]:
+              - button "English" [active] [ref=f5e362] [cursor=pointer]
+              - generic [ref=f5e1876]:
+                - generic [ref=f5e1877]:
+                  - generic [ref=f5e1878]: Select Indian Language
+                  - generic [ref=f5e1879]: 11 Indic
+                - generic [ref=f5e1880]:
+                  - button "English Pan-India English" [ref=f5e1881] [cursor=pointer]:
+                    - generic [ref=f5e1882]:
+                      - generic [ref=f5e1883]: English
+                      - generic [ref=f5e1884]: Pan-India
+                    - generic [ref=f5e1885]: English
+                  - button "हिन्दी North / Central Hindi" [ref=f5e1886] [cursor=pointer]:
+                    - generic [ref=f5e1887]:
+                      - generic [ref=f5e1888]: हिन्दी
+                      - generic [ref=f5e1889]: North / Central
+                    - generic [ref=f5e1890]: Hindi
+                  - button "മലയാളം Kerala (W-Ghats) Malayalam" [ref=f5e1891] [cursor=pointer]:
+                    - generic [ref=f5e1892]:
+                      - generic [ref=f5e1893]: മലയാളം
+                      - generic [ref=f5e1894]: Kerala (W-Ghats)
+                    - generic [ref=f5e1895]: Malayalam
+                  - button "தமிழ் Tamil Nadu (Nilgiris) Tamil" [ref=f5e1896] [cursor=pointer]:
+                    - generic [ref=f5e1897]:
+                      - generic [ref=f5e1898]: தமிழ்
+                      - generic [ref=f5e1899]: Tamil Nadu (Nilgiris)
+                    - generic [ref=f5e1900]: Tamil
+                  - button "తెలుగు Andhra (E-Ghats) Telugu" [ref=f5e1901] [cursor=pointer]:
+                    - generic [ref=f5e1902]:
+                      - generic [ref=f5e1903]: తెలుగు
+                      - generic [ref=f5e1904]: Andhra (E-Ghats)
+                    - generic [ref=f5e1905]: Telugu
+                  - button "मराठी Maharashtra (Konkan) Marathi" [ref=f5e1906] [cursor=pointer]:
+                    - generic [ref=f5e1907]:
+                      - generic [ref=f5e1908]: मराठी
+                      - generic [ref=f5e1909]: Maharashtra (Konkan)
+                    - generic [ref=f5e1910]: Marathi
+                  - button "বাংলা Bengal & North-East Bengali" [ref=f5e1911] [cursor=pointer]:
+                    - generic [ref=f5e1912]:
+                      - generic [ref=f5e1913]: বাংলা
+                      - generic [ref=f5e1914]: Bengal & North-East
+                    - generic [ref=f5e1915]: Bengali
+                  - button "ಕನ್ನಡ Karnataka (W-Ghats) Kannada" [ref=f5e1916] [cursor=pointer]:
+                    - generic [ref=f5e1917]:
+                      - generic [ref=f5e1918]: ಕನ್ನಡ
+                      - generic [ref=f5e1919]: Karnataka (W-Ghats)
+                    - generic [ref=f5e1920]: Kannada
+                  - button "ગુજરાતી Gujarat Coast Gujarati" [ref=f5e1921] [cursor=pointer]:
+                    - generic [ref=f5e1922]:
+                      - generic [ref=f5e1923]: ગુજરાતી
+                      - generic [ref=f5e1924]: Gujarat Coast
+                    - generic [ref=f5e1925]: Gujarati
+                  - button "ਪੰਜਾਬੀ Punjab & Himalayas Punjabi" [ref=f5e1926] [cursor=pointer]:
+                    - generic [ref=f5e1927]:
+                      - generic [ref=f5e1928]: ਪੰਜਾਬੀ
+                      - generic [ref=f5e1929]: Punjab & Himalayas
+                    - generic [ref=f5e1930]: Punjabi
+                  - button "ଓଡ଼ିଆ Odisha (E-Ghats) Odia" [ref=f5e1931] [cursor=pointer]:
+                    - generic [ref=f5e1932]:
+                      - generic [ref=f5e1933]: ଓଡ଼ିଆ
+                      - generic [ref=f5e1934]: Odisha (E-Ghats)
+                    - generic [ref=f5e1935]: Odia
+                - generic [ref=f5e1936]:
+                  - generic [ref=f5e1937]: Sarvam Indic AI
+                  - generic [ref=f5e1941]: Mayura & Bulbul
+            - link "3 active alerts" [ref=f5e1267] [cursor=pointer]:
+              - /url: /alerts
+            - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f5e373] [cursor=pointer]:
+              - generic [ref=f5e374]: RS
+              - generic [ref=f5e375]:
+                - generic [ref=f5e376]: Dr. Rajeshwar Sharma
+                - generic [ref=f5e377]: GSI Geoscientist
+      - main [ref=f5e380]:
+        - generic [ref=f5e1758]:
+          - generic [ref=f5e1759]:
+            - generic [ref=f5e1760]: 🇮🇳 National Disaster Management Initiative • SIH 2026
+            - heading "About BHARAT-LENS" [level=1] [ref=f5e1761]
+            - paragraph [ref=f5e1762]: Pan-India Landslide Early Warning, Geotechnical Susceptibility Prediction & Geospatial Intelligence Architecture
+          - generic [ref=f5e1763]:
+            - generic [ref=f5e1764]:
+              - heading "The Pan-India Hazard Landscape" [level=2] [ref=f5e1770]
+              - paragraph [ref=f5e1771]: Over 12.6% of India's landmass (approx. 4.2 lakh sq. km) spanning 19 States and Union Territories is chronically prone to landslides. From catastrophic debris flows in Wayanad & Idukki to extreme slope subsidence in Joshimath and Ramban NH-44, vulnerable mountain communities face severe loss of life.
+            - generic [ref=f5e1772]:
+              - heading "Our Unified National Solution" [level=2] [ref=f5e1776]
+              - paragraph [ref=f5e1777]: BHARAT-LENS unifies satellite feeds, live meteorology, and geotechnical AI to deliver actionable early warnings before disaster strikes across all Indian mountain states.
+          - generic [ref=f5e1778]:
+            - heading "Integrated API Ecosystem & Engines" [level=2] [ref=f5e1783]
+            - paragraph [ref=f5e1784]: "The application seamlessly connects multiple live external cloud services and geospatial APIs configured in the environment:"
+            - generic [ref=f5e1785]:
+              - generic [ref=f5e1786]:
+                - generic [ref=f5e1787]: Google Maps API
+                - paragraph [ref=f5e1790]: Provides interactive Pan-India GIS rendering, terrain & hybrid satellite views, coordinate picking, georeferenced hazard markers, and dynamic route monitoring.
+              - generic [ref=f5e1791]:
+                - generic [ref=f5e1792]: OpenWeatherMap API
+                - paragraph [ref=f5e1795]: Supplies real-time meteorological telemetry and live radar precipitation tile overlays.
+              - generic [ref=f5e1796]:
+                - generic [ref=f5e1797]: GSI AI/ML Risk Model
+                - paragraph [ref=f5e1801]: Calculates dynamic susceptibility using Antecedent Precipitation Index, regolith pore-water saturation, and slope thresholds.
+              - generic [ref=f5e1802]:
+                - generic [ref=f5e1803]: ISRO Bhuvan & Broadcast
+                - paragraph [ref=f5e1808]: Integrates multi-layer topographic base tiles, Web Audio emergency sirens, and multi-language field advisories.
+          - heading "End-to-End System Architecture" [level=2] [ref=f5e1809]
+          - generic [ref=f5e1811]:
+            - generic [ref=f5e1812]:
+              - generic [ref=f5e1813]:
+                - generic [ref=f5e1816]: OpenWeatherMap API
+                - generic [ref=f5e1817]: Live precipitation & radar
+              - generic [ref=f5e1818]:
+                - generic [ref=f5e1821]: Google Maps API
+                - generic [ref=f5e1822]: Hybrid GIS & terrain DEM
+              - generic [ref=f5e1823]:
+                - generic [ref=f5e1826]: GSI Historical Data
+                - generic [ref=f5e1827]: 4.2L sq. km slide registry
+              - generic [ref=f5e1828]:
+                - generic [ref=f5e1833]: Crowdsourced Reports
+                - generic [ref=f5e1834]: Field officers & mobile GPS
+            - generic [ref=f5e1837]: Geospatial Data Pipeline & Antecedent Moisture Calculator
+            - generic [ref=f5e1840]:
+              - generic [ref=f5e1841]: Multi-Variate Heuristic ML Risk Engine
+              - generic [ref=f5e1842]: Rainfall Trigger (35%) + Soil Saturation (25%) + Slope Gradient (20%) + Altitude (10%) + History (10%)
+            - generic [ref=f5e1845]:
+              - generic [ref=f5e1846]: Pan-India GIS Command Map
+              - generic [ref=f5e1849]: NDRF & SDRF Broadcast Alerts
+          - heading "National Mountain Corridors Under Active Surveillance" [level=2] [ref=f5e1853]
+          - generic [ref=f5e1854]:
+            - generic [ref=f5e1855]:
+              - heading "Western Himalayas" [level=3] [ref=f5e1856]
+              - paragraph [ref=f5e1857]: Uttarakhand, Himachal, J&K
+              - generic [ref=f5e1858]:
+                - generic [ref=f5e1859]: "Monitored:"
+                - text: Joshimath, Kedarnath, Shimla, Ramban NH-44
+            - generic [ref=f5e1860]:
+              - heading "Western Ghats & Konkan" [level=3] [ref=f5e1861]
+              - paragraph [ref=f5e1862]: Kerala, Maharashtra, Karnataka, TN
+              - generic [ref=f5e1863]:
+                - generic [ref=f5e1864]: "Monitored:"
+                - text: Wayanad, Idukki, Irshalwadi, Kodagu, Ooty
+            - generic [ref=f5e1865]:
+              - heading "North-Eastern Region" [level=3] [ref=f5e1866]
+              - paragraph [ref=f5e1867]: Sikkim, WB, Assam, Meghalaya, Mizoram
+              - generic [ref=f5e1868]:
+                - generic [ref=f5e1869]: "Monitored:"
+                - text: Gangtok, Darjeeling, Aizawl, Shillong, Tupul
+            - generic [ref=f5e1870]:
+              - heading "Eastern Ghats & Central" [level=3] [ref=f5e1871]
+              - paragraph [ref=f5e1872]: Odisha, Andhra Pradesh
+              - generic [ref=f5e1873]:
+                - generic [ref=f5e1874]: "Monitored:"
+                - text: Koraput, Araku Valley, Ananthagiri Ghat
+  - generic [aria-hidden] [ref=f5e1757]: "20"

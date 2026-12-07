@@ -1,0 +1,172 @@
+- generic [ref=f15e3]:
+  - complementary [ref=f15e4]:
+    - generic [ref=f15e5]:
+      - generic [ref=f15e6]:
+        - generic [ref=f15e7]: 🇮🇳
+        - generic [ref=f15e8]:
+          - heading "भारत लेंस" [level=1] [ref=f15e9]
+          - generic [ref=f15e10]: राष्ट्रीय आपदा प्रणाली
+      - paragraph [ref=f15e11]: स्मार्ट इंडिया हैकाथॉन 2026 प्रोटोटाइप • जी.एस.आई. और एन.डी.एम.ए. संरेखण
+    - navigation [ref=f15e12]:
+      - link "डैशबोर्ड" [ref=f15e13] [cursor=pointer]:
+        - /url: /
+      - link "अखिल भारतीय जी.आई.एस. मानचित्र" [ref=f15e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "कृत्रिम बुद्धिमत्ता जोखिम पूर्वानुमान" [ref=f15e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "प्रारंभिक चेतावनियाँ और अलर्ट" [ref=f15e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "क्षेत्रीय घटना रिपोर्ट" [ref=f15e43] [cursor=pointer]:
+        - /url: /reports
+      - link "भू-आकृतिकी विश्लेषण" [ref=f15e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "प्रणाली संरचना" [ref=f15e52] [cursor=pointer]:
+        - /url: /about
+      - link "अधिकारी प्रोफ़ाइल" [ref=f15e56] [cursor=pointer]:
+        - /url: /login
+    - generic [ref=f15e62]:
+      - generic [ref=f15e63]: RS
+      - generic [ref=f15e64]:
+        - paragraph [ref=f15e65]: Dr. Rajeshwar Sharma
+        - paragraph [ref=f15e66]: GSI Geoscientist
+      - button "लॉग आउट करें" [ref=f15e68] [cursor=pointer]
+    - generic [ref=f15e73]:
+      - generic [ref=f15e74]:
+        - generic [ref=f15e75]: "Google Maps API:"
+        - generic [ref=f15e76]: एकीकृत
+      - generic [ref=f15e78]:
+        - generic [ref=f15e79]: "OpenWeatherMap:"
+        - generic [ref=f15e80]: प्रत्यक्ष टेलीमीटर
+      - generic [ref=f15e82]:
+        - generic [ref=f15e83]: सर्व-भारत स्थित स्टेशनः
+        - generic [ref=f15e84]: 30 से अधिक निगरानी
+  - generic [ref=f15e85]:
+    - generic [ref=f15e86]:
+      - generic [ref=f15e87]:
+        - generic [ref=f15e88]:
+          - generic [ref=f15e89]: गंभीर एन.डी.एम.ए. चेतावनी
+          - generic [ref=f15e92]: वायनाड, जोशीमठ और रामबन एन.एच.-44 गलियारों में ढलान विफलता का उच्च जोखिम बताया गया है। भारी वर्षा सक्रिय है।
+        - generic [ref=f15e93]:
+          - 'button "ध्वनि चेतावनी: OFF" [ref=f15e94] [cursor=pointer]'
+          - button "×" [ref=f15e100]
+      - banner [ref=f15e101]:
+        - generic [ref=f15e103]:
+          - generic [ref=f15e104]: 🇮🇳
+          - generic [ref=f15e105]:
+            - generic [ref=f15e106]:
+              - heading "भारत लेंस" [level=2] [ref=f15e107]
+              - generic [ref=f15e108]: राष्ट्रीय आपदा प्रणाली
+            - paragraph [ref=f15e109]: राष्ट्रीय भूस्खलन प्रारंभिक चेतावनी और भू-स्थानिक निगरानी प्रणाली • संपूर्ण भारत में कवरेज
+        - generic [ref=f15e110]:
+          - button "उपग्रह" [ref=f15e111] [cursor=pointer]
+          - button "हिन्दी" [ref=f15e118] [cursor=pointer]
+          - link "4 सक्रिय सूचना" [ref=f15e123] [cursor=pointer]:
+            - /url: /alerts
+          - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f15e129] [cursor=pointer]:
+            - generic [ref=f15e130]: RS
+            - generic [ref=f15e131]:
+              - generic [ref=f15e132]: Dr. Rajeshwar Sharma
+              - generic [ref=f15e133]: GSI Geoscientist
+    - main [ref=f15e136]:
+      - generic [ref=f15e138]:
+        - generic [ref=f15e139]:
+          - generic [ref=f15e140]:
+            - generic [ref=f15e141]:
+              - generic [ref=f15e142]: अखिल भारतीय जी.आई.एस. इंजन
+              - generic [ref=f15e143]: भारतीय भूवैज्ञानिक सर्वेक्षण (जी.एस.आई.) और ओ.डब्ल्यू.एम. लाइव टेलीमेट्री
+            - heading "राष्ट्रीय भूस्खलन जी.आई.एस. जोखिम मानचित्र" [level=1] [ref=f15e144]
+            - paragraph [ref=f15e145]: पश्चिमी हिमालय, पश्चिमी घाट और पूर्वोत्तर गलियारों में बहु-खतरों की अंतःक्रियात्मक बहु-स्थानिक निगरानी।
+          - generic [ref=f15e146]:
+            - generic [ref=f15e148]:
+              - textbox "खोज स्थान (उटी, मुन्नार, शिमला)..." [ref=f15e149]
+              - button "खोज" [ref=f15e151] [cursor=pointer]
+            - generic [ref=f15e152]:
+              - button "सब" [ref=f15e153]
+              - button "महत्वपूर्ण" [ref=f15e154]
+              - button "ऊंचा" [ref=f15e155]
+              - button "मध्यम" [ref=f15e156]
+        - generic [ref=f15e159]:
+          - generic:
+            - button "🇮🇳 All India" [ref=f15e163] [cursor=pointer]
+            - generic [ref=f15e167]:
+              - generic [ref=f15e168]:
+                - button "Google" [disabled] [ref=f15e169] [cursor=pointer]
+                - button "Satellite" [ref=f15e173] [cursor=pointer]
+              - button "Refresh Real-time OpenWeatherMap Telemetry" [disabled] [ref=f15e179] [cursor=pointer]
+          - generic [ref=f15e186]:
+            - generic:
+              - generic:
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button
+                - button [ref=f15e187] [cursor=pointer]
+                - button [ref=f15e191] [cursor=pointer]
+                - button [ref=f15e195] [cursor=pointer]
+                - button [ref=f15e199] [cursor=pointer]
+                - button [ref=f15e203] [cursor=pointer]
+                - button [ref=f15e207] [cursor=pointer]
+                - button [ref=f15e211] [cursor=pointer]
+                - button [ref=f15e215] [cursor=pointer]
+                - button [ref=f15e219] [cursor=pointer]
+                - button [ref=f15e223] [cursor=pointer]
+                - button [ref=f15e227] [cursor=pointer]
+                - button [ref=f15e231] [cursor=pointer]
+                - button [ref=f15e235] [cursor=pointer]
+                - button [ref=f15e239] [cursor=pointer]
+                - button [ref=f15e243] [cursor=pointer]
+                - button [ref=f15e247] [cursor=pointer]
+                - button [ref=f15e251] [cursor=pointer]
+                - button [ref=f15e255] [cursor=pointer]
+                - button [ref=f15e259] [cursor=pointer]
+                - button [ref=f15e263] [cursor=pointer]
+                - button [ref=f15e267] [cursor=pointer]
+                - button [ref=f15e271] [cursor=pointer]
+                - button [ref=f15e275] [cursor=pointer]
+                - button [ref=f15e279] [cursor=pointer]
+                - button [ref=f15e283] [cursor=pointer]
+                - button [ref=f15e287] [cursor=pointer]
+                - button [ref=f15e291] [cursor=pointer]
+                - button [ref=f15e295] [cursor=pointer]
+                - button [ref=f15e299] [cursor=pointer]
+                - button [ref=f15e303] [cursor=pointer]
+          - generic:
+            - generic [ref=f15e307]:
+              - generic "Critical Risk (>75%)" [ref=f15e308]: महत्वपूर्ण
+              - generic "High Risk (50-75%)" [ref=f15e311]: ऊंचा
+              - generic "Moderate Risk (25-50%)" [ref=f15e314]: मध्यम
+              - generic "Low Risk (<25%)" [ref=f15e317]: नीचा
+            - generic [ref=f15e320]:
+              - generic [ref=f15e321]: "रडार:"
+              - button "वर्षा" [ref=f15e322] [cursor=pointer]
+              - button "Toggle Cloud Satellite Layer" [ref=f15e326] [cursor=pointer]
+              - button "Toggle Wind Vector Layer" [ref=f15e329] [cursor=pointer]
+              - button "Toggle ISRO Bhuvan / Topographic Base Map" [ref=f15e334] [cursor=pointer]
+              - button "Toggle IMD High-Resolution Doppler Radar Reflectivity" [ref=f15e337] [cursor=pointer]
+              - 'button "Weather Particle Animation: On" [ref=f15e342] [cursor=pointer]'

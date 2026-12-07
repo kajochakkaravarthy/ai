@@ -1,0 +1,288 @@
+- generic [ref=f49e3]:
+  - complementary [ref=f49e4]:
+    - generic [ref=f49e5]:
+      - generic [ref=f49e6]:
+        - generic [ref=f49e7]: 🇮🇳
+        - generic [ref=f49e8]:
+          - heading "BHARAT-LENS" [level=1] [ref=f49e9]
+          - generic [ref=f49e10]: National Disaster System
+      - paragraph [ref=f49e11]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+    - navigation [ref=f49e12]:
+      - link "Dashboard" [ref=f49e13] [cursor=pointer]:
+        - /url: /
+      - link "Pan-India GIS Map" [ref=f49e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Risk Prediction" [ref=f49e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Early Warnings & Alerts" [ref=f49e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Incident Reports" [ref=f49e43] [cursor=pointer]:
+        - /url: /reports
+      - link "Geomorphic Analytics" [ref=f49e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "System Architecture" [ref=f49e52] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f49e57]:
+      - generic [ref=f49e58]:
+        - generic [ref=f49e59]: "Google Maps API:"
+        - generic [ref=f49e60]: Integrated
+      - generic [ref=f49e62]:
+        - generic [ref=f49e63]: "OpenWeatherMap:"
+        - generic [ref=f49e64]: Live Telemetry
+      - generic [ref=f49e66]:
+        - generic [ref=f49e67]: "Pan-India Stations:"
+        - generic [ref=f49e68]: 30+ Monitored
+  - generic [ref=f49e69]:
+    - generic [ref=f49e70]:
+      - generic [ref=f49e71]:
+        - generic [ref=f49e72]:
+          - generic [ref=f49e73]: CRITICAL NDMA ALERT
+          - generic [ref=f49e76]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+        - generic [ref=f49e77]:
+          - 'button "Sound Alert: OFF" [ref=f49e78] [cursor=pointer]'
+          - button "×" [ref=f49e84]
+      - banner [ref=f49e85]:
+        - generic [ref=f49e87]:
+          - generic [ref=f49e88]: 🇮🇳
+          - generic [ref=f49e89]:
+            - generic [ref=f49e90]:
+              - heading "BHARAT-LENS" [level=2] [ref=f49e91]
+              - generic [ref=f49e92]: National Disaster System
+            - paragraph [ref=f49e93]: National Landslide Early Warning & Geospatial Surveillance System • All-India Coverage
+        - generic [ref=f49e94]:
+          - combobox [ref=f49e99] [cursor=pointer]:
+            - option "🇮🇳 All India" [selected]
+            - option "🏔️ Western Himalayas"
+            - option "🌊 Western Ghats"
+            - option "🌲 North-East"
+            - option "⛰️ Eastern Ghats"
+          - button "Satellites Online" [ref=f49e100] [cursor=pointer]
+          - generic [ref=f49e106]:
+            - button "English" [active] [ref=f49e107] [cursor=pointer]
+            - generic [ref=f49e653]:
+              - generic [ref=f49e654]:
+                - generic [ref=f49e655]: Select Indian Language
+                - generic [ref=f49e656]: 11 Indic
+              - generic [ref=f49e657]:
+                - button "English Pan-India English" [ref=f49e658] [cursor=pointer]:
+                  - generic [ref=f49e659]:
+                    - generic [ref=f49e660]: English
+                    - generic [ref=f49e661]: Pan-India
+                  - generic [ref=f49e662]: English
+                - button "हिन्दी North / Central Hindi" [ref=f49e663] [cursor=pointer]:
+                  - generic [ref=f49e664]:
+                    - generic [ref=f49e665]: हिन्दी
+                    - generic [ref=f49e666]: North / Central
+                  - generic [ref=f49e667]: Hindi
+                - button "മലയാളം Kerala (W-Ghats) Malayalam" [ref=f49e668] [cursor=pointer]:
+                  - generic [ref=f49e669]:
+                    - generic [ref=f49e670]: മലയാളം
+                    - generic [ref=f49e671]: Kerala (W-Ghats)
+                  - generic [ref=f49e672]: Malayalam
+                - button "தமிழ் Tamil Nadu (Nilgiris) Tamil" [ref=f49e673] [cursor=pointer]:
+                  - generic [ref=f49e674]:
+                    - generic [ref=f49e675]: தமிழ்
+                    - generic [ref=f49e676]: Tamil Nadu (Nilgiris)
+                  - generic [ref=f49e677]: Tamil
+                - button "తెలుగు Andhra (E-Ghats) Telugu" [ref=f49e678] [cursor=pointer]:
+                  - generic [ref=f49e679]:
+                    - generic [ref=f49e680]: తెలుగు
+                    - generic [ref=f49e681]: Andhra (E-Ghats)
+                  - generic [ref=f49e682]: Telugu
+                - button "मराठी Maharashtra (Konkan) Marathi" [ref=f49e683] [cursor=pointer]:
+                  - generic [ref=f49e684]:
+                    - generic [ref=f49e685]: मराठी
+                    - generic [ref=f49e686]: Maharashtra (Konkan)
+                  - generic [ref=f49e687]: Marathi
+                - button "বাংলা Bengal & North-East Bengali" [ref=f49e688] [cursor=pointer]:
+                  - generic [ref=f49e689]:
+                    - generic [ref=f49e690]: বাংলা
+                    - generic [ref=f49e691]: Bengal & North-East
+                  - generic [ref=f49e692]: Bengali
+                - button "ಕನ್ನಡ Karnataka (W-Ghats) Kannada" [ref=f49e693] [cursor=pointer]:
+                  - generic [ref=f49e694]:
+                    - generic [ref=f49e695]: ಕನ್ನಡ
+                    - generic [ref=f49e696]: Karnataka (W-Ghats)
+                  - generic [ref=f49e697]: Kannada
+                - button "ગુજરાતી Gujarat Coast Gujarati" [ref=f49e698] [cursor=pointer]:
+                  - generic [ref=f49e699]:
+                    - generic [ref=f49e700]: ગુજરાતી
+                    - generic [ref=f49e701]: Gujarat Coast
+                  - generic [ref=f49e702]: Gujarati
+                - button "ਪੰਜਾਬੀ Punjab & Himalayas Punjabi" [ref=f49e703] [cursor=pointer]:
+                  - generic [ref=f49e704]:
+                    - generic [ref=f49e705]: ਪੰਜਾਬੀ
+                    - generic [ref=f49e706]: Punjab & Himalayas
+                  - generic [ref=f49e707]: Punjabi
+                - button "ଓଡ଼ିଆ Odisha (E-Ghats) Odia" [ref=f49e708] [cursor=pointer]:
+                  - generic [ref=f49e709]:
+                    - generic [ref=f49e710]: ଓଡ଼ିଆ
+                    - generic [ref=f49e711]: Odisha (E-Ghats)
+                  - generic [ref=f49e712]: Odia
+              - generic [ref=f49e713]:
+                - generic [ref=f49e714]: Sarvam Indic AI
+                - generic [ref=f49e718]: Mayura & Bulbul
+          - link "4 active alerts" [ref=f49e112] [cursor=pointer]:
+            - /url: /alerts
+    - main [ref=f49e117]:
+      - generic [ref=f49e119]:
+        - generic [ref=f49e120]:
+          - generic [ref=f49e121]:
+            - generic [ref=f49e122]:
+              - generic [ref=f49e123]: National Landslide Early Warning
+              - generic [ref=f49e124]: Geological Survey of India & NDMA Integrated Command
+            - heading "Pan-India Disaster Risk Monitoring Dashboard" [level=1] [ref=f49e125]
+            - paragraph [ref=f49e126]: Live multi-sensor geotechnical and OpenWeatherMap satellite surveillance across high-vulnerability hill corridors.
+          - button "Report Incident" [ref=f49e128] [cursor=pointer]
+        - generic [ref=f49e131]:
+          - button "🇮🇳 All India" [ref=f49e132] [cursor=pointer]
+          - button "🏔️ Western Himalayas" [ref=f49e133] [cursor=pointer]
+          - button "🌊 Western Ghats" [ref=f49e134] [cursor=pointer]
+          - button "🌲 North-East" [ref=f49e135] [cursor=pointer]
+          - button "⛰️ Eastern Ghats" [ref=f49e136] [cursor=pointer]
+        - generic [ref=f49e137]:
+          - generic [ref=f49e138]:
+            - heading "Critical & High Risk" [level=3] [ref=f49e140]
+            - generic [ref=f49e144]: "25"
+            - paragraph [ref=f49e145]: 9 Critical hotspots
+          - generic [ref=f49e146]:
+            - heading "Active Alerts" [level=3] [ref=f49e148]
+            - generic [ref=f49e154]: "4"
+            - paragraph [ref=f49e155]: Real-time threshold breaches
+          - generic [ref=f49e156]:
+            - heading "Field Incidents" [level=3] [ref=f49e158]
+            - generic [ref=f49e165]: "6"
+            - paragraph [ref=f49e166]: Citizens & Field Officers
+          - generic [ref=f49e167]:
+            - heading "Blocked Corridors" [level=3] [ref=f49e169]
+            - generic [ref=f49e173]: "8"
+            - paragraph [ref=f49e174]: Immediate clearance req.
+          - generic [ref=f49e175]:
+            - heading "Monitored Stations" [level=3] [ref=f49e177]
+            - generic [ref=f49e181]: "30"
+            - paragraph [ref=f49e182]: Telemetry sensors active
+        - generic [ref=f49e183]:
+          - generic [ref=f49e184]:
+            - generic [ref=f49e185]:
+              - generic [ref=f49e186]:
+                - heading "Pan-India Geospatial Risk Surveillance" [level=3] [ref=f49e187]
+                - generic [ref=f49e188]: All India
+              - link "Full Screen GIS →" [ref=f49e189] [cursor=pointer]:
+                - /url: /risk-map
+            - generic [ref=f49e191]:
+              - generic:
+                - button "🇮🇳 All India" [ref=f49e195] [cursor=pointer]
+                - generic [ref=f49e199]:
+                  - generic [ref=f49e200]:
+                    - button "Google" [ref=f49e201] [cursor=pointer]
+                    - button "Satellite" [ref=f49e205] [cursor=pointer]
+                  - button "Refresh Real-time OpenWeatherMap Telemetry" [ref=f49e211] [cursor=pointer]
+              - generic [ref=f49e418]:
+                - generic:
+                  - button "Keyboard shortcuts"
+                - region "Map" [ref=f49e419]
+                - generic [ref=f49e420]:
+                  - generic [ref=f49e578]:
+                    - generic:
+                      - generic:
+                        - button [ref=f49e580] [cursor=pointer]
+                        - button [ref=f49e581] [cursor=pointer]
+                        - button [ref=f49e582] [cursor=pointer]
+                        - button [ref=f49e583] [cursor=pointer]
+                        - button [ref=f49e584] [cursor=pointer]
+                        - button [ref=f49e585] [cursor=pointer]
+                        - button [ref=f49e586] [cursor=pointer]
+                        - button [ref=f49e587] [cursor=pointer]
+                        - button [ref=f49e588] [cursor=pointer]
+                        - button [ref=f49e589] [cursor=pointer]
+                        - button [ref=f49e590] [cursor=pointer]
+                        - button [ref=f49e591] [cursor=pointer]
+                        - button [ref=f49e592] [cursor=pointer]
+                        - button [ref=f49e593] [cursor=pointer]
+                        - button [ref=f49e594] [cursor=pointer]
+                        - button [ref=f49e595] [cursor=pointer]
+                        - button [ref=f49e596] [cursor=pointer]
+                        - button [ref=f49e597] [cursor=pointer]
+                        - button [ref=f49e598] [cursor=pointer]
+                        - button [ref=f49e599] [cursor=pointer]
+                        - button [ref=f49e600] [cursor=pointer]
+                        - button [ref=f49e601] [cursor=pointer]
+                        - button [ref=f49e602] [cursor=pointer]
+                        - button [ref=f49e603] [cursor=pointer]
+                        - button [ref=f49e604] [cursor=pointer]
+                        - button [ref=f49e605] [cursor=pointer]
+                        - button [ref=f49e606] [cursor=pointer]
+                        - button [ref=f49e607] [cursor=pointer]
+                        - button [ref=f49e608] [cursor=pointer]
+                        - button [ref=f49e609] [cursor=pointer]
+                  - iframe [aria-hidden] [ref=f49e610]
+                  - link "Open this area in Google Maps (opens a new window)" [ref=f49e612] [cursor=pointer]:
+                    - /url: https://maps.google.com/maps?ll=22.5937,78.9629&z=5&t=h&hl=en&gl=US&mapclient=apiv3
+                    - img "Google" [ref=f49e614]
+                  - generic [ref=f49e615]:
+                    - button "Keyboard shortcuts" [ref=f49e621] [cursor=pointer]
+                    - generic [ref=f49e622]: Map data ©2026 Google Imagery ©2026 NASA
+                    - link "Terms (opens in new tab)" [ref=f49e631] [cursor=pointer]:
+                      - /url: https://www.google.com/intl/en_US/help/terms_maps.html
+                      - text: Terms
+              - generic:
+                - generic [ref=f49e339]:
+                  - generic "Critical Risk (>75%)" [ref=f49e340]: Crit
+                  - generic "High Risk (50-75%)" [ref=f49e343]: High
+                  - generic "Moderate Risk (25-50%)" [ref=f49e346]: Mod
+                  - generic "Low Risk (<25%)" [ref=f49e349]: Low
+                - generic [ref=f49e352]:
+                  - button "Rain" [ref=f49e353] [cursor=pointer]
+                  - button "Toggle Cloud Satellite Layer" [ref=f49e357] [cursor=pointer]
+                  - button "Toggle Wind Vector Layer" [ref=f49e360] [cursor=pointer]
+                  - button "Toggle ISRO Bhuvan / Topographic Base Map" [ref=f49e365] [cursor=pointer]
+                  - button "Toggle IMD High-Resolution Doppler Radar Reflectivity" [ref=f49e368] [cursor=pointer]
+                  - 'button "Weather Particle Animation: On" [ref=f49e373] [cursor=pointer]'
+          - generic [ref=f49e377]:
+            - generic [ref=f49e378]:
+              - generic [ref=f49e380]:
+                - heading "Live Weather Feed (OpenWeatherMap)" [level=3] [ref=f49e381]
+                - text: Direct satellite sensor feed
+              - generic [ref=f49e390]:
+                - button "Wayanad" [ref=f49e391] [cursor=pointer]
+                - button "Joshimath" [ref=f49e392] [cursor=pointer]
+                - button "Shimla" [ref=f49e393] [cursor=pointer]
+                - button "Gangtok" [ref=f49e394] [cursor=pointer]
+                - button "Ramban" [ref=f49e395] [cursor=pointer]
+              - generic [ref=f49e396]:
+                - generic [ref=f49e632]:
+                  - generic [ref=f49e633]:
+                    - generic [ref=f49e634]: Kalpatta, IN
+                    - generic [ref=f49e635]: 30°C
+                    - text: few clouds
+                  - generic [ref=f49e636]:
+                    - generic [ref=f49e637]: Rainfall Telemetry
+                    - text: Trace rain
+                - generic [ref=f49e638]:
+                  - generic [ref=f49e639]:
+                    - generic [ref=f49e640]: Humidity
+                    - generic [ref=f49e644]: 44%
+                  - generic [ref=f49e645]:
+                    - generic [ref=f49e646]: Wind
+                    - generic [ref=f49e651]: 0.56 m/s
+            - generic [ref=f49e397]:
+              - generic [ref=f49e398]:
+                - heading "Critical Warning Feed" [level=3] [ref=f49e399]
+                - link "View All (6)" [ref=f49e400] [cursor=pointer]:
+                  - /url: /alerts
+              - generic [ref=f49e401]:
+                - generic [ref=f49e402]:
+                  - generic [ref=f49e403]:
+                    - generic [ref=f49e404]: Western Ghats • Critical
+                    - generic [ref=f49e405]: 4 minutes ago
+                  - paragraph [ref=f49e406]: Precipitation threshold >200mm breached + severe saturated regolith slope failure warning.
+                - generic [ref=f49e407]:
+                  - generic [ref=f49e408]:
+                    - generic [ref=f49e409]: Western Himalayas • Critical
+                    - generic [ref=f49e410]: 12 minutes ago
+                  - paragraph [ref=f49e411]: Active ground subsidence combined with continuous monsoon downpour accelerating fissures.
+                - generic [ref=f49e412]:
+                  - generic [ref=f49e413]:
+                    - generic [ref=f49e414]: Western Himalayas • Critical
+                    - generic [ref=f49e415]: 20 minutes ago
+                  - paragraph [ref=f49e416]: Shooting stones and massive mud debris avalanche blocking NH-44 at Panthyal.

@@ -1,0 +1,131 @@
+- generic [ref=f2e3]:
+  - complementary [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - generic [ref=f2e6]:
+        - generic [ref=f2e7]: 🇮🇳
+        - generic [ref=f2e8]:
+          - heading "BHARAT-LENS" [level=1] [ref=f2e9]
+          - generic [ref=f2e10]: Pan-India Disaster Platform
+      - paragraph [ref=f2e11]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+    - navigation [ref=f2e12]:
+      - link "Dashboard" [ref=f2e13] [cursor=pointer]:
+        - /url: /
+      - link "Pan-India GIS Map" [ref=f2e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "AI Risk Prediction" [ref=f2e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "Early Warnings & Alerts" [ref=f2e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "Field Incident Reports" [ref=f2e43] [cursor=pointer]:
+        - /url: /reports
+      - link "Geomorphic Analytics" [ref=f2e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "System Architecture" [ref=f2e52] [cursor=pointer]:
+        - /url: /about
+    - generic [ref=f2e57]:
+      - generic [ref=f2e58]:
+        - generic [ref=f2e59]: "Google Maps API:"
+        - generic [ref=f2e60]: Integrated
+      - generic [ref=f2e62]:
+        - generic [ref=f2e63]: "OpenWeatherMap:"
+        - generic [ref=f2e64]: Live Telemetry
+      - generic [ref=f2e66]:
+        - generic [ref=f2e67]: "Pan-India Stations:"
+        - generic [ref=f2e68]: 30+ Monitored
+  - generic [ref=f2e69]:
+    - banner [ref=f2e70]:
+      - generic [ref=f2e72]:
+        - generic [ref=f2e73]: 🇮🇳
+        - generic [ref=f2e74]:
+          - generic [ref=f2e75]:
+            - heading "BHARAT-LENS" [level=2] [ref=f2e76]
+            - generic [ref=f2e77]: National Disaster System
+          - paragraph [ref=f2e78]: National Landslide Early Warning & Geospatial Surveillance System • All-India Coverage
+      - generic [ref=f2e79]:
+        - combobox [ref=f2e84] [cursor=pointer]:
+          - option "🇮🇳 Pan-India" [selected]
+          - option "🏔️ Western Himalayas"
+          - option "🌊 Western Ghats"
+          - option "🌲 North-East"
+          - option "⛰️ Eastern Ghats"
+        - button "Satellites Online" [ref=f2e85]
+        - button "English" [ref=f2e92]
+        - link "4 active alerts" [ref=f2e97] [cursor=pointer]:
+          - /url: /alerts
+    - main [ref=f2e102]:
+      - generic [ref=f2e104]:
+        - generic [ref=f2e105]:
+          - generic [ref=f2e106]:
+            - generic [ref=f2e107]: Neural Risk Inference Engine
+            - generic [ref=f2e108]: Trained on Geological Survey of India (GSI) & IMD Threshold Curves
+          - heading "Pan-India AI Landslide Risk Prediction" [level=1] [ref=f2e109]
+          - paragraph [ref=f2e122]: Ingest real-time OpenWeatherMap atmospheric parameters, slope angle, altitude, and historical events to compute slope failure susceptibility anywhere in India.
+        - generic [ref=f2e123]:
+          - generic [ref=f2e124]: "Quick-Select High Hazard Hotspots Across India:"
+          - generic [ref=f2e128]:
+            - button "Wayanad (Western)" [ref=f2e129]:
+              - generic [ref=f2e130]: Wayanad
+              - generic [ref=f2e131]: (Western)
+            - button "Joshimath (Western)" [ref=f2e132]:
+              - generic [ref=f2e133]: Joshimath
+              - generic [ref=f2e134]: (Western)
+            - button "Shimla (Western)" [ref=f2e135]:
+              - generic [ref=f2e136]: Shimla
+              - generic [ref=f2e137]: (Western)
+            - button "Ramban (NH-44) (Western)" [ref=f2e138]:
+              - generic [ref=f2e139]: Ramban (NH-44)
+              - generic [ref=f2e140]: (Western)
+            - button "Munnar (Idukki) (Western)" [ref=f2e141]:
+              - generic [ref=f2e142]: Munnar (Idukki)
+              - generic [ref=f2e143]: (Western)
+            - button "Gangtok (North-East)" [ref=f2e144]:
+              - generic [ref=f2e145]: Gangtok
+              - generic [ref=f2e146]: (North-East)
+            - button "Darjeeling (North-East)" [ref=f2e147]:
+              - generic [ref=f2e148]: Darjeeling
+              - generic [ref=f2e149]: (North-East)
+            - button "Raigad (Irshalwadi) (Western)" [ref=f2e150]:
+              - generic [ref=f2e151]: Raigad (Irshalwadi)
+              - generic [ref=f2e152]: (Western)
+            - button "Aizawl (North-East)" [ref=f2e153]:
+              - generic [ref=f2e154]: Aizawl
+              - generic [ref=f2e155]: (North-East)
+            - button "Nilgiris (Ooty) (Western)" [ref=f2e156]:
+              - generic [ref=f2e157]: Nilgiris (Ooty)
+              - generic [ref=f2e158]: (Western)
+        - generic [ref=f2e159]:
+          - generic [ref=f2e160]:
+            - heading "Environmental & Geotechnical Inputs Step 1 of 2" [level=2] [ref=f2e161]:
+              - generic [ref=f2e162]: Environmental & Geotechnical Inputs
+              - generic [ref=f2e163]: Step 1 of 2
+            - generic [ref=f2e164]:
+              - generic [ref=f2e165]:
+                - generic [ref=f2e166]: Indian District / Hill Station Name
+                - generic [ref=f2e167]:
+                  - textbox "e.g. Joshimath, Wayanad, Shimla, Darjeeling" [ref=f2e172]: Wayanad, Kerala
+                  - button "Fetch Live OWM Weather" [ref=f2e173]
+              - generic [ref=f2e177]:
+                - generic [ref=f2e178]:
+                  - generic [ref=f2e179]: Observed 24h Rain (mm)
+                  - spinbutton [ref=f2e180]: "165"
+                - generic [ref=f2e181]:
+                  - generic [ref=f2e182]: Forecast Rain (next 24h mm)
+                  - spinbutton [ref=f2e183]: "45"
+              - generic [ref=f2e184]:
+                - generic [ref=f2e185]:
+                  - generic [ref=f2e186]: Soil Saturation (%)
+                  - spinbutton [ref=f2e187]: "84"
+                - generic [ref=f2e188]:
+                  - generic [ref=f2e189]: Slope Gradient (degrees)
+                  - spinbutton [ref=f2e190]: "41"
+              - generic [ref=f2e191]:
+                - generic [ref=f2e192]:
+                  - generic [ref=f2e193]: Elevation (m MSL)
+                  - spinbutton [ref=f2e194]: "780"
+                - generic [ref=f2e195]:
+                  - generic [ref=f2e196]: Historical Slide Events
+                  - spinbutton [ref=f2e197]: "18"
+              - button "Running Geotechnical ML Model..." [disabled] [ref=f2e209]
+          - generic [ref=f2e211]:
+            - heading "Computing Factor Susceptibility..." [level=3] [ref=f2e227]
+            - paragraph [ref=f2e228]: Cross-referencing soil pore pressure & rainfall thresholds

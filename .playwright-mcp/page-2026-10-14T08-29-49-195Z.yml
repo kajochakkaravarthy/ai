@@ -1,0 +1,187 @@
+- generic [ref=f6e3]:
+  - complementary [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - generic [ref=f6e6]:
+        - generic [ref=f6e7]: 🇮🇳
+        - generic [ref=f6e8]:
+          - heading "भारत लेंस" [level=1] [ref=f6e9]
+          - generic [ref=f6e10]: राष्ट्रीय आपदा प्रणाली
+      - paragraph [ref=f6e11]: स्मार्ट इंडिया हैकाथॉन 2026 प्रोटोटाइप • जी.एस.आई. और एन.डी.एम.ए. संरेखण
+    - navigation [ref=f6e12]:
+      - link "डैशबोर्ड" [ref=f6e13] [cursor=pointer]:
+        - /url: /
+      - link "अखिल भारतीय जी.आई.एस. मानचित्र" [ref=f6e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "कृत्रिम बुद्धिमत्ता जोखिम पूर्वानुमान" [ref=f6e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "प्रारंभिक चेतावनियाँ और अलर्ट" [ref=f6e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "क्षेत्रीय घटना रिपोर्ट" [ref=f6e43] [cursor=pointer]:
+        - /url: /reports
+      - link "भू-आकृतिकी विश्लेषण" [ref=f6e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "प्रणाली संरचना" [ref=f6e52] [cursor=pointer]:
+        - /url: /about
+      - link "अधिकारी प्रोफ़ाइल" [ref=f6e56] [cursor=pointer]:
+        - /url: /login
+    - generic [ref=f6e62]:
+      - generic [ref=f6e63]: RS
+      - generic [ref=f6e64]:
+        - paragraph [ref=f6e65]: Dr. Rajeshwar Sharma
+        - paragraph [ref=f6e66]: GSI Geoscientist
+      - button "लॉग आउट करें" [ref=f6e68] [cursor=pointer]
+    - generic [ref=f6e73]:
+      - generic [ref=f6e74]:
+        - generic [ref=f6e75]: "Google Maps API:"
+        - generic [ref=f6e76]: एकीकृत
+      - generic [ref=f6e78]:
+        - generic [ref=f6e79]: "OpenWeatherMap:"
+        - generic [ref=f6e80]: प्रत्यक्ष टेलीमीटर
+      - generic [ref=f6e82]:
+        - generic [ref=f6e83]: सर्व-भारत स्थित स्टेशनः
+        - generic [ref=f6e84]: 30 से अधिक निगरानी
+  - generic [ref=f6e85]:
+    - generic [ref=f6e86]:
+      - generic [ref=f6e87]:
+        - generic [ref=f6e88]:
+          - generic [ref=f6e89]: गंभीर एन.डी.एम.ए. चेतावनी
+          - generic [ref=f6e92]: वायनाड, जोशीमठ और रामबन एन.एच.-44 गलियारों में ढलान विफलता का उच्च जोखिम बताया गया है। भारी वर्षा सक्रिय है।
+        - generic [ref=f6e93]:
+          - 'button "ध्वनि चेतावनी: OFF" [ref=f6e94] [cursor=pointer]'
+          - button "×" [ref=f6e100]
+      - banner [ref=f6e101]:
+        - generic [ref=f6e103]:
+          - generic [ref=f6e104]: 🇮🇳
+          - generic [ref=f6e105]:
+            - generic [ref=f6e106]:
+              - heading "भारत लेंस" [level=2] [ref=f6e107]
+              - generic [ref=f6e108]: राष्ट्रीय आपदा प्रणाली
+            - paragraph [ref=f6e109]: राष्ट्रीय भूस्खलन प्रारंभिक चेतावनी और भू-स्थानिक निगरानी प्रणाली • संपूर्ण भारत में कवरेज
+        - generic [ref=f6e110]:
+          - button "उपग्रह" [ref=f6e111] [cursor=pointer]
+          - button "हिन्दी" [ref=f6e118] [cursor=pointer]
+          - link "4 सक्रिय सूचना" [ref=f6e123] [cursor=pointer]:
+            - /url: /alerts
+          - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f6e129] [cursor=pointer]:
+            - generic [ref=f6e130]: RS
+            - generic [ref=f6e131]:
+              - generic [ref=f6e132]: Dr. Rajeshwar Sharma
+              - generic [ref=f6e133]: GSI Geoscientist
+    - main [ref=f6e136]:
+      - generic [ref=f6e138]:
+        - generic [ref=f6e139]:
+          - generic [ref=f6e140]:
+            - generic [ref=f6e141]: Crowdsourced & Tactical Verification
+            - heading "अखिल भारतीय क्षेत्र घटना रिपोर्ट" [level=1] [ref=f6e143]
+            - paragraph [ref=f6e147]: क्षेत्र अधिकारियों और नागरिकों द्वारा प्रस्तुत जियोटैग किए गए ढलान की गति, सड़क में कटौती और मलबे के हिमस्खलन।
+          - generic [ref=f6e148]:
+            - button "Export Reports (CSV)" [ref=f6e149] [cursor=pointer]
+            - button "Generate NDMA Brief" [ref=f6e154] [cursor=pointer]
+            - button "फ़ाइल न्यू फ़ील्ड रिपोर्ट" [ref=f6e159] [cursor=pointer]
+        - generic [ref=f6e162]:
+          - generic [ref=f6e163]:
+            - generic [ref=f6e164]:
+              - button "सब" [ref=f6e167] [cursor=pointer]
+              - button "Landslide" [ref=f6e168] [cursor=pointer]
+              - button "Road Blockage" [ref=f6e169] [cursor=pointer]
+              - button "Slope Crack" [ref=f6e170] [cursor=pointer]
+              - button "Rockfall" [ref=f6e171] [cursor=pointer]
+              - button "Flood" [ref=f6e172] [cursor=pointer]
+              - button "महत्वपूर्ण" [ref=f6e173] [cursor=pointer]
+            - generic [ref=f6e174]:
+              - generic [ref=f6e175]: "Region:"
+              - combobox [ref=f6e176] [cursor=pointer]:
+                - option "🇮🇳 अखिल भारतीय" [selected]
+                - option "🏔️ पश्चिमी हिमालय"
+                - option "🌊 पश्चिमी घाट"
+                - option "🌲 उत्तर-पूर्व"
+          - table [ref=f6e178]:
+            - rowgroup [ref=f6e179]:
+              - row [ref=f6e180]:
+                - columnheader "Report ID" [ref=f6e181]
+                - columnheader "Location & Sector" [ref=f6e182]
+                - columnheader "Region & State" [ref=f6e183]
+                - columnheader "Hazard Type" [ref=f6e184]
+                - columnheader "Severity" [ref=f6e185]
+                - columnheader "Reporter" [ref=f6e186]
+                - columnheader "Time" [ref=f6e187]
+                - columnheader "NDRF Status" [ref=f6e188]
+            - rowgroup [ref=f6e189]:
+              - row [ref=f6e190]:
+                - cell "RPT-006" [ref=f6e191]
+                - 'cell "Munnar Gap Road NH-85 Hairpin 4 GPS: Auto-tagged via GIS" [ref=f6e192]':
+                  - generic [ref=f6e193]: Munnar Gap Road NH-85 Hairpin 4
+                  - generic [ref=f6e194]: "GPS: Auto-tagged via GIS"
+                - cell "Western Himalayas Uttarakhand" [ref=f6e195]:
+                  - text: Western Himalayas
+                  - generic [ref=f6e196]: Uttarakhand
+                - cell "Landslide" [ref=f6e197]
+                - cell "High" [ref=f6e198]
+                - cell "Citizen Volunteer / Field Unit" [ref=f6e199]
+                - cell "11:04 AM" [ref=f6e200]
+                - cell "Verified" [ref=f6e201]
+              - row [ref=f6e204]:
+                - cell "RPT-001" [ref=f6e205]
+                - 'cell "Wayanad, Meppadi-Chooralmala Bridge Point GPS: 11.5543, 76.1340" [ref=f6e206]':
+                  - generic [ref=f6e207]: Wayanad, Meppadi-Chooralmala Bridge Point
+                  - generic [ref=f6e208]: "GPS: 11.5543, 76.1340"
+                - cell "Western Ghats Kerala" [ref=f6e209]:
+                  - text: Western Ghats
+                  - generic [ref=f6e210]: Kerala
+                - cell "Landslide" [ref=f6e211]
+                - cell "Critical" [ref=f6e212]
+                - cell "Disaster Management Officer" [ref=f6e213]
+                - cell "11:15 AM" [ref=f6e214]
+                - cell "Verified" [ref=f6e215]
+              - row [ref=f6e218]:
+                - cell "RPT-002" [ref=f6e219]
+                - 'cell "Joshimath, Sunil Ward Crack Zone GPS: 30.5526, 79.5630" [ref=f6e220]':
+                  - generic [ref=f6e221]: Joshimath, Sunil Ward Crack Zone
+                  - generic [ref=f6e222]: "GPS: 30.5526, 79.5630"
+                - cell "Western Himalayas Uttarakhand" [ref=f6e223]:
+                  - text: Western Himalayas
+                  - generic [ref=f6e224]: Uttarakhand
+                - cell "Slope Crack" [ref=f6e225]
+                - cell "Critical" [ref=f6e226]
+                - cell "GSI Field Geologist" [ref=f6e227]
+                - cell "10:42 AM" [ref=f6e228]
+                - cell "Verified" [ref=f6e229]
+              - row [ref=f6e232]:
+                - cell "RPT-003" [ref=f6e233]
+                - 'cell "Ramban, NH-44 Panthyal Chute GPS: 33.2427, 75.1951" [ref=f6e234]':
+                  - generic [ref=f6e235]: Ramban, NH-44 Panthyal Chute
+                  - generic [ref=f6e236]: "GPS: 33.2427, 75.1951"
+                - cell "Western Himalayas Jammu & Kashmir" [ref=f6e237]:
+                  - text: Western Himalayas
+                  - generic [ref=f6e238]: Jammu & Kashmir
+                - cell "Rockfall" [ref=f6e239]
+                - cell "High" [ref=f6e240]
+                - cell "Traffic Police Inspector" [ref=f6e241]
+                - cell "09:30 AM" [ref=f6e242]
+                - cell "Verified" [ref=f6e243]
+              - row [ref=f6e246]:
+                - cell "RPT-004" [ref=f6e247]
+                - 'cell "Shillong, NH-06 Umiam Canyon GPS: 25.5788, 91.8933" [ref=f6e248]':
+                  - generic [ref=f6e249]: Shillong, NH-06 Umiam Canyon
+                  - generic [ref=f6e250]: "GPS: 25.5788, 91.8933"
+                - cell "North-East Meghalaya" [ref=f6e251]:
+                  - text: North-East
+                  - generic [ref=f6e252]: Meghalaya
+                - cell "Road Blockage" [ref=f6e253]
+                - cell "High" [ref=f6e254]
+                - cell "Public Works Department" [ref=f6e255]
+                - cell "08:50 AM" [ref=f6e256]
+                - cell "Verified" [ref=f6e257]
+              - row [ref=f6e260]:
+                - cell "RPT-005" [ref=f6e261]
+                - 'cell "Madikeri, Sampaje Ghat NH-275 GPS: 12.4244, 75.7382" [ref=f6e262]':
+                  - generic [ref=f6e263]: Madikeri, Sampaje Ghat NH-275
+                  - generic [ref=f6e264]: "GPS: 12.4244, 75.7382"
+                - cell "Western Ghats Karnataka" [ref=f6e265]:
+                  - text: Western Ghats
+                  - generic [ref=f6e266]: Karnataka
+                - cell "Slope Movement" [ref=f6e267]
+                - cell "Medium" [ref=f6e268]
+                - cell "Citizen Volunteer" [ref=f6e269]
+                - cell "07:20 AM" [ref=f6e270]
+                - cell "Pending Review" [ref=f6e271]

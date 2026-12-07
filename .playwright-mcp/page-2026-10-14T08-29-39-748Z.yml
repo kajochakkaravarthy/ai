@@ -1,0 +1,211 @@
+- generic [ref=f5e3]:
+  - complementary [ref=f5e4]:
+    - generic [ref=f5e5]:
+      - generic [ref=f5e6]:
+        - generic [ref=f5e7]: 🇮🇳
+        - generic [ref=f5e8]:
+          - heading "भारत लेंस" [level=1] [ref=f5e9]
+          - generic [ref=f5e10]: राष्ट्रीय आपदा प्रणाली
+      - paragraph [ref=f5e11]: स्मार्ट इंडिया हैकाथॉन 2026 प्रोटोटाइप • जी.एस.आई. और एन.डी.एम.ए. संरेखण
+    - navigation [ref=f5e12]:
+      - link "डैशबोर्ड" [ref=f5e13] [cursor=pointer]:
+        - /url: /
+      - link "अखिल भारतीय जी.आई.एस. मानचित्र" [ref=f5e20] [cursor=pointer]:
+        - /url: /risk-map
+      - link "कृत्रिम बुद्धिमत्ता जोखिम पूर्वानुमान" [ref=f5e24] [cursor=pointer]:
+        - /url: /ai-prediction
+      - link "प्रारंभिक चेतावनियाँ और अलर्ट" [ref=f5e38] [cursor=pointer]:
+        - /url: /alerts
+      - link "क्षेत्रीय घटना रिपोर्ट" [ref=f5e43] [cursor=pointer]:
+        - /url: /reports
+      - link "भू-आकृतिकी विश्लेषण" [ref=f5e48] [cursor=pointer]:
+        - /url: /analytics
+      - link "प्रणाली संरचना" [ref=f5e52] [cursor=pointer]:
+        - /url: /about
+      - link "अधिकारी प्रोफ़ाइल" [ref=f5e56] [cursor=pointer]:
+        - /url: /login
+    - generic [ref=f5e62]:
+      - generic [ref=f5e63]: RS
+      - generic [ref=f5e64]:
+        - paragraph [ref=f5e65]: Dr. Rajeshwar Sharma
+        - paragraph [ref=f5e66]: GSI Geoscientist
+      - button "लॉग आउट करें" [ref=f5e68] [cursor=pointer]
+    - generic [ref=f5e73]:
+      - generic [ref=f5e74]:
+        - generic [ref=f5e75]: "Google Maps API:"
+        - generic [ref=f5e76]: एकीकृत
+      - generic [ref=f5e78]:
+        - generic [ref=f5e79]: "OpenWeatherMap:"
+        - generic [ref=f5e80]: प्रत्यक्ष टेलीमीटर
+      - generic [ref=f5e82]:
+        - generic [ref=f5e83]: सर्व-भारत स्थित स्टेशनः
+        - generic [ref=f5e84]: 30 से अधिक निगरानी
+  - generic [ref=f5e85]:
+    - generic [ref=f5e86]:
+      - generic [ref=f5e87]:
+        - generic [ref=f5e88]:
+          - generic [ref=f5e89]: गंभीर एन.डी.एम.ए. चेतावनी
+          - generic [ref=f5e92]: वायनाड, जोशीमठ और रामबन एन.एच.-44 गलियारों में ढलान विफलता का उच्च जोखिम बताया गया है। भारी वर्षा सक्रिय है।
+        - generic [ref=f5e93]:
+          - 'button "ध्वनि चेतावनी: OFF" [ref=f5e94] [cursor=pointer]'
+          - button "×" [ref=f5e100]
+      - banner [ref=f5e101]:
+        - generic [ref=f5e103]:
+          - generic [ref=f5e104]: 🇮🇳
+          - generic [ref=f5e105]:
+            - generic [ref=f5e106]:
+              - heading "भारत लेंस" [level=2] [ref=f5e107]
+              - generic [ref=f5e108]: राष्ट्रीय आपदा प्रणाली
+            - paragraph [ref=f5e109]: राष्ट्रीय भूस्खलन प्रारंभिक चेतावनी और भू-स्थानिक निगरानी प्रणाली • संपूर्ण भारत में कवरेज
+        - generic [ref=f5e110]:
+          - button "उपग्रह" [ref=f5e111] [cursor=pointer]
+          - button "हिन्दी" [ref=f5e118] [cursor=pointer]
+          - link "4 सक्रिय सूचना" [ref=f5e123] [cursor=pointer]:
+            - /url: /alerts
+          - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=f5e129] [cursor=pointer]:
+            - generic [ref=f5e130]: RS
+            - generic [ref=f5e131]:
+              - generic [ref=f5e132]: Dr. Rajeshwar Sharma
+              - generic [ref=f5e133]: GSI Geoscientist
+    - main [ref=f5e136]:
+      - generic [ref=f5e138]:
+        - generic [ref=f5e139]:
+          - generic [ref=f5e140]:
+            - generic [ref=f5e141]: राष्ट्रीय प्रारंभिक चेतावनी प्रसारण
+            - heading "Pan-India Landslide Alerts & Warnings" [level=1] [ref=f5e143]
+            - paragraph [ref=f5e147]: Real-time threshold breaches across Himalayan, Western Ghats, and North-Eastern corridors.
+          - generic [ref=f5e148]:
+            - combobox [ref=f5e149] [cursor=pointer]:
+              - option "🇮🇳 अखिल भारतीय" [selected]
+              - option "🏔️ पश्चिमी हिमालय"
+              - option "🌊 पश्चिमी घाट"
+              - option "🌲 उत्तर-पूर्व"
+            - generic [ref=f5e150]:
+              - button "सब" [ref=f5e151] [cursor=pointer]
+              - button "महत्वपूर्ण" [ref=f5e152] [cursor=pointer]
+              - button "ऊंचा" [ref=f5e153] [cursor=pointer]
+        - generic [ref=f5e154]:
+          - generic [ref=f5e163]:
+            - generic [ref=f5e164]:
+              - generic [ref=f5e165]: Indic Voice Advisory Grid
+              - generic [ref=f5e169]: Sarvam Bulbul:v3
+            - paragraph [ref=f5e170]:
+              - text: प्राकृतिक वाणी संबंधी परामर्श तैयार हैं
+              - strong [ref=f5e171]: हिन्दी (Hindi)
+              - text: 11 भारतीय भाषाओं में प्रथम-प्रतिक्रिया देने वालों और आपदा नियंत्रण कक्षों के लिए।
+          - button "Broadcast Priority Alert" [ref=f5e173] [cursor=pointer]
+        - generic [ref=f5e179]:
+          - generic [ref=f5e181]:
+            - generic [ref=f5e182]:
+              - generic [ref=f5e183]:
+                - generic [ref=f5e184]: महत्वपूर्ण चेतावनी
+                - generic [ref=f5e185]: Western Ghats
+                - generic [ref=f5e186]: 4 minutes ago
+              - heading "Wayanad (Chooralmala / Meppadi) (Kerala)" [level=3] [ref=f5e187]
+              - paragraph [ref=f5e188]: "अवरोधित राजमार्ग: Meppadi-Chooralmala Ghat Road"
+              - generic [ref=f5e189]:
+                - generic [ref=f5e190]:
+                  - generic [ref=f5e191]: "खतरे का पता लगाने का विश्लेषण:"
+                  - paragraph [ref=f5e192]: Precipitation threshold >200mm breached + severe saturated regolith slope failure warning.
+                - generic [ref=f5e196]:
+                  - generic [ref=f5e197]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f5e198]: Immediate evacuation of Chooralmala-Mundakkai riverine slopes. Divert all ghat traffic.
+            - generic [ref=f5e199]:
+              - button "Voice (हिन्दी)" [ref=f5e200] [cursor=pointer]
+              - button "View on GIS Map" [ref=f5e206] [cursor=pointer]
+              - button "Mark Reviewed" [ref=f5e209] [cursor=pointer]
+          - generic [ref=f5e214]:
+            - generic [ref=f5e215]:
+              - generic [ref=f5e216]:
+                - generic [ref=f5e217]: महत्वपूर्ण चेतावनी
+                - generic [ref=f5e218]: Western Himalayas
+                - generic [ref=f5e219]: 12 minutes ago
+              - heading "Joshimath (Chamoli) (Uttarakhand)" [level=3] [ref=f5e220]
+              - paragraph [ref=f5e221]: "अवरोधित राजमार्ग: Badrinath National Highway NH-07"
+              - generic [ref=f5e222]:
+                - generic [ref=f5e223]:
+                  - generic [ref=f5e224]: "खतरे का पता लगाने का विश्लेषण:"
+                  - paragraph [ref=f5e225]: Active ground subsidence combined with continuous monsoon downpour accelerating fissures.
+                - generic [ref=f5e229]:
+                  - generic [ref=f5e230]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f5e231]: Suspend heavy vehicle movement on NH-07. Initiate drone volumetric survey of active fissures.
+            - generic [ref=f5e232]:
+              - button "Voice (हिन्दी)" [ref=f5e233] [cursor=pointer]
+              - button "View on GIS Map" [ref=f5e239] [cursor=pointer]
+              - button "Mark Reviewed" [ref=f5e242] [cursor=pointer]
+          - generic [ref=f5e247]:
+            - generic [ref=f5e248]:
+              - generic [ref=f5e249]:
+                - generic [ref=f5e250]: महत्वपूर्ण चेतावनी
+                - generic [ref=f5e251]: Western Himalayas
+                - generic [ref=f5e252]: 20 minutes ago
+              - heading "Ramban (Panthyal / Khooni Nala) (Jammu & Kashmir)" [level=3] [ref=f5e253]
+              - paragraph [ref=f5e254]: "अवरोधित राजमार्ग: Jammu-Srinagar Highway NH-44"
+              - generic [ref=f5e255]:
+                - generic [ref=f5e256]:
+                  - generic [ref=f5e257]: "खतरे का पता लगाने का विश्लेषण:"
+                  - paragraph [ref=f5e258]: Shooting stones and massive mud debris avalanche blocking NH-44 at Panthyal.
+                - generic [ref=f5e262]:
+                  - generic [ref=f5e263]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f5e264]: Halt all vehicular convoys at Udhampur and Qazigund. Mobilize BRO earthmovers.
+            - generic [ref=f5e265]:
+              - button "Voice (हिन्दी)" [ref=f5e266] [cursor=pointer]
+              - button "View on GIS Map" [ref=f5e272] [cursor=pointer]
+              - button "Mark Reviewed" [ref=f5e275] [cursor=pointer]
+          - generic [ref=f5e280]:
+            - generic [ref=f5e281]:
+              - generic [ref=f5e282]:
+                - generic [ref=f5e283]: महत्वपूर्ण चेतावनी
+                - generic [ref=f5e284]: North-East
+                - generic [ref=f5e285]: 35 minutes ago
+              - heading "Gangtok & Mangan (Teesta Basin) (Sikkim)" [level=3] [ref=f5e286]
+              - paragraph [ref=f5e287]: "अवरोधित राजमार्ग: Siliguri-Gangtok Highway NH-10"
+              - generic [ref=f5e288]:
+                - generic [ref=f5e289]:
+                  - generic [ref=f5e290]: "खतरे का पता लगाने का विश्लेषण:"
+                  - paragraph [ref=f5e291]: Teesta basin torrential deluge triggering multi-point road slumping on NH-10.
+                - generic [ref=f5e295]:
+                  - generic [ref=f5e296]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f5e297]: Issue high-level advisory for Sikkim-Siliguri axis. Keep NDRF battalion on 15-min standby.
+            - generic [ref=f5e298]:
+              - button "Voice (हिन्दी)" [ref=f5e299] [cursor=pointer]
+              - button "View on GIS Map" [ref=f5e305] [cursor=pointer]
+              - button "Mark Reviewed" [ref=f5e308] [cursor=pointer]
+          - generic [ref=f5e313]:
+            - generic [ref=f5e314]:
+              - generic [ref=f5e315]:
+                - generic [ref=f5e316]: महत्वपूर्ण चेतावनी
+                - generic [ref=f5e317]: Western Ghats
+                - generic [ref=f5e318]: 50 minutes ago
+                - generic [ref=f5e319]: Reviewed by NDRF
+              - heading "Raigad (Irshalwadi / Mahad) (Maharashtra)" [level=3] [ref=f5e323]
+              - paragraph [ref=f5e324]: "अवरोधित राजमार्ग: Mumbai-Goa Highway NH-66"
+              - generic [ref=f5e325]:
+                - generic [ref=f5e326]:
+                  - generic [ref=f5e327]: "खतरे का पता लगाने का विश्लेषण:"
+                  - paragraph [ref=f5e328]: Intense Konkan cloudburst (178mm/24h) causing high pore-water pressure on steep Sahyadri spur.
+                - generic [ref=f5e332]:
+                  - generic [ref=f5e333]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f5e334]: Issue priority warning to tribal hamlets along the ridge. Establish relief camp at base camp.
+            - generic [ref=f5e335]:
+              - button "Voice (हिन्दी)" [ref=f5e336] [cursor=pointer]
+              - button "View on GIS Map" [ref=f5e342] [cursor=pointer]
+          - generic [ref=f5e346]:
+            - generic [ref=f5e347]:
+              - generic [ref=f5e348]:
+                - generic [ref=f5e349]: ऊंचा चेतावनी
+                - generic [ref=f5e350]: Western Himalayas
+                - generic [ref=f5e351]: 1 hour ago
+                - generic [ref=f5e352]: Reviewed by NDRF
+              - heading "Shimla (Summer Hill & Tutikandi) (Himachal Pradesh)" [level=3] [ref=f5e356]
+              - paragraph [ref=f5e357]: "अवरोधित राजमार्ग: Shimla-Kalka Highway NH-05"
+              - generic [ref=f5e358]:
+                - generic [ref=f5e359]:
+                  - generic [ref=f5e360]: "खतरे का पता लगाने का विश्लेषण:"
+                  - paragraph [ref=f5e361]: Saturated slope mantle beneath residential sectors with localized tree tilting.
+                - generic [ref=f5e365]:
+                  - generic [ref=f5e366]: "Recommended Mitigation Protocol:"
+                  - paragraph [ref=f5e367]: Inspect drainage channels and issue caution notice to multi-story structures on steep grade.
+            - generic [ref=f5e368]:
+              - button "Voice (हिन्दी)" [ref=f5e369] [cursor=pointer]
+              - button "View on GIS Map" [ref=f5e375] [cursor=pointer]

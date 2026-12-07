@@ -1,0 +1,122 @@
+- generic [ref=e5] [cursor=pointer]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic [ref=e37]: BHARAT-LENS
+          - generic [ref=e38]: 🇮🇳
+          - generic [ref=e39]: National Disaster System
+          - generic [ref=e40]: Smart India Hackathon 2026 Prototype • GSI & NDMA Alignment
+          - generic:
+            - group:
+              - button "Dashboard" [ref=e41]
+              - button "Pan-India GIS Map" [ref=e42]
+              - button "AI Risk Prediction" [active] [ref=e43]
+              - button "Early Warnings & Alerts" [ref=e44]
+              - button "Field Incident Reports" [ref=e45]
+              - button "Geomorphic Analytics" [ref=e46]
+              - button "System Architecture" [ref=e47]
+              - button "Officer Command Portal" [ref=e48]
+          - generic [ref=e49]: Dr. Rajeshwar Sharma
+          - generic [ref=e50]: RS
+          - generic [ref=e51]: GSI Geoscientist
+          - generic [ref=e52]: "Google Maps API:"
+          - generic [ref=e53]: "OpenWeatherMap:"
+          - generic [ref=e54]: "Pan-India Stations:"
+          - button "Sign Out" [ref=e55]
+          - generic [ref=e56]: Integrated
+          - generic [ref=e57]: Live Telemetry
+          - generic [ref=e58]: 30+ Monitored
+          - button "×" [ref=e59]
+          - 'button "Sound Alert: OFF" [ref=e60]'
+          - generic [ref=e61]: High risk of slope failure reported in Wayanad, Joshimath, and Ramban NH-44 corridors. Heavy precipitation active.
+          - generic [ref=e62]: CRITICAL NDMA ALERT
+          - button "🇮🇳 BHARAT-LENS National Disaster System National Landslide Early Warning & Geospatial Surveillance System" [ref=e63]
+          - button "RS Dr. Rajeshwar Sharma GSI Geoscientist" [ref=e64]
+          - button "Active Alerts" [ref=e65]
+          - button "उपग्रह" [ref=e66]
+          - button "English" [ref=e67]
+          - button "🇮🇳 All India" [ref=e68]
+          - generic [ref=e69]: "3"
+          - generic:
+            - generic:
+              - generic:
+                - group:
+                  - generic [ref=e202]: NEURAL RISK INFERENCE ENGINE
+                  - generic [ref=e203]: Trained on Geological Survey of India (GSI) & IMD Threshold Curves
+                  - generic [ref=e204]: Pan-India AI Landslide Risk Prediction
+                  - generic [ref=e205]: Ingest real-time OpenWeatherMap atmospheric parameters, slope angle, altitude, and historical events to compute slope failure susceptibility anywhere in India.
+                  - generic [ref=e206]: "QUICK-SELECT HIGH HAZARD HOTSPOTS ACROSS INDIA:"
+                  - button "Wayanad (Western)" [ref=e207]
+                  - button "Joshimath (Western)" [ref=e208]
+                  - button "Shimla (Western)" [ref=e209]
+                  - button "Ramban (NH-44) (Western)" [ref=e210]
+                  - button "Munnar (Idukki) (Western)" [ref=e211]
+                  - button "Gangtok (North-East)" [ref=e212]
+                  - button "Darjeeling (North-East)" [ref=e213]
+                  - button "Raigad (Irshalwadi) (Western)" [ref=e214]
+                  - button "Aizawl (North-East)" [ref=e215]
+                  - button "Nilgiris (Ooty) (Western)" [ref=e216]
+                  - generic [ref=e217]: Environmental & Geotechnical Inputs
+                  - generic [ref=e218]: Step 1 of 2
+                  - generic [ref=e219]: Indian District / Hill Station Name
+                  - textbox [ref=e221]
+                  - button "Fetch Live OWM" [ref=e222]
+                  - generic [ref=e223]: Observed 24h Rain (mm)
+                  - generic [ref=e224]: Forecast Rain (24h mm)
+                  - textbox [ref=e226]
+                  - textbox [ref=e228]
+                  - generic [ref=e229]: mm
+                  - generic [ref=e230]: mm
+                  - slider [ref=e232]: "1"
+                  - generic [ref=e233]: Soil Saturation (%)
+                  - textbox [ref=e235]
+                  - generic [ref=e236]: "%"
+                  - slider [ref=e238]: "1"
+                  - generic [ref=e239]: Slope Gradient (degrees)
+                  - textbox [ref=e241]
+                  - generic [ref=e242]: °
+                  - generic [ref=e243]: Inference Engine Ready
+                  - generic [ref=e244]: Choose any Indian hill station preset above, or enter coordinates/district name to ingest real-time weather from OpenWeatherMap and trigger model prediction.
+                  - slider [ref=e246]: "1"
+                  - slider [ref=e248]: "1"
+                  - generic [ref=e249]: Elevation (m MSL)
+                  - generic [ref=e250]: Historical Slide Events
+                  - textbox [ref=e252]
+                  - generic [ref=e253]: m
+                  - textbox [ref=e255]
+                  - generic [ref=e256]: events
+                  - slider [ref=e258]: "1"
+                  - slider [ref=e260]: "1"
+                  - button "Execute Landslide Vulnerability Analysis" [ref=e262]
+                  - generic [ref=e263]: Saved Hazard Assessments History
+                  - generic [ref=e264]: 2 Records In Local Database
+                  - group:
+                    - table:
+                      - row "ID & TIMESTAMP LOCATION RAINFALL MOISTURE SLOPE RISK SCORE ACTIONS":
+                        - columnheader "ID & TIMESTAMP" [ref=e265]
+                        - columnheader "LOCATION" [ref=e266]
+                        - columnheader "RAINFALL" [ref=e267]
+                        - columnheader "MOISTURE" [ref=e268]
+                        - columnheader "SLOPE" [ref=e269]
+                        - columnheader "RISK SCORE" [ref=e270]
+                        - columnheader "ACTIONS" [ref=e271]
+                      - row "PRED-INIT-001 12 Oct 2026, 14:30 Wayanad (Chooralmala), Kerala 210 mm 88% 42° 89% • Critical Load":
+                        - cell "PRED-INIT-001 12 Oct 2026, 14:30" [ref=e272]
+                        - cell "Wayanad (Chooralmala), Kerala" [ref=e273]
+                        - cell "210 mm" [ref=e274]
+                        - cell "88%" [ref=e275]
+                        - cell "42°" [ref=e276]
+                        - cell "89% • Critical" [ref=e277]
+                        - cell "Load":
+                          - button "Delete from history" [ref=e278]
+                      - row "PRED-INIT-002 12 Oct 2026, 11:15 Joshimath (Sunil Ward), Uttarakhand 145 mm 78% 38° 82% • Critical Load":
+                        - cell "PRED-INIT-002 12 Oct 2026, 11:15" [ref=e279]
+                        - cell "Joshimath (Sunil Ward), Uttarakhand" [ref=e280]
+                        - cell "145 mm" [ref=e281]
+                        - cell "78%" [ref=e282]
+                        - cell "38°" [ref=e283]
+                        - cell "82% • Critical" [ref=e284]
+                        - cell "Load":
+                          - button "Delete from history" [ref=e285]
+          - button "Report Incident" [ref=e158]

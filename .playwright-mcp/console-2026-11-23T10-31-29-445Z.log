@@ -1,0 +1,3 @@
+[   64947ms] [WARNING] Could not find a set of Noto fonts to display all missing characters. Please add a font asset for the missing characters. See: https://docs.flutter.dev/cookbook/design/fonts @ http://localhost:5000/main.dart.js:35210
+[ 1133288ms] [WARNING] Could not find a set of Noto fonts to display all missing characters. Please add a font asset for the missing characters. See: https://docs.flutter.dev/cookbook/design/fonts @ http://localhost:5000/main.dart.js:35214
+[ 1331312ms] [WARNING] Could not find a set of Noto fonts to display all missing characters. Please add a font asset for the missing characters. See: https://docs.flutter.dev/cookbook/design/fonts @ http://localhost:5000/main.dart.js:35214
