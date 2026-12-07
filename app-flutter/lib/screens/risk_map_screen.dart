@@ -7,6 +7,7 @@ import '../models/models.dart';
 import '../providers/providers.dart';
 import '../widgets/report_modal.dart';
 import '../widgets/risk_map_component.dart';
+import '../widgets/street_view_modal.dart';
 
 /// Full-Screen National Landslide GIS Risk Map Screen.
 /// Interactive multi-hazard geospatial surveillance with live satellite
@@ -818,9 +819,13 @@ class _RiskMapScreenState extends ConsumerState<RiskMapScreen> {
             const SizedBox(height: 6),
             _buildFactorBar(
               label: 'Slope Gradient Angle',
-              value: (loc.slope / 45.0).clamp(0.0, 1.0),
-              text: '${loc.slope.round()}°',
-              isCritical: loc.slope > 35,
+              value: loc.slope != null ? (loc.slope! / 45.0).clamp(0.0, 1.0) : 0.0,
+              text: loc.slope != null
+                  ? (loc.slope == 0.0
+                      ? '0.0° (Flat)'
+                      : '${loc.slope!.toStringAsFixed(1)}°')
+                  : 'Unavailable',
+              isCritical: (loc.slope ?? 0.0) > 35,
             ),
 
             const SizedBox(height: 14),
@@ -931,6 +936,39 @@ class _RiskMapScreenState extends ConsumerState<RiskMapScreen> {
             ),
 
             const SizedBox(height: 14),
+
+            // Street View Panorama Action (Station & Searched Pinpoint)
+            OutlinedButton.icon(
+              onPressed: () {
+                StreetViewModal.show(
+                  context,
+                  lat: loc.lat,
+                  lng: loc.lng,
+                  title: loc.name,
+                  subtitle: '${loc.state} • ${loc.region.label}',
+                );
+              },
+              icon: const Icon(LucideIcons.eye,
+                  size: 14, color: AppColors.amber500),
+              label: const Text(
+                'Open Street View Panorama',
+                style: TextStyle(
+                  fontSize: 11.5,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+              style: OutlinedButton.styleFrom(
+                foregroundColor: AppColors.slate900,
+                backgroundColor: const Color(0xFFFFFBEB),
+                side: const BorderSide(color: Color(0xFFFCD34D)),
+                padding: const EdgeInsets.symmetric(vertical: 12),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(AppRadius.md),
+                ),
+              ),
+            ),
+
+            const SizedBox(height: 8),
 
             // Report Button
             ElevatedButton.icon(

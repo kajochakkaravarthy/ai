@@ -9,7 +9,7 @@ class RiskCalculator {
   static LandslidePredictionResult calculateLandslideRisk({
     required double rainfall24h,
     required double soilMoisture,
-    required double slopeDegrees,
+    required double? slopeDegrees,
     required double elevationMeters,
     double forecastRainfall = 0.0,
     int historicalIncidents = 0,
@@ -23,8 +23,13 @@ class RiskCalculator {
     final soilScore = math.min(25.0, (soilMoisture / 100.0) * 25.0);
 
     // 3. Slope Angle Gradient Factor (Max 20 points):
-    // Slopes > 30 degrees have exponentially higher shear stress (Mohr-Coulomb failure)
-    final slopeRatio = math.min(1.0, math.max(0.0, slopeDegrees / 45.0));
+    // Slopes > 30 degrees have exponentially higher shear stress (Mohr-Coulomb failure).
+    // When terrain slope is unavailable (null), do not substitute a fabricated angle.
+    final bool hasSlope = slopeDegrees != null && slopeDegrees.isFinite;
+    final double effectiveSlope = hasSlope ? slopeDegrees : 0.0;
+    final slopeRatio = hasSlope
+        ? math.min(1.0, math.max(0.0, effectiveSlope / 45.0))
+        : 0.0;
     final slopeScore = slopeRatio * 20.0;
 
     // 4. Forecast Rainfall & Atmospheric Wetness (Max 10 points):
@@ -73,14 +78,17 @@ class RiskCalculator {
                 ? 'Medium Impact'
                 : 'Low Impact';
 
-    final slopeContribution = ((slopeScore / 20.0) * 100.0).round();
-    final slopeImpact = slopeDegrees >= 35
-        ? 'Critical Impact'
-        : slopeDegrees >= 25
-            ? 'High Impact'
-            : slopeDegrees >= 15
-                ? 'Medium Impact'
-                : 'Low Impact';
+    final slopeContribution =
+        hasSlope ? ((slopeScore / 20.0) * 100.0).round() : 0;
+    final slopeImpact = !hasSlope
+        ? 'Unavailable'
+        : effectiveSlope >= 35
+            ? 'Critical Impact'
+            : effectiveSlope >= 25
+                ? 'High Impact'
+                : effectiveSlope >= 15
+                    ? 'Medium Impact'
+                    : 'Low Impact';
 
     final geoContribution =
         (((elevationScore + historyScore) / 10.0) * 100.0).round();
@@ -107,7 +115,11 @@ class RiskCalculator {
         name: 'Topographic Slope Gradient',
         contribution: slopeContribution,
         impact: slopeImpact,
-        details: '${slopeDegrees.toStringAsFixed(0)}° slope steepness',
+        details: !hasSlope
+            ? 'Terrain slope unavailable (offline or outside DEM coverage)'
+            : (effectiveSlope == 0.0
+                ? '0.0° flat terrain'
+                : '${effectiveSlope.toStringAsFixed(1)}° terrain slope steepness'),
       ),
       LandslideFactor(
         name: 'Geomorphology & Elevation',

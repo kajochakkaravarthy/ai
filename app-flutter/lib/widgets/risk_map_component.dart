@@ -7,6 +7,9 @@ import '../core/config.dart';
 import '../core/constants.dart';
 import '../models/models.dart';
 import '../providers/providers.dart';
+import '../services/terrain_slope_service.dart';
+import 'slope_tile_provider.dart';
+import 'street_view_modal.dart';
 import 'weather_radar_overlay.dart';
 
 class RegionMapPreset {
@@ -90,15 +93,48 @@ class RiskMapComponent extends ConsumerStatefulWidget {
 
 class _RiskMapComponentState extends ConsumerState<RiskMapComponent> {
   late final MapController _mapController;
+  late final TerrariumSlopeTileProvider _slopeTileProvider;
+  int _pendingSlopeTiles = 0;
 
   @override
   void initState() {
     super.initState();
     _mapController = MapController();
+    _slopeTileProvider = TerrariumSlopeTileProvider(
+      onTileStart: () {
+        _pendingSlopeTiles++;
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) {
+            ref.read(mapProvider.notifier).setSlopeTileLoading(true);
+          }
+        });
+      },
+      onTileSuccess: () {
+        _pendingSlopeTiles = (_pendingSlopeTiles - 1).clamp(0, 999);
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) {
+            final notifier = ref.read(mapProvider.notifier);
+            notifier.setSlopeTileError(null);
+            if (_pendingSlopeTiles == 0) {
+              notifier.setSlopeTileLoading(false);
+            }
+          }
+        });
+      },
+      onTileError: (message) {
+        _pendingSlopeTiles = (_pendingSlopeTiles - 1).clamp(0, 999);
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) {
+            ref.read(mapProvider.notifier).setSlopeTileError(message);
+          }
+        });
+      },
+    );
   }
 
   @override
   void dispose() {
+    _slopeTileProvider.dispose();
     _mapController.dispose();
     super.dispose();
   }
@@ -183,6 +219,43 @@ class _RiskMapComponentState extends ConsumerState<RiskMapComponent> {
                   userAgentPackageName: 'gov.in.bharat_lens',
                   maxZoom: 19,
                 ),
+
+              // Slope Overlay Layer (Transparent raster overlay over Satellite or Street)
+              if (mapState.isSlopeEnabled)
+                AppConfig.usesExternalSlopeTileEndpoint
+                    ? TileLayer(
+                        key: ValueKey(
+                          'slope-ext-${AppConfig.effectiveSlopeTileTemplate}',
+                        ),
+                        urlTemplate: AppConfig.effectiveSlopeTileTemplate,
+                        userAgentPackageName: 'gov.in.bharat_lens',
+                        maxNativeZoom: 15,
+                        maxZoom: 18,
+                        errorTileCallback: (tile, error, stackTrace) {
+                          WidgetsBinding.instance.addPostFrameCallback((_) {
+                            if (mounted) {
+                              mapNotifier.setSlopeTileError(
+                                'Slope tile endpoint error (verify proxy / EOSDA quota).',
+                              );
+                            }
+                          });
+                        },
+                        tileBuilder: (context, tileWidget, tile) => Opacity(
+                          opacity: mapState.slopeOpacity,
+                          child: tileWidget,
+                        ),
+                      )
+                    : TileLayer(
+                        key: const ValueKey('slope-terrarium-dem'),
+                        tileProvider: _slopeTileProvider,
+                        userAgentPackageName: 'gov.in.bharat_lens',
+                        maxNativeZoom: 15,
+                        maxZoom: 18,
+                        tileBuilder: (context, tileWidget, tile) => Opacity(
+                          opacity: mapState.slopeOpacity,
+                          child: tileWidget,
+                        ),
+                      ),
 
               // Weather Radar Overlay Layer (OpenWeatherMap)
               if (mapState.activeWeatherLayer != 'none' &&
@@ -300,7 +373,7 @@ class _RiskMapComponentState extends ConsumerState<RiskMapComponent> {
                   ),
                 ),
 
-                // Right: Engine / Base Map Switcher
+                // Right: Engine / Base Map Switcher + Independent Slope Toggle
                 Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
@@ -310,6 +383,14 @@ class _RiskMapComponentState extends ConsumerState<RiskMapComponent> {
               ],
             ),
           ),
+
+          // Slope Legend & Loading/Error Banner (Bottom-Left above bar)
+          if (mapState.isSlopeEnabled)
+            Positioned(
+              bottom: 54,
+              left: 10,
+              child: _buildSlopeLegendCard(mapState, mapNotifier),
+            ),
 
           // Arbitrary Inspected Point Floating Card
           if (mapState.inspectedPoint != null)
@@ -754,6 +835,17 @@ class _RiskMapComponentState extends ConsumerState<RiskMapComponent> {
             onTap: () => notifier.setActiveBaseMap('street'),
             activeColor: const Color(0xFF2563EB), // blue-600
           ),
+          const SizedBox(width: 4),
+          Container(width: 1, height: 16, color: Colors.white12),
+          const SizedBox(width: 4),
+          _buildMapToggleButton(
+            title: 'Slope',
+            icon: LucideIcons.mountain,
+            isSelected: mapState.isSlopeEnabled,
+            onTap: () => notifier.toggleSlopeLayer(),
+            activeColor: const Color(0xFFD97706), // amber-600
+            isLoading: mapState.isSlopeEnabled && mapState.isLoadingSlopeTiles,
+          ),
         ],
       ),
     );
@@ -765,6 +857,7 @@ class _RiskMapComponentState extends ConsumerState<RiskMapComponent> {
     required bool isSelected,
     required VoidCallback onTap,
     required Color activeColor,
+    bool isLoading = false,
   }) {
     return InkWell(
       onTap: onTap,
@@ -778,7 +871,17 @@ class _RiskMapComponentState extends ConsumerState<RiskMapComponent> {
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(icon, size: 11, color: isSelected ? Colors.white : Colors.white70),
+            if (isLoading)
+              const SizedBox(
+                width: 11,
+                height: 11,
+                child: CircularProgressIndicator(
+                  strokeWidth: 1.6,
+                  color: Colors.white,
+                ),
+              )
+            else
+              Icon(icon, size: 11, color: isSelected ? Colors.white : Colors.white70),
             const SizedBox(width: 4),
             Text(
               title,
@@ -790,6 +893,163 @@ class _RiskMapComponentState extends ConsumerState<RiskMapComponent> {
             ),
           ],
         ),
+      ),
+    );
+  }
+
+  Widget _buildSlopeLegendCard(MapState mapState, MapNotifier notifier) {
+    final isExternal = AppConfig.usesExternalSlopeTileEndpoint;
+
+    return Container(
+      constraints: const BoxConstraints(maxWidth: 320),
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
+      decoration: BoxDecoration(
+        color: const Color(0xE80F172A),
+        borderRadius: BorderRadius.circular(AppRadius.md),
+        border: Border.all(color: const Color(0x55F59E0B)),
+        boxShadow: const [
+          BoxShadow(
+            color: Color(0x44000000),
+            blurRadius: 10,
+            offset: Offset(0, 2),
+          ),
+        ],
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Icon(LucideIcons.mountain, size: 12, color: AppColors.amber400),
+              const SizedBox(width: 5),
+              Text(
+                isExternal
+                    ? 'SLOPE (°) • EOSDA / PROXY DEM'
+                    : 'SLOPE (°) • PUBLIC DEM (TERRARIUM)',
+                style: const TextStyle(
+                  fontSize: 9.5,
+                  fontWeight: FontWeight.w800,
+                  color: Colors.white,
+                  letterSpacing: 0.4,
+                ),
+              ),
+              const SizedBox(width: 8),
+              if (mapState.isLoadingSlopeTiles)
+                const Padding(
+                  padding: EdgeInsets.only(right: 6),
+                  child: SizedBox(
+                    width: 10,
+                    height: 10,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 1.5,
+                      color: AppColors.amber400,
+                    ),
+                  ),
+                ),
+              InkWell(
+                onTap: () => notifier.setSlopeEnabled(false),
+                borderRadius: BorderRadius.circular(4),
+                child: const Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 4, vertical: 1),
+                  child: Text(
+                    'Off',
+                    style: TextStyle(
+                      fontSize: 9.5,
+                      fontWeight: FontWeight.w700,
+                      color: AppColors.amber300,
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 5),
+          if (isExternal)
+            // EOSDA terrain colormap ramp (0° - 45° degrees)
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Container(
+                  height: 7,
+                  width: 220,
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(4),
+                    gradient: const LinearGradient(
+                      colors: [
+                        Color(0xFF16A34A), // 0° gentle
+                        Color(0xFFEAB308), // 15° moderate
+                        Color(0xFFB45309), // 30° steep
+                        Color(0xFFF8FAFC), // 45°+ ridge/scarp
+                      ],
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 3),
+                const SizedBox(
+                  width: 220,
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Text('0°', style: TextStyle(fontSize: 9, color: Colors.white70)),
+                      Text('15°', style: TextStyle(fontSize: 9, color: Colors.white70)),
+                      Text('30°', style: TextStyle(fontSize: 9, color: Colors.white70)),
+                      Text('45°+', style: TextStyle(fontSize: 9, color: Colors.white70)),
+                    ],
+                  ),
+                ),
+              ],
+            )
+          else
+            Wrap(
+              spacing: 7,
+              runSpacing: 3,
+              children: [
+                _buildLegendDot(const Color(0xFF22C55E), '<10°'),
+                _buildLegendDot(const Color(0xFF84CC16), '10–20°'),
+                _buildLegendDot(const Color(0xFFF59E0B), '20–30°'),
+                _buildLegendDot(const Color(0xFFEF4444), '30–45°'),
+                _buildLegendDot(const Color(0xFF991B1B), '>45°'),
+              ],
+            ),
+          if (mapState.slopeTileError != null) ...[
+            const SizedBox(height: 5),
+            Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                const Icon(
+                  LucideIcons.triangle_alert,
+                  size: 11,
+                  color: Color(0xFFFCA5A5),
+                ),
+                const SizedBox(width: 4),
+                Flexible(
+                  child: Text(
+                    mapState.slopeTileError!,
+                    style: const TextStyle(
+                      fontSize: 9.5,
+                      color: Color(0xFFFECACA),
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 6),
+                InkWell(
+                  onTap: () => notifier.setSlopeEnabled(true),
+                  child: const Text(
+                    'Retry',
+                    style: TextStyle(
+                      fontSize: 9.5,
+                      fontWeight: FontWeight.w700,
+                      color: AppColors.blue300,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ],
       ),
     );
   }
@@ -1102,6 +1362,98 @@ class _RiskMapComponentState extends ConsumerState<RiskMapComponent> {
                 ),
               ),
             ],
+            const SizedBox(height: 6),
+            Container(
+              padding: const EdgeInsets.all(8),
+              decoration: BoxDecoration(
+                color: Colors.white.withValues(alpha: 0.05),
+                borderRadius: BorderRadius.circular(AppRadius.sm),
+              ),
+              child: Column(
+                children: [
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      const Text('Terrain Slope:',
+                          style: TextStyle(fontSize: 10, color: Colors.white60)),
+                      Text(
+                        pt.slopeStatus == TerrainSlopeStatus.available &&
+                                pt.slopeDegrees != null
+                            ? (pt.slopeDegrees == 0.0
+                                ? '0.0° (Flat)'
+                                : '${pt.slopeDegrees!.toStringAsFixed(1)}°')
+                            : 'Unavailable',
+                        style: TextStyle(
+                          fontSize: 10,
+                          fontWeight: FontWeight.w700,
+                          color: pt.slopeStatus == TerrainSlopeStatus.available &&
+                                  pt.slopeDegrees != null
+                              ? AppColors.amber300
+                              : Colors.white54,
+                        ),
+                      ),
+                    ],
+                  ),
+                  if (pt.elevationMeters != null) ...[
+                    const SizedBox(height: 2),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        const Text('DEM Elevation:',
+                            style:
+                                TextStyle(fontSize: 10, color: Colors.white60)),
+                        Text(
+                          '${pt.elevationMeters!.round()} m MSL',
+                          style: const TextStyle(
+                            fontSize: 10,
+                            fontWeight: FontWeight.w700,
+                            color: Colors.white,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ] else if (pt.slopeError != null) ...[
+                    const SizedBox(height: 2),
+                    Text(
+                      pt.slopeError!,
+                      style: const TextStyle(
+                        fontSize: 9.5,
+                        color: Colors.white54,
+                        fontStyle: FontStyle.italic,
+                      ),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+            const SizedBox(height: 8),
+            SizedBox(
+              height: 32,
+              child: ElevatedButton.icon(
+                onPressed: () {
+                  StreetViewModal.show(
+                    context,
+                    lat: pt.lat,
+                    lng: pt.lng,
+                    title: 'Inspected Terrain Point',
+                    subtitle: 'Custom Map Coordinates',
+                  );
+                },
+                icon: const Icon(LucideIcons.eye, size: 13),
+                label: const Text(
+                  'Street View',
+                  style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700),
+                ),
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: AppColors.amber500,
+                  foregroundColor: AppColors.slate950,
+                  padding: const EdgeInsets.symmetric(horizontal: 10),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(AppRadius.sm),
+                  ),
+                ),
+              ),
+            ),
           ],
         ],
       ),

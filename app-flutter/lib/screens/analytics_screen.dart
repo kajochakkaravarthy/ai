@@ -1094,7 +1094,7 @@ class _AnalyticsScreenState extends ConsumerState<AnalyticsScreen> {
                                   overflow: TextOverflow.ellipsis,
                                 ),
                                 Text(
-                                  '${loc.state} • ${loc.slope}° slope',
+                                  '${loc.state} • ${loc.slope != null ? '${loc.slope!.toStringAsFixed(1)}°' : 'N/A'} slope',
                                   style: const TextStyle(
                                     color: AppColors.slate400,
                                     fontSize: 10,

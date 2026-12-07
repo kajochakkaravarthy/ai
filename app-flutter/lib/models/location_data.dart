@@ -15,7 +15,7 @@ class LocationData {
   final RiskLevel riskLevel;
   final double rainfall24h;
   final double soilMoisture;
-  final double slope;
+  final double? slope;
   final double elevation;
   final int historicalIncidents;
   final int nearbyRoads;
@@ -59,7 +59,7 @@ class LocationData {
       riskLevel: RiskLevel.fromString(json['riskLevel'] as String),
       rainfall24h: (json['rainfall24h'] as num).toDouble(),
       soilMoisture: (json['soilMoisture'] as num).toDouble(),
-      slope: (json['slope'] as num).toDouble(),
+      slope: (json['slope'] as num?)?.toDouble(),
       elevation: (json['elevation'] as num).toDouble(),
       historicalIncidents: (json['historicalIncidents'] as num).toInt(),
       nearbyRoads: (json['nearbyRoads'] as num).toInt(),
@@ -85,7 +85,7 @@ class LocationData {
       'riskLevel': riskLevel.label,
       'rainfall24h': rainfall24h,
       'soilMoisture': soilMoisture,
-      'slope': slope,
+      if (slope != null) 'slope': slope,
       'elevation': elevation,
       'historicalIncidents': historicalIncidents,
       'nearbyRoads': nearbyRoads,
@@ -109,6 +109,7 @@ class LocationData {
     double? rainfall24h,
     double? soilMoisture,
     double? slope,
+    bool clearSlope = false,
     double? elevation,
     int? historicalIncidents,
     int? nearbyRoads,
@@ -129,7 +130,7 @@ class LocationData {
       riskLevel: riskLevel ?? this.riskLevel,
       rainfall24h: rainfall24h ?? this.rainfall24h,
       soilMoisture: soilMoisture ?? this.soilMoisture,
-      slope: slope ?? this.slope,
+      slope: clearSlope ? null : (slope ?? this.slope),
       elevation: elevation ?? this.elevation,
       historicalIncidents: historicalIncidents ?? this.historicalIncidents,
       nearbyRoads: nearbyRoads ?? this.nearbyRoads,

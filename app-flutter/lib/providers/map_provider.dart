@@ -25,6 +25,11 @@ class InspectedPointData {
   final double lng;
   final LiveWeatherData? weather;
   final LandslidePredictionResult? risk;
+  final double? slopeDegrees;
+  final double? elevationMeters;
+  final TerrainSlopeStatus slopeStatus;
+  final String? slopeSource;
+  final String? slopeError;
   final bool loading;
 
   const InspectedPointData({
@@ -32,6 +37,11 @@ class InspectedPointData {
     required this.lng,
     this.weather,
     this.risk,
+    this.slopeDegrees,
+    this.elevationMeters,
+    this.slopeStatus = TerrainSlopeStatus.unavailable,
+    this.slopeSource,
+    this.slopeError,
     this.loading = false,
   });
 
@@ -40,6 +50,11 @@ class InspectedPointData {
     double? lng,
     LiveWeatherData? weather,
     LandslidePredictionResult? risk,
+    double? slopeDegrees,
+    double? elevationMeters,
+    TerrainSlopeStatus? slopeStatus,
+    String? slopeSource,
+    String? slopeError,
     bool? loading,
   }) {
     return InspectedPointData(
@@ -47,6 +62,11 @@ class InspectedPointData {
       lng: lng ?? this.lng,
       weather: weather ?? this.weather,
       risk: risk ?? this.risk,
+      slopeDegrees: slopeDegrees ?? this.slopeDegrees,
+      elevationMeters: elevationMeters ?? this.elevationMeters,
+      slopeStatus: slopeStatus ?? this.slopeStatus,
+      slopeSource: slopeSource ?? this.slopeSource,
+      slopeError: slopeError ?? this.slopeError,
       loading: loading ?? this.loading,
     );
   }
@@ -63,6 +83,10 @@ class MapState {
   final PinpointTarget? pinpointLocation;
   final String activeWeatherLayer; // 'precipitation', 'clouds', 'wind', 'topo', 'imd', 'none'
   final String activeBaseMap; // 'satellite', 'street', 'topo'
+  final bool isSlopeEnabled;
+  final double slopeOpacity;
+  final bool isLoadingSlopeTiles;
+  final String? slopeTileError;
   final InspectedPointData? inspectedPoint;
   final LiveWeatherData? selectedLocationWeather;
   final bool isLoadingLocationWeather;
@@ -78,6 +102,10 @@ class MapState {
     this.pinpointLocation,
     this.activeWeatherLayer = 'imd',
     this.activeBaseMap = 'satellite',
+    this.isSlopeEnabled = false,
+    this.slopeOpacity = 0.72,
+    this.isLoadingSlopeTiles = false,
+    this.slopeTileError,
     this.inspectedPoint,
     this.selectedLocationWeather,
     this.isLoadingLocationWeather = false,
@@ -111,6 +139,11 @@ class MapState {
     bool clearPinpointLocation = false,
     String? activeWeatherLayer,
     String? activeBaseMap,
+    bool? isSlopeEnabled,
+    double? slopeOpacity,
+    bool? isLoadingSlopeTiles,
+    String? slopeTileError,
+    bool clearSlopeTileError = false,
     InspectedPointData? inspectedPoint,
     bool clearInspectedPoint = false,
     LiveWeatherData? selectedLocationWeather,
@@ -132,6 +165,11 @@ class MapState {
           : (pinpointLocation ?? this.pinpointLocation),
       activeWeatherLayer: activeWeatherLayer ?? this.activeWeatherLayer,
       activeBaseMap: activeBaseMap ?? this.activeBaseMap,
+      isSlopeEnabled: isSlopeEnabled ?? this.isSlopeEnabled,
+      slopeOpacity: slopeOpacity ?? this.slopeOpacity,
+      isLoadingSlopeTiles: isLoadingSlopeTiles ?? this.isLoadingSlopeTiles,
+      slopeTileError:
+          clearSlopeTileError ? null : (slopeTileError ?? this.slopeTileError),
       inspectedPoint: clearInspectedPoint
           ? null
           : (inspectedPoint ?? this.inspectedPoint),
@@ -145,8 +183,17 @@ class MapState {
 }
 
 class MapNotifier extends Notifier<MapState> {
-  final WeatherService _weatherService = WeatherService();
-  final LocationSearchService _searchService = LocationSearchService();
+  final WeatherService _weatherService;
+  final LocationSearchService _searchService;
+  final TerrainSlopeService _terrainSlopeService;
+
+  MapNotifier({
+    WeatherService? weatherService,
+    LocationSearchService? searchService,
+    TerrainSlopeService? terrainSlopeService,
+  })  : _weatherService = weatherService ?? WeatherService(),
+        _searchService = searchService ?? LocationSearchService(),
+        _terrainSlopeService = terrainSlopeService ?? TerrainSlopeService();
 
   @override
   MapState build() {
@@ -235,7 +282,7 @@ class MapNotifier extends Notifier<MapState> {
       return;
     }
 
-    // Custom geocoded point
+    // Custom geocoded point: fetch weather and real terrain slope concurrently
     final customPinpoint = PinpointTarget(
       lat: result.lat,
       lng: result.lng,
@@ -249,102 +296,74 @@ class MapNotifier extends Notifier<MapState> {
       isLoadingLocationWeather: true,
     );
 
+    LiveWeatherData? weather;
     try {
-      final weather = await _weatherService.fetchWeatherByCoords(
+      weather = await _weatherService.fetchWeatherByCoords(
         result.lat,
         result.lng,
       );
-      final estRain = weather != null
-          ? (weather.rain1h > 0
-              ? weather.rain1h * 18.0
-              : (weather.humidity > 75 ? 55.0 : 15.0))
-          : 30.0;
-      final estSoil = weather != null ? weather.humidity.toDouble() : 60.0;
-      final estSlope = result.lat > 28 || (result.lat < 15 && result.lng < 77)
-          ? 33.0
-          : 20.0;
-      final estElevation = weather?.seaLevel?.toDouble() ??
-          (result.lat > 28 ? 1750.0 : 850.0);
-
-      final risk = RiskCalculator.calculateLandslideRisk(
-        rainfall24h: estRain,
-        soilMoisture: estSoil,
-        slopeDegrees: estSlope,
-        elevationMeters: estElevation,
-        forecastRainfall: weather?.temp ?? 22.0,
-        historicalIncidents: 5,
-      );
-
-      final customLocation = LocationData(
-        id: result.id,
-        name: result.title,
-        state: result.subtitle,
-        region: result.lat > 28
-            ? RegionZone.westernHimalayas
-            : (result.lat < 16 && result.lng < 78
-                ? RegionZone.westernGhats
-                : RegionZone.northEast),
-        lat: result.lat,
-        lng: result.lng,
-        riskScore: risk.score,
-        riskLevel: risk.level,
-        rainfall24h: estRain,
-        soilMoisture: estSoil,
-        slope: estSlope,
-        elevation: estElevation,
-        historicalIncidents: 6,
-        nearbyRoads: 2,
-        lastUpdated: 'Live GPS Pinpoint',
-        roadStatus: risk.level == RiskLevel.critical
-            ? 'Blocked'
-            : (risk.level == RiskLevel.high ? 'Restricted' : 'Open'),
-        criticalCorridor:
-            'GPS Coordinates: ${result.lat.toStringAsFixed(4)}°N, ${result.lng.toStringAsFixed(4)}°E',
-      );
-
-      state = state.copyWith(
-        selectedLocation: customLocation,
-        selectedLocationWeather: weather,
-        isLoadingLocationWeather: false,
-      );
     } catch (_) {
-      final fallbackRisk = RiskCalculator.calculateLandslideRisk(
-        rainfall24h: 30.0,
-        soilMoisture: 60.0,
-        slopeDegrees: 25.0,
-        elevationMeters: 1000.0,
-        forecastRainfall: 22.0,
-        historicalIncidents: 4,
-      );
-      final fallbackLocation = LocationData(
-        id: result.id,
-        name: result.title,
-        state: result.subtitle,
-        region: result.lat > 28
-            ? RegionZone.westernHimalayas
-            : (result.lat < 16 && result.lng < 78
-                ? RegionZone.westernGhats
-                : RegionZone.northEast),
-        lat: result.lat,
-        lng: result.lng,
-        riskScore: fallbackRisk.score,
-        riskLevel: fallbackRisk.level,
-        rainfall24h: 30.0,
-        soilMoisture: 60.0,
-        slope: 25.0,
-        elevation: 1000.0,
-        historicalIncidents: 4,
-        nearbyRoads: 2,
-        lastUpdated: 'Offline GPS Pinpoint',
-        roadStatus: 'Open',
-        criticalCorridor:
-            'GPS Coordinates: ${result.lat.toStringAsFixed(4)}°N, ${result.lng.toStringAsFixed(4)}°E',
-      );
-      state = state.copyWith(
-        selectedLocation: fallbackLocation,
-        isLoadingLocationWeather: false,
-      );
+      weather = null;
     }
+
+    final terrainSlope = await _terrainSlopeService.fetchTerrainSlope(
+      result.lat,
+      result.lng,
+    );
+
+    if (!ref.mounted) return;
+
+    final estRain = weather != null
+        ? (weather.rain1h > 0
+            ? weather.rain1h * 18.0
+            : (weather.humidity > 75 ? 55.0 : 15.0))
+        : 30.0;
+    final estSoil = weather != null ? weather.humidity.toDouble() : 60.0;
+    final estElevation = terrainSlope.elevationMeters ??
+        weather?.seaLevel?.toDouble() ??
+        0.0;
+
+    final risk = RiskCalculator.calculateLandslideRisk(
+      rainfall24h: estRain,
+      soilMoisture: estSoil,
+      slopeDegrees: terrainSlope.slopeDegrees,
+      elevationMeters: estElevation,
+      forecastRainfall: weather?.temp ?? 22.0,
+      historicalIncidents: 4,
+    );
+
+    final customLocation = LocationData(
+      id: result.id,
+      name: result.title,
+      state: result.subtitle,
+      region: result.lat > 28
+          ? RegionZone.westernHimalayas
+          : (result.lat < 16 && result.lng < 78
+              ? RegionZone.westernGhats
+              : RegionZone.northEast),
+      lat: result.lat,
+      lng: result.lng,
+      riskScore: risk.score,
+      riskLevel: risk.level,
+      rainfall24h: estRain,
+      soilMoisture: estSoil,
+      slope: terrainSlope.slopeDegrees,
+      elevation: estElevation,
+      historicalIncidents: 4,
+      nearbyRoads: 2,
+      lastUpdated: weather != null ? 'Live GPS Pinpoint' : 'Terrain Pinpoint',
+      roadStatus: risk.level == RiskLevel.critical
+          ? 'Blocked'
+          : (risk.level == RiskLevel.high ? 'Restricted' : 'Open'),
+      criticalCorridor:
+          'GPS Coordinates: ${result.lat.toStringAsFixed(4)}°N, ${result.lng.toStringAsFixed(4)}°E',
+    );
+
+    state = state.copyWith(
+      selectedLocation: customLocation,
+      selectedLocationWeather: weather,
+      isLoadingLocationWeather: false,
+    );
   }
 
   void clearSearch() {
@@ -400,64 +419,94 @@ class MapNotifier extends Notifier<MapState> {
     state = state.copyWith(activeBaseMap: baseMap);
   }
 
+  void toggleSlopeLayer() {
+    final next = !state.isSlopeEnabled;
+    state = state.copyWith(
+      isSlopeEnabled: next,
+      isLoadingSlopeTiles: next,
+      clearSlopeTileError: true,
+    );
+  }
+
+  void setSlopeEnabled(bool enabled) {
+    state = state.copyWith(
+      isSlopeEnabled: enabled,
+      isLoadingSlopeTiles: enabled,
+      clearSlopeTileError: true,
+    );
+  }
+
+  void setSlopeOpacity(double opacity) {
+    state = state.copyWith(slopeOpacity: opacity.clamp(0.15, 1.0));
+  }
+
+  void setSlopeTileLoading(bool loading) {
+    if (state.isLoadingSlopeTiles != loading) {
+      state = state.copyWith(isLoadingSlopeTiles: loading);
+    }
+  }
+
+  void setSlopeTileError(String? error) {
+    state = state.copyWith(
+      slopeTileError: error,
+      clearSlopeTileError: error == null,
+      isLoadingSlopeTiles: false,
+    );
+  }
+
   Future<void> inspectPoint(double lat, double lng) async {
     state = state.copyWith(
-      inspectedPoint: InspectedPointData(lat: lat, lng: lng, loading: true),
+      inspectedPoint: InspectedPointData(
+        lat: lat,
+        lng: lng,
+        slopeStatus: TerrainSlopeStatus.unavailable,
+        loading: true,
+      ),
     );
 
-    try {
-      final weather = await _weatherService.fetchWeatherByCoords(lat, lng);
-      final estRain = weather != null
-          ? (weather.rain1h > 0
-              ? weather.rain1h * 18.0
-              : (weather.humidity > 75 ? 45.0 : 10.0))
-          : 30.0;
-      final estSoil = weather != null ? weather.humidity.toDouble() : 55.0;
-      final estSlope =
-          lat > 28 || (lat < 15 && lng < 77) ? 32.0 : 18.0;
-      final estElevation =
-          weather?.seaLevel?.toDouble() ?? (lat > 28 ? 1600.0 : 700.0);
+    final weatherFuture = _weatherService
+        .fetchWeatherByCoords(lat, lng)
+        .then<LiveWeatherData?>((w) => w, onError: (_) => null);
+    final slopeFuture = _terrainSlopeService.fetchTerrainSlope(lat, lng);
 
-      final risk = RiskCalculator.calculateLandslideRisk(
-        rainfall24h: estRain,
-        soilMoisture: estSoil,
-        slopeDegrees: estSlope,
-        elevationMeters: estElevation,
-        forecastRainfall: 25.0,
-        historicalIncidents: 3,
-      );
+    final weather = await weatherFuture;
+    final terrainSlope = await slopeFuture;
 
-      if (!ref.mounted) return;
-      state = state.copyWith(
-        inspectedPoint: InspectedPointData(
-          lat: lat,
-          lng: lng,
-          weather: weather,
-          risk: risk,
-          loading: false,
-        ),
-      );
-    } catch (_) {
-      if (!ref.mounted) return;
-      final fallbackSlope = lat > 28 || (lat < 15 && lng < 77) ? 32.0 : 18.0;
-      final fallbackElevation = lat > 28 ? 1600.0 : 700.0;
-      final fallbackRisk = RiskCalculator.calculateLandslideRisk(
-        rainfall24h: 35.0,
-        soilMoisture: 58.0,
-        slopeDegrees: fallbackSlope,
-        elevationMeters: fallbackElevation,
-        forecastRainfall: 20.0,
-        historicalIncidents: 3,
-      );
-      state = state.copyWith(
-        inspectedPoint: InspectedPointData(
-          lat: lat,
-          lng: lng,
-          risk: fallbackRisk,
-          loading: false,
-        ),
-      );
-    }
+    if (!ref.mounted) return;
+
+    final estRain = weather != null
+        ? (weather.rain1h > 0
+            ? weather.rain1h * 18.0
+            : (weather.humidity > 75 ? 45.0 : 10.0))
+        : 30.0;
+    final estSoil = weather != null ? weather.humidity.toDouble() : 55.0;
+    final estElevation = terrainSlope.elevationMeters ??
+        weather?.seaLevel?.toDouble() ??
+        0.0;
+
+    final risk = RiskCalculator.calculateLandslideRisk(
+      rainfall24h: estRain,
+      soilMoisture: estSoil,
+      slopeDegrees: terrainSlope.slopeDegrees,
+      elevationMeters: estElevation,
+      forecastRainfall: 25.0,
+      historicalIncidents: 3,
+    );
+
+    state = state.copyWith(
+      inspectedPoint: InspectedPointData(
+        lat: lat,
+        lng: lng,
+        weather: weather,
+        risk: risk,
+        slopeDegrees: terrainSlope.slopeDegrees,
+        elevationMeters: terrainSlope.elevationMeters,
+        slopeStatus: terrainSlope.status,
+        slopeSource: terrainSlope.source,
+        slopeError: terrainSlope.errorMessage,
+        loading: false,
+      ),
+    );
   }
 
   void clearInspectedPoint() {
